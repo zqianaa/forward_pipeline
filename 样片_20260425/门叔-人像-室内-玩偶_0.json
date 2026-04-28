@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室内-玩偶_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室内-玩偶_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现人物冷峻、时尚的气质，通过毛绒玩具增加视觉反差与故事感。",
+  "scene": "木质结构的室内环境，可能为走廊或门框处。",
+  "subject_position": "主体位于画面视觉中心，占据主体空间，背景贴近。",
+  "subject_posture": "身体微侧，自然倚靠，单手抱着千鸟格纹兔子玩偶。",
+  "subject_expression": "目光直视镜头，表情平静微带冷酷。",
+  "camera_position": "中近距离正面拍摄，与人物视平线齐平。",
+  "perspective": "平视视角，客观展现人物状态，拉近与观众的距离。",
+  "focal_length_and_shot_size": "中长焦距，半身中景，有效剥离背景杂乱。",
+  "composition": "中心对称构图，利用玩偶的斜向线条打破死板，背景木板形成垂直分割。",
+  "aperture_and_dof": "中等光圈，景深适中，人物清晰，背景有轻微柔化。",
+  "camera_effects_and_texture": "画面质感细腻清晰，无明显特效或粗糙颗粒感。",
+  "lighting": "暖色人造光源，侧逆光勾勒脸部轮廓，光影过渡柔和。",
+  "tone_and_color_palette": "整体偏暖调，以金棕、黑色为主，千鸟格玩偶提供黑白点缀，色彩复古且高级。"
+}

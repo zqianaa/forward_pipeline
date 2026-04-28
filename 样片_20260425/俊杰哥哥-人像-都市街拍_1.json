@@ -1,0 +1,19 @@
+{
+  "key": "俊杰哥哥-人像-都市街拍_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/俊杰哥哥-人像-都市街拍_1.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达都市夜色中的高感与沉醉，凸显人物的性感与优雅气质。",
+  "scene": "夜晚的繁华都市街道，两侧有灯火辉煌的建筑，背景有车辆和路灯。",
+  "subject_position": "位于画面正中央，占据主要画幅，与虚化的街景背景形成明显的主次关系。",
+  "subject_posture": "侧身站立，头部微微上仰，双眼微闭，身披带有绒毛质感的外套并露出肩颈。",
+  "subject_expression": "闭着眼睛，神情陶醉、放松，带有一丝高冷与享受。",
+  "camera_position": "近距离拍摄，高度大致与人物眼平线或稍低。",
+  "perspective": "平视/微仰视，突出人物挺拔的颈部线条和下颌曲线，带来优雅感。",
+  "focal_length_and_shot_size": "中长焦镜头，近景/半身特写，有效压缩背景空间。",
+  "composition": "居中构图，背景街道的透视线将视线引导至人物，形成良好的虚实空间层次。",
+  "aperture_and_dof": "大光圈浅景深，背景建筑与灯光被重度虚化，散景明显。",
+  "camera_effects_and_texture": "画面有明显的播放按钮遮挡（截图特征），主体清晰锐利，质感细腻。",
+  "lighting": "人造光源，面部有柔和的侧向补光，背景混合了暖色路灯与建筑照明。",
+  "tone_and_color_palette": "低调高反差，色彩以暖色调为主，人物肤色与皮草的暖黄、环境的暗沉形成对比。"
+}

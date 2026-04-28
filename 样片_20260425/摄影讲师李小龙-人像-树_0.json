@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-树_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-树_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达清新、充满生机与活力的夏日/春日少女感，营造唯美氛围。",
+  "scene": "户外阳光明媚的场景，主体位于茂密的青绿色枫树叶下方。",
+  "subject_position": "主体位于画面中下部偏左，被上方的树叶呈框架式包裹包围。",
+  "subject_posture": "侧身站立，头部微仰，一手抬起轻轻触碰上方树林。",
+  "subject_expression": "面部微带笑意，神情专注且柔和，流露向往之情。",
+  "camera_position": "与主体上半身基本齐平，中近距离拍摄。",
+  "perspective": "平视微带仰角，展现主体的修长颈部与面部轮廓，带来亲近与仰慕感。",
+  "focal_length_and_shot_size": "中长焦镜头，半身中景/近景特写。",
+  "composition": "利用上方和左侧的树叶形成倒L形框架构图，视线跟随抬起的手臂引导至树叶。",
+  "aperture_and_dof": "大光圈浅景深，背景建筑与地面被适度虚化，突出人物与前景树叶。",
+  "camera_effects_and_texture": "有阳光穿透树叶形成的斑驳光影和轻微的过曝柔光效果。",
+  "lighting": "明亮的自然光，带有侧逆光/顶光性质，赋予人物发丝和树叶边缘高光透亮感。",
+  "tone_and_color_palette": "高调画面，色彩以高饱和度的翠绿色与清新的肤色、白色为主，充满活力。"
+}

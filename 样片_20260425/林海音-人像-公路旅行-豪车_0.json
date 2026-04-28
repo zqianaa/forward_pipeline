@@ -1,0 +1,19 @@
+{
+  "key": "林海音-人像-公路旅行-豪车_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/林海音-人像-公路旅行-豪车_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展示人物与汽车的高级感与秋季氛围，带有些许复古与优雅的格调。",
+  "scene": "秋季户外街道，背景为欧式建筑与金黄色的树木，路面为复古石板路。",
+  "subject_position": "人物位于画面正中央下方，站在深色SUV前方，与汽车形成紧凑的空间关系。",
+  "subject_posture": "身体正面朝向镜头，头部向左侧（画面右侧）微仰，右手轻轻搭在车头上。",
+  "subject_expression": "表情平静，目光看向画面右侧上方，带有一丝从容与松弛感。",
+  "camera_position": "较低的中远距离机位，略微仰拍。",
+  "perspective": "平视偏低视角，使人物显得修长，同时展现汽车的气场。",
+  "focal_length_and_shot_size": "中长焦镜头，全身全景，具有一定的空间压缩感。",
+  "composition": "居中构图，背景树木与建筑形成框架，路边路灯提供垂直引导线增强纵深感。",
+  "aperture_and_dof": "中等光圈，景深适中，人物与汽车清晰，背景树木和建筑有轻微虚化。",
+  "camera_effects_and_texture": "画面中央有半透明视频播放按钮图标覆盖。整体质感柔和细腻。",
+  "lighting": "柔和的自然漫反射光，光线均匀，无强烈阴影，可能为多云或偏黄昏时分。",
+  "tone_and_color_palette": "暖调、低反差。以秋季的黄褐色、米白色及汽车的深金属灰为主，色彩和谐复古。"
+}

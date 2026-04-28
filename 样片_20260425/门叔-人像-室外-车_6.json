@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室外-车_6",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室外-车_6.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展示时尚人物与车辆的结合，传达都市现代感与自信的女性魅力。",
+  "scene": "户外场景，背景有红墙和绿树，具有传统中国建筑元素，地面为石砖铺设。",
+  "subject_position": "主体人物位于画面正中间，背靠深绿色SUV汽车，占据视觉核心位置。",
+  "subject_posture": "身体微侧，头部微仰，双臂自然下垂，姿态放松且略带慵懒感。",
+  "subject_expression": "双眼微闭或低垂，表情沉醉、从容，带有冷艳氛围。",
+  "camera_position": "稍低于人眼的中近距离拍摄，与主体腰部或胸部齐平。",
+  "perspective": "略微仰拍，凸显人物修长的身形和气场，同时展示车辆的一侧。",
+  "focal_length_and_shot_size": "标准或中长焦距，带来轻微压缩感；七分身中景。",
+  "composition": "中心构图，主体在中轴线，车辆线条提供一定的斜向引导，红墙背景形成横向层次。",
+  "aperture_and_dof": "大光圈，中等至浅景深，背景建筑有较明显的虚化，凸显人物和车身部分细节。",
+  "camera_effects_and_texture": "车身有明显的阳光星芒眩光，整体画质清晰锐利，质感细腻。",
+  "lighting": "强烈的自然直射阳光，属于硬光侧逆光，在人物面部和车身形成明显高光和阴影。",
+  "tone_and_color_palette": "高反差、浓郁色彩。红墙、绿树、深孔雀绿车身与冷灰色裙装形成鲜明对比，饱和度较高。"
+}

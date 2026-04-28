@@ -1,0 +1,19 @@
+{
+  "key": "蔡仲杨-人像-中式建筑_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/蔡仲杨-人像-中式建筑_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达在传统文化环境中漫步的平静与沉思情绪。",
+  "scene": "带有花窗的传统中式红墙外景。",
+  "subject_position": "位于画面右侧，作为前景与虚化的背景红墙拉开空间距离。",
+  "subject_posture": "侧身向左站立或行走，微微低头。",
+  "subject_expression": "面部表情平静，视线向下，略显沉思。",
+  "camera_position": "与人物头部平齐的中近距离平视拍摄。",
+  "perspective": "平视视角，带来客观且贴近人物内心状态的视觉感受。",
+  "focal_length_and_shot_size": "中长焦段，展现人物胸部以上的近景/半身像。",
+  "composition": "采用三分法，人物居右，左侧花窗平衡画面，形成虚实对比。",
+  "aperture_and_dof": "大光圈浅景深，背景花窗与红墙明显虚化分离主体。",
+  "camera_effects_and_texture": "画面有轻微的平滑处理质感，无明显胶片颗粒或眩光。",
+  "lighting": "柔和的自然漫射光，人物面部受光均匀，无强烈阴影。",
+  "tone_and_color_palette": "大面积高饱和度红色背景与人物黑色衣着形成强烈对比，整体色彩明快。"
+}

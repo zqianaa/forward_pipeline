@@ -1,0 +1,19 @@
+{
+  "key": "蔡仲杨-人像-网红咖啡馆_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/蔡仲杨-人像-网红咖啡馆_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达秋日闲暇时光的静谧与沉思，营造一种松弛、温暖的日常氛围。",
+  "scene": "木质窗框的咖啡馆窗边，窗外可见街道与车辆。",
+  "subject_position": "主体位于画面左下侧半边，倚靠在带有木质窗台的窗边，前景有咖啡杯。",
+  "subject_posture": "左手搭在窗台上，身体微微前倾，偏头望向窗外。",
+  "subject_expression": "面部表情平静、略带忧郁与沉思。",
+  "camera_position": "相机位于主体右前方，稍高于视平线的近距离拍摄。",
+  "perspective": "略微的俯视视角，带有旁观者的客观记录感又显亲近。",
+  "focal_length_and_shot_size": "标准焦距，近景/半身特写。",
+  "composition": "利用窗框形成垂直引导线与框架构图，主体与右下角的咖啡杯形成斜向平衡。",
+  "aperture_and_dof": "大光圈浅景深，窗外背景处于明显的虚化状态。",
+  "camera_effects_and_texture": null,
+  "lighting": "柔和的自然漫反射光，主要光源来自窗外侧逆光，略带室内补光，人物面部明暗过渡柔和。",
+  "tone_and_color_palette": "低饱和度暖色调，主要由室内木质的棕橙色与人物黑色服装形成对比，整体影调略暗。"
+}

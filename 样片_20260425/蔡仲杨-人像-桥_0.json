@@ -1,0 +1,19 @@
+{
+  "key": "蔡仲杨-人像-桥_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/蔡仲杨-人像-桥_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达轻松的人文旅行感与现代都市度假氛围。",
+  "scene": "阳光明媚的水上桥梁景观，背景有欧式风格的石桥。",
+  "subject_position": "位于画面中下部，站在水边栏杆前，背景是桥梁。",
+  "subject_posture": "身体微侧，左臂倚靠栏杆，面朝画面右侧远方。",
+  "subject_expression": "佩戴墨镜，表情平静自然，带有眺望感。",
+  "camera_position": "眼平高度或略低，与主体保持中等距离。",
+  "perspective": "平视带微仰，突显桥梁的宏伟与人物的从容。",
+  "focal_length_and_shot_size": "标准至中长焦，中景（半身至膝盖以上）。",
+  "composition": "居中构图，栏杆形成底层横向线条，背景桥梁提供层次与引导线。",
+  "aperture_and_dof": "中小光圈，景深较深，人物与背景桥梁均清晰可见。",
+  "camera_effects_and_texture": null,
+  "lighting": "强烈的自然侧光（疑似夕阳或晨光），在人物面庞和栏杆上形成明显光影。",
+  "tone_and_color_palette": "暖调，高反差，蓝天与偏暖的白色桥梁及阳光形成色彩对比。"
+}

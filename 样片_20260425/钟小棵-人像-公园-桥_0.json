@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-公园-桥_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-公园-桥_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达轻松、唯美的夏日户外人像氛围。",
+  "scene": "晴朗天气的户外木质栈道，两侧有木栏杆和绿树，天空湛蓝。",
+  "subject_position": "主体位于画面偏右侧中景，倚靠在栈道右侧的木栏杆上。",
+  "subject_posture": "站立姿态，身体微侧，右手轻轻搭在栏杆上，眺望远方。",
+  "subject_expression": "面部表情平静放松，带有淡淡的微笑感。",
+  "camera_position": "较低角度，略微仰拍。",
+  "perspective": "仰拍视角凸显主体修长的身形，同时纳入更多天空背景，带来开阔感。",
+  "focal_length_and_shot_size": "标准至中长焦距，全身像/中远景。",
+  "composition": "利用栈道栏杆形成强烈的透视引导线，主体位于三分线附近位置。",
+  "aperture_and_dof": "中小光圈，景深较深，背景树木和云彩纹理清晰可见。",
+  "camera_effects_and_texture": "无明显物理镜头特效，画面带有人工添加的文字“太美了”。",
+  "lighting": "明朗的明亮自然光，顺侧光照射在主体衣物上，形成立体感。",
+  "tone_and_color_palette": "明亮的高调画面，色彩以天空蓝与略带冷调的浅色裙装为主，对比绿色植物。"
+}

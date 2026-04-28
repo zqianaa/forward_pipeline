@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室内-苹果_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室内-苹果_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现轻松、温馨的个人日常氛围，具有亲和力与陪伴感。",
+  "scene": "木质质感的室内空间，可能是走廊或门口，背景带有明亮的几何形光带。",
+  "subject_position": "主体位于画面中心偏左，削苹果的手部作为前景，背景紧贴木质墙面。",
+  "subject_posture": "身体微侧，头部略微向画面左侧倾斜，双手拿着苹果和刀正在剥皮。",
+  "subject_expression": "嘴边带有一丝淡笑，眼神温和直接看向镜头，状态放松且自信。",
+  "camera_position": "近距离拍摄，水平视角。",
+  "perspective": "平视视角，拉近了与观者的距离，营造平等、亲密的互动感。",
+  "focal_length_and_shot_size": "中长焦段，半身中近景拍摄。",
+  "composition": "倾斜构图，主体头部的倾斜与背景的直线形成对角线动态，前景虚化增加层次。",
+  "aperture_and_dof": "大光圈浅景深，前景手部与苹果及部分身体虚化，核心焦点在面部。",
+  "camera_effects_and_texture": "画面细腻干净，前景带有明显的景深模糊，无其他特殊镜头特效。",
+  "lighting": "温暖的侧光源，光线柔和，在左侧墙面形成明显光影分隔，面部光照均匀。",
+  "tone_and_color_palette": "暖调，以原木色、暖黄色为主，黑色毛衣形成明度反差，红苹果点缀局部色彩。"
+}

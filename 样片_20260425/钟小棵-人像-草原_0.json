@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-草原_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-草原_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现青春活力与自然风光的融合，营造轻松愉悦、开阔明朗的氛围。",
+  "scene": "户外高山草甸，背景有连绵的绿草地、远处的风力发电机以及蓝天白云。",
+  "subject_position": "主体位于画面中下部，坐在草坪上，占据近景与中景位置。",
+  "subject_posture": "双腿交叠侧伸，一手支撑地面，一手自然放在腿部，姿态放松舒展。",
+  "subject_expression": "面带微笑，目光直视镜头，表情生动自然且带有亲和力。",
+  "camera_position": "中等距离，略带低俯角度拍摄（与坐姿主体保持视线平行稍偏上）。",
+  "perspective": "平视结合微俯拍，既突出了人物的亲近感，又较好地展现了背后广阔的环境。",
+  "focal_length_and_shot_size": "广角或标准焦距，全景/中远景，人物完整且保留大量环境信息。",
+  "composition": "居中构图结合三分法，人物占据下方三分之一，天空占据上方三分之二，地平线划分画面。",
+  "aperture_and_dof": "较小光圈，大景深，前景草地、主体人物及背景天空均相对清晰。",
+  "camera_effects_and_texture": "画面有一定的高对比度处理与可能的人像美颜滤镜感，无其他明显特效。",
+  "lighting": "明亮的自然日光，光线柔和但方向性不强，整体均匀照亮人物与环境。",
+  "tone_and_color_palette": "高明度、高饱和度，以大面积的鲜绿与湛蓝为主，人物的白色裙装形成视觉焦点。"
+}

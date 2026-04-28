@@ -1,0 +1,19 @@
+{
+  "key": "蔡仲杨-人像-野餐露营_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/蔡仲杨-人像-野餐露营_1.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达轻松、惬意、温馨的户外休闲生活氛围及两性间的浪漫互动。",
+  "scene": "晴朗白天的户外草坪，背景有树木和蓝天，中间有野餐桌和露营椅。",
+  "subject_position": "一男一女分别位于画面中下方的左右两侧，相对而坐，手部在画面正中交汇。",
+  "subject_posture": "两人均坐在露营椅上，上身向中间倾斜，抬起一只手进行碰杯动作。",
+  "subject_expression": "面带微笑，神态轻松自然，互相注视，流露愉悦情绪。",
+  "camera_position": "正面平视稍偏低的机位，与人物视线大致齐平或略低。",
+  "perspective": "平视带来客观、平等的观察视角，稍低的角度使人物与天空背景融为一体。",
+  "focal_length_and_shot_size": "推测为标准镜头，拍摄全景（人物全身及部分环境）。",
+  "composition": "均衡的对称构图，人物分列左右，手部动作和文字形成视觉中心。",
+  "aperture_and_dof": "光圈适中，人物与前景草地清晰，背景树木有轻微虚化，景深适中。",
+  "camera_effects_and_texture": "画面干净清晰，色彩明快，无明显特殊镜头特效或粗糙颗粒感。",
+  "lighting": "柔和的自然漫射光，人物面部受光均匀，无强烈阴影，推测为多云或者经过补光的晴天。",
+  "tone_and_color_palette": "整体明亮高调，色彩以天空蓝、草地绿及人物浅色上衣为主，清新自然。"
+}

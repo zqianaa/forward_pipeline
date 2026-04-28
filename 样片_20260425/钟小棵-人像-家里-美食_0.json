@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-家里-美食_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-家里-美食_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现轻松愉悦的日常吃播氛围与丰富美食",
+  "scene": "明亮且生活气息浓厚的现代家庭餐厅及开放式厨房",
+  "subject_position": "位于画面中后景，居中偏上，前景被大盘小龙虾占据",
+  "subject_posture": "双手举起，一手持筷，一手拿小龙虾作势要吃，身体微前倾",
+  "subject_expression": "张嘴微笑，眼神明亮，表现出期待与愉悦",
+  "camera_position": "稍低角度近距离拍摄",
+  "perspective": "略带仰视，夸大前景食物的体积感，拉近观者距离",
+  "focal_length_and_shot_size": "广角镜头，中近景",
+  "composition": "前景框架构图，大量红色食物占据下半部形成视觉冲击，主体居中",
+  "aperture_and_dof": "中小光圈，景深较深，前景到背景的信息基本清晰",
+  "camera_effects_and_texture": null,
+  "lighting": "柔和的室内混合光（顶部人造光与可能的窗户自然光），照度均匀",
+  "tone_and_color_palette": "明亮的高调画面，以小龙虾的对比高饱和红色与背景的中性亮色为主"
+}

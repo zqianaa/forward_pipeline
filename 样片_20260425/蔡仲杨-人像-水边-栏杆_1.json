@@ -1,0 +1,19 @@
+{
+  "key": "蔡仲杨-人像-水边-栏杆_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/蔡仲杨-人像-水边-栏杆_1.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "传达亲近自然、休闲放松的静谧氛围与悠然心境。",
+  "scene": "晴天户外的开阔水畔木质栈道，背景有广阔水面与连绵远山。",
+  "subject_position": "位于画面横向居中，倚靠在前景栏杆上，与背后水面形成空间层次。",
+  "subject_posture": "侧身站立，身体微微后倾倚靠栏杆，仰头望向天空。",
+  "subject_expression": "佩戴墨镜有效遮挡眼部，可见下半张脸神态平静放松。",
+  "camera_position": "适中距离的平视偏低机位，大致与人物腰胸部齐平。",
+  "perspective": "平视客观视角，结合大面积天空留白，营造开阔舒朗的心理暗示。",
+  "focal_length_and_shot_size": "标准焦距拍摄，呈现包含人物全身与环境的中远景。",
+  "composition": "中心构图与三分法结合，大面积天空留白，栏杆线条提供一定纵深感。",
+  "aperture_and_dof": "深景深（全景深），人物与远景山水均保持较清晰，推测为小光圈。",
+  "camera_effects_and_texture": "画面中央有视频播放键UI及顶部文字排版，无明显镜头光学特效。",
+  "lighting": "明亮的自然硬光（偏顶侧光），在栈道木板上留下清晰锐利的阴影。",
+  "tone_and_color_palette": "明朗的高调画面，以大面积清透的蓝色（天空与水面）为主色调。"
+}

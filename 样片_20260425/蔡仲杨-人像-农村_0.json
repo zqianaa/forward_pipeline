@@ -1,0 +1,19 @@
+{
+  "key": "蔡仲杨-人像-农村_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/蔡仲杨-人像-农村_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现乡村秋收的劳作场景，传递朴实、勤劳的田园生活气息。",
+  "scene": "乡村农家院落，背景有老旧的白墙斑驳房屋和铺满干草的地面。",
+  "subject_position": "主体人物位于画面视觉中心偏左，占据主要中景位置，背景为农舍。",
+  "subject_posture": "双手端着装满干草的竹匾，身体微微前倾，正在进行劳作。",
+  "subject_expression": "面部表情专注而平静，目光向下注视手中的竹匾。",
+  "camera_position": "中近距离拍摄，高度大致与人物胸部平齐。",
+  "perspective": "平视角度，带来客观、写实的纪实感。",
+  "focal_length_and_shot_size": "标准焦距，中景景别，连人带物及部分环境交代清晰。",
+  "composition": "中心偏左构图，背景房屋走势形成一定的透视引导。",
+  "aperture_and_dof": "中等光圈，人物与手中的竹匾清晰，背景有轻微的自然景深虚化。",
+  "camera_effects_and_texture": "画面整体干净，无明显特效，具有一定的视频截图特征（中心有播放键）。",
+  "lighting": "柔和的自然阳光，从侧后方打光，轮廓带有一定的逆光光泽。",
+  "tone_and_color_palette": "整体暖色调，低反差，偏向青黄色系，营造出复古温馨的秋日氛围。"
+}

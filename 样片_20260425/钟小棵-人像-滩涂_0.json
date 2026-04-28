@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-滩涂_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-滩涂_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现轻松、明媚的户外休闲氛围，强调人物享受阳光的状态。",
+  "scene": "户外沙地环境，背景有稀疏的绿色植被，阳光明媚。",
+  "subject_position": "主体位于画面中央，占据大部分画幅，背景适度后缩。",
+  "subject_posture": "头部微仰，单手置于额头前方作遮阳状，身体自然放松。",
+  "subject_expression": "双眼微闭，表情惬意、放松，享受阳光。",
+  "camera_position": "中近距离拍摄，高度与主体面部基本平齐或微低。",
+  "perspective": "基本平视，带来自然、亲近的日常感。",
+  "focal_length_and_shot_size": "中长焦段，半身中距特写（从大腿以上至头部）。",
+  "composition": "居中构图，主体填满视觉中心，背景沙地形成水平向延伸感。",
+  "aperture_and_dof": "大光圈，浅景深，背景沙地与植被呈现明显虚化。",
+  "camera_effects_and_texture": "无明显特效，画面清晰锐利，质感细腻。",
+  "lighting": "强烈的自然直射阳光，光位偏侧顶光，在面部及衣物产生明显阴影。",
+  "tone_and_color_palette": "暖色调为主，高明度，蓝牛仔与肤色、沙地形成冷暖对比。"
+}

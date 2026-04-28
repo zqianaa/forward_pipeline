@@ -1,0 +1,19 @@
+{
+  "key": "山越记-风景-水-晚霞_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/山越记-风景-水-晚霞_1.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现自然光影之美，营造静谧、波光粼粼的浪漫氛围。",
+  "scene": "透过植物枝叶望向泛着金色波光的水面。",
+  "subject_position": "水面的光影为核心视觉元素，占据画面中后景；植物作为前景分布在四周。",
+  "subject_posture": null,
+  "subject_expression": null,
+  "camera_position": "较远距离，透过前景植物拍摄。",
+  "perspective": "略带俯视的平视视角，展现水面广阔的光影分布。",
+  "focal_length_and_shot_size": "中长焦镜头，压缩空间；中远景，突出局部光影细节。",
+  "composition": "前景框架构图，利用暗部树叶包裹亮部水面，增强空间纵深感。",
+  "aperture_and_dof": "大光圈，浅景深，前景树叶有一定虚化，焦点落在水面光影上。",
+  "camera_effects_and_texture": "高光溢出形成星芒状闪烁斑点，画面具有强烈的发光质感。",
+  "lighting": "强烈的自然逆光，阳光照射水面形成高反差的金色反光。",
+  "tone_and_color_palette": "冷暖对比强烈，水面深蓝色调与耀眼的金色波光形成互补色搭配。"
+}

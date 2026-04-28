@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-公园-铁塔_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-公园-铁塔_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现轻松愉悦的旅行度假氛围与法式风情。",
+  "scene": "晴天下的室外广场，背景有埃菲尔铁塔复刻建筑及欧式楼宇。",
+  "subject_position": "主体位于画面中下部偏右，处于前景与中景之间。",
+  "subject_posture": "半坐在黑色长椅靠背上，单手举着报纸遮挡阳光。",
+  "subject_expression": "面带微笑，眼神明亮，神态轻松自信。",
+  "camera_position": "人像常规距离，略带低角度仰拍。",
+  "perspective": "平视偏仰拍，突出主体的高挑并纳入高大背景。",
+  "focal_length_and_shot_size": "标准至中长焦，呈现人物中景（七分身）。",
+  "composition": "三分法构图，背景铁塔形成垂直引导线，人物与长椅构成斜线。",
+  "aperture_and_dof": "大光圈浅景深，背景建筑与树木呈现中度虚化。",
+  "camera_effects_and_texture": "无明显特效，画面纯净，色彩饱和度高。",
+  "lighting": "明朗的自然日光，顺光/侧顺光为主，人物面部受光均匀。",
+  "tone_and_color_palette": "高调亮调，蓝天绿树与人物白衬衫、牛仔裤形成鲜明对比，色彩明快。"
+}

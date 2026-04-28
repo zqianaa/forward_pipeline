@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-中式园林-圆窗_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-中式园林-圆窗_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "现代时尚与中国传统园林建筑的融合，营造静谧、儒雅的氛围。",
+  "scene": "传统中式古典园林，带有标志性的红墙青瓦与圆形月洞门。",
+  "subject_position": "位于画面中下方，被前景的月洞门完美框景，处在空间的视觉焦点。",
+  "subject_posture": "背对镜头站立，头部向左侧转露出侧脸，单手将折扇背在身后。",
+  "subject_expression": "神态平静从容，侧脸轮廓清晰，视线望向画外。",
+  "camera_position": "平视角度，从前景红墙外正对月洞门拍摄。",
+  "perspective": "正透视，利用多重月洞门形成强烈的纵深递进感。",
+  "focal_length_and_shot_size": "中长焦镜头，中景，有效压缩背景空间。",
+  "composition": "经典的框架式构图，结合背景门洞形成的视线引导线，层次分明。",
+  "aperture_and_dof": "大光圈浅景深，主体清晰，背景建筑呈现柔和的虚化效果。",
+  "camera_effects_and_texture": "画面纯净无杂质，光影质感自然，无明显特效。",
+  "lighting": "自然侧后方强光，为主体勾勒出明亮的轮廓光，光影立体。",
+  "tone_and_color_palette": "暖色调为主，明暗反差强。深红墙体与卡其色风衣形成色彩对比。"
+}

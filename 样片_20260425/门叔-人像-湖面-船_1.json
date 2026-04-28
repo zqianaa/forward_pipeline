@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-湖面-船_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-湖面-船_1.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达古典、恬静、幽雅的东方美学氛围与沉思情绪。",
+  "scene": "水上小舟或亭台，背景为绿水与幽暗树林。",
+  "subject_position": "主体位于画面左侧偏中心，占据主导地位，背景虚掩其后。",
+  "subject_posture": "头部微侧向下，单手轻举小酒杯近唇边。",
+  "subject_expression": "双目微敛，神态安详恬静，带有一丝忧郁或沉思。",
+  "camera_position": "近距离，与主体面部基本平齐或微带俯角。",
+  "perspective": "平视微俯，拉近观众距离，营造私密与温柔感。",
+  "focal_length_and_shot_size": "中长焦镜头，近景/胸部特写。",
+  "composition": "三分法构图，右侧船柱形成垂直分割与轻微框架感。",
+  "aperture_and_dof": "大光圈，浅景深，背景水面与树林呈明显虚化。",
+  "camera_effects_and_texture": "画面质感柔和细腻，无明显特效或粗糙颗粒感。",
+  "lighting": "柔和的侧面自然光，面部受光均匀，阴影极为柔和。",
+  "tone_and_color_palette": "低饱和度，冷色调，以青绿和肤色为主，呈现青绿山水的国风色彩。"
+}

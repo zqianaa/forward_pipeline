@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-花海-小雏菊_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-花海-小雏菊_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达一种宁静、放松、与自然和谐共处的文艺氛围。",
+  "scene": "盛开着密集白色雏菊的户外花海。",
+  "subject_position": "位于画面中下方，半身处于花丛中，背景为大片花海。",
+  "subject_posture": "身体微侧向右，头部轻靠在花丛中。",
+  "subject_expression": "双眼紧闭，神态放松、安详。",
+  "camera_position": "稍高于主体的近距离拍摄。",
+  "perspective": "略带俯视的平拍，拉近观者与主体的心理距离，带入自然惬意感。",
+  "focal_length_and_shot_size": "中长焦，半身/近景特写。",
+  "composition": "对角线与三分法结合，花朵作为前景和背景形成包围感。",
+  "aperture_and_dof": "大光圈浅景深，主体清晰，背景花海从近到远逐渐虚化。",
+  "camera_effects_and_texture": "无明显特效，画质细腻干净。",
+  "lighting": "柔和的自然漫反射光，可能是多云天气或阴影处，光线均匀无硬阴影。",
+  "tone_and_color_palette": "高明度低反差，以清新明快的绿色、白色与浅蓝色为主，冷暖和谐。"
+}

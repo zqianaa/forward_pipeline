@@ -1,0 +1,19 @@
+{
+  "key": "俊杰哥哥-人像-花树_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/俊杰哥哥-人像-花树_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达一种慵懒、优雅且惬意的户外氛围。",
+  "scene": "户外环境，背景为模糊的浅色树木枝干与花丛。",
+  "subject_position": "主体居中并占据画面绝大部分，背景重度虚化退后。",
+  "subject_posture": "侧身站立，头部微微上仰，轮廓挺拔。",
+  "subject_expression": "嘴角微扬，表情放松愉悦；眼部被墨镜遮挡。",
+  "camera_position": "近距离拍摄，高度大致与主体下颌平齐。",
+  "perspective": "接近平视，带来客观、自然且亲近的观察视角。",
+  "focal_length_and_shot_size": "中长焦镜头，近景/半身特写景别。",
+  "composition": "中心构图，侧颜轮廓线形成视觉焦点，前后景层次分明。",
+  "aperture_and_dof": "大光圈，浅景深，背景呈现强烈的虚化效果。",
+  "camera_effects_and_texture": null,
+  "lighting": "柔和的自然漫反射光，面部受光均匀细腻，无硬阴影。",
+  "tone_and_color_palette": "低反差暖色调，卡其与棕红主色搭配浅灰白背景。"
+}

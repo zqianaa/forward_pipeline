@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-海-海鸥_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-海-海鸥_1.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达自由、轻松的旅行氛围与人鱼自然和谐相处的治愈感。",
+  "scene": "阳光明媚的海/湖边观景台，背景有山脉和成群的飞鸟。",
+  "subject_position": "位于画面中下方偏右，倚靠在栏杆上，与上方飞鸟形成呼应。",
+  "subject_posture": "身体微前倾倚靠栏杆，微微仰头，手持复古双反相机。",
+  "subject_expression": "闭着双眼，嘴角上扬，呈现出享受阳光与微风的惬意表情。",
+  "camera_position": "中近距离拍摄，高度大致与主体平齐。",
+  "perspective": "略微仰视，突出主体与广阔蓝天和飞鸟的纵深感。",
+  "focal_length_and_shot_size": "标准至微广角焦距；中景，展现人物半身及周围环境。",
+  "composition": "采用对角线视觉引导，栏杆与鸟群形成动态平衡，人物构图偏右三分之一处。",
+  "aperture_and_dof": "中等偏大光圈，背景远山有轻微虚化，飞鸟与人物均较为清晰。",
+  "camera_effects_and_texture": "画面纯净，光线通透，飞鸟有轻微运动模糊感。",
+  "lighting": "强烈的自然侧光（顺光偏侧），在人物面庞和飞鸟上形成清晰明暗交界线。",
+  "tone_and_color_palette": "高明相高饱和度，以大面积克莱因蓝（天空）与主体深蓝色衣物、白色点缀形成冷暖对比。"
+}

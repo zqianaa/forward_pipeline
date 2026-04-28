@@ -1,0 +1,19 @@
+{
+  "key": "山越记-风景-水-晚霞_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/山越记-风景-水-晚霞_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达自然风光的美丽与静谧，落日余晖下的江面与绿岸。可能带有屏幕录制或视频截图的属性（画面中心有播放按钮）。",
+  "scene": "傍晚或清晨的自然水景，一侧是长满绿色植被的河岸，另一侧带有人工建筑，水面倒映着强烈的暖色光。",
+  "subject_position": "画面左侧远处的河岸上有一个微小的人物身影。",
+  "subject_posture": "站立或行走，由于距离极远，具体姿态不清晰。",
+  "subject_expression": null,
+  "camera_position": "远距离略带俯视的角度，透过前景植物拍摄。",
+  "perspective": "俯拍视角，展现水面与河岸的宽广空间关系。",
+  "focal_length_and_shot_size": "中长焦镜头，远景，压缩了空间深度。",
+  "composition": "前景有树叶遮挡形成的框架构图，对角线式的河道引导视线，画面中心有视频UI遮挡。",
+  "aperture_and_dof": "大光圈浅景深，前景树叶严重虚化，远景相对清晰。",
+  "camera_effects_and_texture": null,
+  "lighting": "自然光，落日或朝霞的强暖光反射在水面上，形成高反差的高光区，岸边斜坡处于背光阴影中。",
+  "tone_and_color_palette": "高反差，冷暖对比强烈。水面反射的金橙色与对岸植被及阴影处的深蓝绿色形成显著对比。"
+}

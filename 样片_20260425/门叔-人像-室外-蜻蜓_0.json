@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室外-蜻蜓_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室外-蜻蜓_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现人与自然元素的超现实唯美结合，营造静谧、神秘的艺术氛围。",
+  "scene": "户外自然环境，背景伴有树木与阳光透射形成的闪烁光斑。",
+  "subject_position": "主体占据画面主要部分，偏左侧，面部朝右，突出于虚化背景之前。",
+  "subject_posture": "微微仰头，侧脸示人，颈部线条舒展，姿态静谧且优雅。",
+  "subject_expression": "双眼微闭或低垂，表情宁静放松，呈现出一种沉浸的状态。",
+  "camera_position": "近距离拍摄，高度大致与下颌齐平，略微偏低的微仰角度。",
+  "perspective": "平视微仰展现侧面剪影，突出优美的下颌与颈部线条，带来优雅感。",
+  "focal_length_and_shot_size": "中长焦镜头带来的压缩感，面部及颈肩特写。",
+  "composition": "侧颜轮廓构图，视线向右留有呼吸空间，左上角暗部形成边缘遮挡。",
+  "aperture_and_dof": "大光圈极浅景深，焦点精准落于面部和蜻蜓，背景重度虚化成光斑。",
+  "camera_effects_and_texture": "背景可见明显的圆形散景光斑（Bokeh），质感细腻柔和。",
+  "lighting": "强烈的自然侧逆光，硬性轮廓光勾勒颈部与肩膀，面部有柔和补光。",
+  "tone_and_color_palette": "整体偏暖色调，高反差。橘色眼妆与红唇和蓝绿色蜻蜓形成局部对比。"
+}

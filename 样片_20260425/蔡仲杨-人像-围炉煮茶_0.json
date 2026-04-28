@@ -1,0 +1,19 @@
+{
+  "key": "蔡仲杨-人像-围炉煮茶_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/蔡仲杨-人像-围炉煮茶_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "传达悠闲、惬意的生活态度，体现围炉煮茶的文化氛围。",
+  "scene": "室内茶室或餐厅，木质长桌，摆放着茶炉、茶具及水果小食，背景略显昏暗幽静。",
+  "subject_position": "主体人物位于画面中景，坐在长桌侧面，偏左侧面向右前方。",
+  "subject_posture": "端坐，单手持小茶杯，头部微抬，视线望向斜上方。",
+  "subject_expression": "表情平静放松，带有思索沉醉的神态，略带微笑。",
+  "camera_position": "相机位于人物斜侧前方，视线高度基本与人物面部平齐。",
+  "perspective": "侧面平视，带来旁观者的客观感与亲近感。",
+  "focal_length_and_shot_size": "中长焦镜头，中景，突出人物与桌面茶具的互动。",
+  "composition": "对角线构图，桌面从左下向右后方延伸，引导视线至主体人物。",
+  "aperture_and_dof": "大光圈浅景深，前景食物虚化，背景环境虚化，主体人物清晰。",
+  "camera_effects_and_texture": "画面干净，色彩复古浓郁，无明显特效。",
+  "lighting": "柔和的侧逆光/顶侧光，面部有明确的受光面与阴影，增添立体感与氛围感。",
+  "tone_and_color_palette": "暖色调，低反差，以棕色、原木色调为主，点缀水果的暖橙/红色，复古温暖。"
+}

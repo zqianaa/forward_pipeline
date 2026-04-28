@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-树-落叶杉_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-树-落叶杉_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现人物与自然秋景交融的唯美、静谧氛围",
+  "scene": "秋季户外，水杉林中，树木生于清澈水面",
+  "subject_position": "位于画面中下方靠左，置于水杉树干之间，背靠湖面",
+  "subject_posture": "身体微侧，右手轻抚颈部衣领，头部微微上仰",
+  "subject_expression": "目光温柔眺望上方，表情恬静从容",
+  "camera_position": "中等距离，略低于人眼高度的微仰角拍摄",
+  "perspective": "平视略带仰视，突出人物的修长与背景树木的高大",
+  "focal_length_and_shot_size": "标准焦距，中景（七分身）",
+  "composition": "利用树干形成垂直引导线和画框，人物处于三分线交点附近",
+  "aperture_and_dof": "中等光圈，景深较深，人物与背景树木均基本清晰",
+  "camera_effects_and_texture": "画面中央带有视频播放键水印，无严重数字处理痕迹",
+  "lighting": "柔和的自然漫反射光，光线均匀，水面提供补光",
+  "tone_and_color_palette": "暖色调为主，高明度，人物白色大衣与金黄色树叶形成冷暖对比"
+}

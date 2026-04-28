@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-雪-雪地_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-雪-雪地_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现冬季户外的欢乐、活力与轻松愉快的氛围。",
+  "scene": "阳光明媚的雪地，背景有被雪覆盖的松树林。",
+  "subject_position": "主体位于画面视觉中心偏下，被周围的积雪包围，半卧在雪地中。",
+  "subject_posture": "身体前倾，一手伸向镜头，另一手高高举起扬雪，动感十足。",
+  "subject_expression": "闭着一只眼睛，笑容灿烂，表现出俏皮与开心的情绪。",
+  "camera_position": "近距离，中低角度拍摄，贴近主体。",
+  "perspective": "微微仰拍，增强主体的活力感与画面的张力。",
+  "focal_length_and_shot_size": "广角镜头，中近景，强调透视感（伸出的手显大）。",
+  "composition": "动态对角线构图（举起的手臂），前景雪花增强空间纵深感。",
+  "aperture_and_dof": "大光圈浅景深，背景树林和散落的雪花呈现虚化，主体清晰。",
+  "camera_effects_and_texture": "有明显的光斑（镜头眩光）和雪花飞舞的动态模糊效果。",
+  "lighting": "明亮的自然逆光/侧逆光，阳光从背景照射，在雪花和发丝上形成高光。",
+  "tone_and_color_palette": "高光调，高反差。以冷色调（蓝色天空、衣服）与白色雪景为主，肤色带来暖色对比。"
+}

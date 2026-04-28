@@ -1,0 +1,19 @@
+{
+  "key": "滨田英明-人像-花树_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/滨田英明-人像-花树_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达儿童在自然环境中的纯真与宁静，营造温馨、通透的春日氛围。",
+  "scene": "盛开着白色花朵的树下，背景是明亮的天空。",
+  "subject_position": "主体位于画面右下方三分之一处，背景为虚化的树枝与花朵。",
+  "subject_posture": "低头看向下方，身体微微前倾，姿态放松。",
+  "subject_expression": "闭着眼睛或向下看，神态平静、专注而略带呆萌。",
+  "camera_position": "中等距离平视拍摄，略带轻微仰角以带入更多树冠视野。",
+  "perspective": "平视视角，带来客观、亲近且平等的视觉感受。",
+  "focal_length_and_shot_size": "标准至中长焦，半身近景。",
+  "composition": "右下角三分法构图，背景树枝形成一定的放射状引导线增强画面张力。",
+  "aperture_and_dof": "大光圈浅景深，背景枝叶呈现明显的柔和虚化效果。",
+  "camera_effects_and_texture": "画面十分纯净，带有轻微的日系胶片质感及高光溢出效果。",
+  "lighting": "柔和的自然漫反射光，整体光照均匀，背景明亮形成淡淡的逆光/侧逆光感。",
+  "tone_and_color_palette": "高调、低反差。整体为明快的浅色调，以低饱和的白、灰及轻微的暖黄色为主。"
+}

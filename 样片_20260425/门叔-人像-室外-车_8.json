@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室外-车_8",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室外-车_8.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现轻松、清新的户外休闲氛围，突出年轻活力与产品（可能为饮料或汽车）的结合。",
+  "scene": "阳光明媚的户外，背景为绿树与草地，旁边停有一辆蓝灰色汽车。",
+  "subject_position": "主体位于画面左侧中景，身体依傍在右侧的汽车前部，背景为自然环境。",
+  "subject_posture": "身体侧向站立，略微向后倾靠在车身，左手举起矿泉水瓶正在饮水。",
+  "subject_expression": "闭着眼睛，表情放松、享受，呈现出解渴、舒畅的状态。",
+  "camera_position": "中近距离，略低于主体视线的水平位置拍摄。",
+  "perspective": "平视偏微微仰视，强调主体的高挑与从容的姿态。",
+  "focal_length_and_shot_size": "中长焦镜头；中景/七分身景别，兼顾人物动作与车辆局部。",
+  "composition": "采用三分法构图，人物占据左边三分之二，右侧为车辆引导线，背景虚化增加层次。",
+  "aperture_and_dof": "大光圈，浅景深，背景的树木和草地被虚化，以突出前景的人物和车辆。",
+  "camera_effects_and_texture": "画面清晰锐利，无明显添加特效，整体呈现通透的高清现代数码质感。",
+  "lighting": "明朗的自然光，侧逆光（从左斜上方照射），人物轮廓有高光，面部受散射光照射较均匀。",
+  "tone_and_color_palette": "明快清新的冷暖对比色调，以蓝白（衣服、车辆、天空）和绿色（背景）为主，色彩饱和度适中。"
+}

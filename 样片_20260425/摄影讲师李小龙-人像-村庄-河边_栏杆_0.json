@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-村庄-河边_栏杆_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-村庄-河边_栏杆_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达一种静谧、古典与自然交融的清冷氛围。",
+  "scene": "阴天下的乡村风景，有河流、石桥、远山与传统民居。",
+  "subject_position": "主体位于画面下半部分，坐在石桥边缘，背景为水面与远山。",
+  "subject_posture": "身体微侧坐于石拱上，一手持团扇，一手撑在石头上，头部仰望。",
+  "subject_expression": "神情淡然，目光望向画外上方，略带忧郁或沉思。",
+  "camera_position": "中等距离，略低的平视角度。",
+  "perspective": "平视视角，带来客观沉静的观察感。",
+  "focal_length_and_shot_size": "标准至中长焦镜头，中景。",
+  "composition": "居中偏左构图，结合后方的河流与远山形成纵深感。",
+  "aperture_and_dof": "大光圈浅景深，背景（村落与山脉）有明显的自然虚化。",
+  "camera_effects_and_texture": "画面柔和，无明显特殊特效或强烈颗粒感。",
+  "lighting": "柔和的阴天自然散漫光，光线均匀，无强烈阴影。",
+  "tone_and_color_palette": "低饱和度的冷青色调为主，高雅清冷，低反差柔和影调。"
+}

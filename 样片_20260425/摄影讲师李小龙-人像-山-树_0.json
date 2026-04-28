@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-山-树_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-山-树_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现青春活力与轻松愉悦的户外休闲氛围。",
+  "scene": "阳光明媚的户外林荫道，两侧有茂密的树木。",
+  "subject_position": "主体位于画面中央，占据中景和近景空间，背景为林荫道。",
+  "subject_posture": "身体微微倾斜，一手高举帽子，一手向侧下方伸展，充满动感。",
+  "subject_expression": "面带微笑，神态轻松自信，眼神与镜头互动。",
+  "camera_position": "中近距离，轻微仰拍角度（低于眼平线）。",
+  "perspective": "轻微仰拍拉长了主体身形，增强了画面的张力与活力感。",
+  "focal_length_and_shot_size": "标准至广角焦距，半身/中景景别。",
+  "composition": "居中构图，背景树木形成自然的引导线和框架，突出主体。",
+  "aperture_and_dof": "中等光圈，背景有一定虚化但保留了树林的环境特征（中等景深）。",
+  "camera_effects_and_texture": "无明显特效，画面清晰锐利。",
+  "lighting": "明亮的自然光，顶光/侧顶光穿过树叶形成斑驳的光影，光质较硬。",
+  "tone_and_color_palette": "高调明快，色彩鲜艳，以自然绿和人物服装的灰白色为主，饱和度较高。"
+}

@@ -1,0 +1,4 @@
+1. python extract_by_category.py --json_dir hucai-simoo_sample_cases/gemini_caption_tags/ --tar_dir hucai-simoo_sample_cases/ --tags_file /home/dyvm6xra/dyvm6xrauser04/zian/tags_v2.json --output_dir hucai_test 
+2. python copy_and_duplicate.py -i /home/dyvm6xra/dyvm6xrauser04/zian/unsplash_caption/hucai_test -j /home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425(所有样片extract出来的json folder) -o lingbot_v0/hucai_test/original_images(可以直接衔接我们的data api)
+3. 然后就是跑我们的data api，先resize再gen instruction和nbp，不同的是生图和intruction的时候需要额外给一个样片json folder的路径，就是样片_20260425,然后他就会自己去匹配了
+4. data_api里面我修改过的file都放在data_api那个文件夹里了，应该把几个copy到你的data_api里就能直接用了，跑zian_full_call_parallel就行了

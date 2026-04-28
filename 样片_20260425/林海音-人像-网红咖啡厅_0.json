@@ -1,0 +1,19 @@
+{
+  "key": "林海音-人像-网红咖啡厅_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/林海音-人像-网红咖啡厅_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "捕捉城市餐厅内闲适静谧的日常餐饮生活片段。",
+  "scene": "拥有大面积网格玻璃窗的复古风格餐厅内部，可见窗外欧式建筑街道。",
+  "subject_position": "位于画面中景，中心偏右的窗边卡座处。",
+  "subject_posture": "侧身端坐，手部正举至嘴边，呈进食或饮水姿态。",
+  "subject_expression": "侧脸显得平静、自然且专注。",
+  "camera_position": "距离主体有一定距离的室内平视位置。",
+  "perspective": "平视视角，营造出客观旁观且具代入感的氛围。",
+  "focal_length_and_shot_size": "标准至中长焦距，中景景别。",
+  "composition": "利用前景虚化的桌椅与清晰明亮的窗户边界形成框架引导，空间层次分明。",
+  "aperture_and_dof": "大光圈浅景深，前景桌面重度虚化，突出中景人物。",
+  "camera_effects_and_texture": "null",
+  "lighting": "主要光源为窗外射入的自然柔和侧光，室内伴有微弱环境反射光，形成明暗反差。",
+  "tone_and_color_palette": "整体偏暗调，反差较大；室内暖棕色皮质与窗外出青冷色调形成对比。"
+}

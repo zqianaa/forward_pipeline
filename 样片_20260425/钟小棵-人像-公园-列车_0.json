@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-公园-列车_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-公园-列车_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现人物在宏大、超现实工业环境中的独立与洒脱感。",
+  "scene": "户外空地，四周竖立着几节绿皮火车车厢，天空晴朗有薄云。",
+  "subject_position": "主体位于画面中下部，处于竖立的火车车厢包围之中。",
+  "subject_posture": "侧身站立，回头看向镜头，单手插兜，姿态随性放松。",
+  "subject_expression": "表情平静，眼神直视镜头，带有略微的冷峻感。",
+  "camera_position": "近距离，极低角度仰拍。",
+  "perspective": "强烈的仰视视角，夸张了周围车厢的高度，带来视觉压迫感与超现实感。",
+  "focal_length_and_shot_size": "超广角镜头，全身/中远景，透视形变明显。",
+  "composition": "汇聚线构图与中心构图结合，竖立的车厢向天空汇聚，引导视线至主体与天空。",
+  "aperture_and_dof": "小光圈，大景深，前景杂草、主体及背景车厢均清晰。",
+  "camera_effects_and_texture": "画面清晰锐利，无明显特效，带有轻微的透视拉伸感。",
+  "lighting": "自然光，明亮的散射光，光线充足且均匀。",
+  "tone_and_color_palette": "明亮的高调画面，色彩鲜明，以天空蓝、车厢暗绿和人物黑白着装为主。"
+}

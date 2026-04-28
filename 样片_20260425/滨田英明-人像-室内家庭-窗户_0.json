@@ -1,0 +1,19 @@
+{
+  "key": "滨田英明-人像-室内家庭-窗户_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/滨田英明-人像-室内家庭-窗户_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达温馨的家庭日常与亲密无间的陪伴氛围。",
+  "scene": "明亮的室内空间，靠近大面积采光的窗户。",
+  "subject_position": "位于画面中央，三人紧密依偎，占据大部分画幅。",
+  "subject_posture": "母亲居中手持手机，两侧孩童身体前倾凑近观看。",
+  "subject_expression": "三人神态自然柔和，目光统一专注向下注视手机。",
+  "camera_position": "平视机位，近距离拍摄。",
+  "perspective": "平视视角，拉近观者与被摄者的距离，显得亲切客观。",
+  "focal_length_and_shot_size": "标准焦距，半身近景。",
+  "composition": "三角形构图，三人头部构成稳固结构，视线汇聚于一点。",
+  "aperture_and_dof": "大光圈浅景深，背景窗格及右侧孩童产生轻微虚化。",
+  "camera_effects_and_texture": "明显的镜头眩光与高光溢出，画面呈现柔雾质感。",
+  "lighting": "强烈的自然侧逆光，提供漫射柔光及人物轮廓光。",
+  "tone_and_color_palette": "高调低反差，整体呈现暖调、低饱和度的日系清新色彩。"
+}

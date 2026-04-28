@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-车内-泡泡_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-车内-泡泡_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达青春、梦幻、轻松愉悦的心情与自由感。",
+  "scene": "行驶或停泊的汽车后座，窗外有绿植背景。",
+  "subject_position": "主体位于画面左侧偏中，靠在车窗边缘，占据主要视觉中心。",
+  "subject_posture": "单手向上伸展抓住车窗上方，另一手怀抱花束，身体放松后仰。",
+  "subject_expression": "闭着眼睛，嘴角微微上扬，呈现享受与惬意的微观情绪。",
+  "camera_position": "相机位于车内另一侧，略低或与被摄者齐平的位置拍摄。",
+  "perspective": "平视带微仰视，产生亲近且略带梦幻感的主观视角。",
+  "focal_length_and_shot_size": "标准至中短焦距，中景构图，展示人物半身及部分腿部环境。",
+  "composition": "利用车窗形成框架构图，肥皂泡作为前景和中景增加空间层次感。",
+  "aperture_and_dof": "大光圈浅景深，窗外背景中度虚化，前景肥皂泡有虚化光斑。",
+  "camera_effects_and_texture": "画面充满漂浮的肥皂泡，部分呈现折射彩光，有轻微梦幻柔焦感。",
+  "lighting": "柔和的自然漫射光为主，脸部受窗外侧光照亮，光质柔和。",
+  "tone_and_color_palette": "整体高调，色彩明快。以温暖的黄绿调为主，搭配白衣与彩色泡泡形成温馨感。"
+}

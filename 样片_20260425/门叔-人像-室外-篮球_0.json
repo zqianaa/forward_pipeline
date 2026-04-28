@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室外-篮球_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室外-篮球_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达青春、阳光与安静沉思的氛围。",
+  "scene": "户外的运动场或公园，背景有阳光穿透树叶的光斑。",
+  "subject_position": "主体位于画面左侧偏中心，下巴靠在右下方的篮球上。",
+  "subject_posture": "侧脸示人，下巴轻轻搁在手中的彩色篮球上。",
+  "subject_expression": "眼神偏离镜头，显得平静且有些出神或凝思。",
+  "camera_position": "近距离拍摄，略低于主体的视平线。",
+  "perspective": "微仰视平拍，带来亲切且略带仰望的青春感。",
+  "focal_length_and_shot_size": "中长焦镜头，头部特写景别（Close-up）。",
+  "composition": "侧面居中构图，篮球作为前景引导，背景留白。",
+  "aperture_and_dof": "大光圈浅景深，背景重度虚化，形成柔和的光斑。",
+  "camera_effects_and_texture": "轻微的镜头柔光效果与逆光边缘光晕，画面质感细腻。",
+  "lighting": "柔和的侧逆光/轮廓光，勾勒出头发与脸部边缘的金色光泽。",
+  "tone_and_color_palette": "暖色调、低反差高调画面；日系柔和色彩，以暖黄和浅蓝为主。"
+}

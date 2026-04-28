@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-滑雪_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-滑雪_1.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现青春活力与冬季户外运动的酷飒氛围。",
+  "scene": "冬季户外雪道，背景可见被积雪覆盖的山丘和树林。",
+  "subject_position": "主体居中，位于中景，前方有滑雪板作为前景遮挡。",
+  "subject_posture": "倾斜半躺在雪地中，双手自然垂放，姿态放松。",
+  "subject_expression": "目光直视镜头，表情平静自信略带酷感。",
+  "camera_position": "极低角度仰拍，贴近雪地和滑雪板。",
+  "perspective": "低视角仰拍，带来视觉冲击力和对主体的仰望感。",
+  "focal_length_and_shot_size": "广角镜头，全身/中远景，带有透视形变。",
+  "composition": "对角线构图与前景框架引导，滑雪板底部形成强烈前景虚化。",
+  "aperture_and_dof": "大光圈浅景深，前景滑雪板和远景山林均被虚化。",
+  "camera_effects_and_texture": "镜头捕捉到飘落的雪花形成的散景斑点。",
+  "lighting": "柔和的自然漫反射光（阴天或雾天雪地环境）。",
+  "tone_and_color_palette": "冷色调为主，高曝光，蓝白对比凸显清新冰雪感。"
+}

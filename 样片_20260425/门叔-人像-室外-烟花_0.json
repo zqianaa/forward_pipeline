@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室外-烟花_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室外-烟花_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达浪漫、温馨且带有一丝迷幻的夜景人像氛围。",
+  "scene": "夜晚的户外场景，背景有城市或灯光水景的虚化散景。",
+  "subject_position": "主体位于画面左侧偏中位置，占据画面大半部分，与背景形成前景关系。",
+  "subject_posture": "侧身回眸，手持燃烧的仙女棒。",
+  "subject_expression": "眼神清澈，直视镜头，表情柔和微带沉静。",
+  "camera_position": "近距离，与主体视线基本齐平。",
+  "perspective": "平视视角，带来亲密感与互动感。",
+  "focal_length_and_shot_size": "中长焦，近景/特写。",
+  "composition": "三分法构图，背景光斑与主体形成虚实对比，仙女棒火花点缀画面。",
+  "aperture_and_dof": "大光圈浅景深，背景呈现圆润的散景光斑。",
+  "camera_effects_and_texture": "背景明显的圆形光斑（Bokeh效），画面清晰细腻。",
+  "lighting": "复合光源：环境暗光，右侧有暖色侧光照亮面部与肩部，下方仙女棒提供局部补光。",
+  "tone_and_color_palette": "暖色调为主，高反差。肤色暖橘与背景冷蓝/绿形成冷暖对比。"
+}

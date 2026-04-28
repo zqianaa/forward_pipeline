@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-街景-树_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-街景-树_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达温馨、甜美可爱的冬日夜景人像氛围。",
+  "scene": "夜晚的户外街道，背景有明亮的黄色秋季/冬日树叶在灯光下闪耀。",
+  "subject_position": "主体位于画面视觉中心偏右，占据大部分前景，填满中下部空间。",
+  "subject_posture": "侧身站立，头部回眸看向镜头，双手抱在胸前，姿态蜷缩保暖。",
+  "subject_expression": "面带浅笑，眼神明亮柔和，透露出甜美与亲切感。",
+  "camera_position": "相机距离主体适中，大约在视平线位置进行拍摄。",
+  "perspective": "平视角度，带来自然、亲近的互动感和客观真实的视觉体验。",
+  "focal_length_and_shot_size": "中长焦镜头，半身人像中景，突出人物主体。",
+  "composition": "三分法构图，背景树干提供垂直引导线，人物与背景形成色彩与质感对比。",
+  "aperture_and_dof": "大光圈浅景深，背景树叶及灯光呈明显的虚化光斑。",
+  "camera_effects_and_texture": "画面有轻微的柔光效果，背景光斑圆润。人物毛绒材质质感柔和。",
+  "lighting": "柔和的人造环境光结合可能的前方补光，侧逆光勾勒人物毛绒边缘，形成轮廓光。",
+  "tone_and_color_palette": "以黄色与白色的暖色调为主，高对比度的蓝色夜空作为冷色点缀，色彩明快饱和。"
+}

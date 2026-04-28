@@ -1,0 +1,19 @@
+{
+  "key": "滨田英明-人像-草地_草甸_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/滨田英明-人像-草地_草甸_1.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "传达童真无邪、温馨自由的日常玩耍氛围。",
+  "scene": "阳光明媚、长满金色枯草的户外原野。",
+  "subject_position": "位于画面右侧三分线上，嵌于前景虚化的草丛中。",
+  "subject_posture": "双臂张开保持平衡，身体微微前倾，头部向下倾斜。",
+  "subject_expression": "表情平静且专注，视线向下注视着脚下的草地。",
+  "camera_position": "接近儿童身高的平视角度，中近距离拍摄。",
+  "perspective": "孩童高度的平视视角，带来亲切、平等的视觉感受。",
+  "focal_length_and_shot_size": "标准至中长焦镜头，全身/中景景别。",
+  "composition": "三分法构图，主体右置，左侧大量高光留白营造呼吸感。",
+  "aperture_and_dof": "大光圈浅景深，背景山丘与前景草叶均呈现柔和虚化。",
+  "camera_effects_and_texture": "强烈的逆光冲光产生镜头眩光，画面具有柔光滤镜般的质感。",
+  "lighting": "强烈的阳光侧逆光，造成左侧高光溢出并为主体勾勒轮廓。",
+  "tone_and_color_palette": "高调与低反差影调，整体呈现温暖柔和的暖黄与亮白色调。"
+}

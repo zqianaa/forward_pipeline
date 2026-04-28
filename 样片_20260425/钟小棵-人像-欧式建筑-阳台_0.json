@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-欧式建筑-阳台_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-欧式建筑-阳台_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现轻松惬意的生活日常，带有一丝俏皮的视觉传达。",
+  "scene": "户外阳光明媚的古典风格长廊阳台。",
+  "subject_position": "位于画面右下方偏中，倚靠在黑色金属栏杆旁。",
+  "subject_posture": "身体微微前倾，双臂搭在栏杆上，姿态放松舒展。",
+  "subject_expression": "面部表情平静略带慵懒，目光直视镜头。",
+  "camera_position": "稍远距离，轻微仰仰角拍摄。",
+  "perspective": "仰拍视角凸显建筑的高大，同时使主体显得自信、突出。",
+  "focal_length_and_shot_size": "中长焦镜头，展现全身及建筑环境的远景。",
+  "composition": "利用建筑的柱子和屋檐形成强烈的斜向引导线，将视线引向主体。",
+  "aperture_and_dof": "中小光圈，景深较深，前景主体与背景建筑均清晰可见。",
+  "camera_effects_and_texture": null,
+  "lighting": "柔和明亮的太阳侧光，投射出清晰的建筑阴影，轮廓光明显。",
+  "tone_and_color_palette": "整体明亮的高光反差，色彩以温暖的米色建筑与澄澈的蓝天形成对比。"
+}

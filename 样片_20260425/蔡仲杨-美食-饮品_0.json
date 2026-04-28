@@ -1,0 +1,19 @@
+{
+  "key": "蔡仲杨-美食-饮品_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/蔡仲杨-美食-饮品_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "传达秋季温暖、惬意的生活方式与休闲氛围。",
+  "scene": "室内木质桌面背景，带有拉花咖啡与墨镜等静物。",
+  "subject_position": "咖啡杯位于画面正下方，墨镜在其右后方，占据画面的主要视觉重心。",
+  "subject_posture": "null",
+  "subject_expression": "null",
+  "camera_position": "近距离，中高角度斜向下拍摄。",
+  "perspective": "俯拍，营造出一种观看桌面静物的客观与日常感。",
+  "focal_length_and_shot_size": "中长焦距，特写景别。",
+  "composition": "对角线/三角形构图，咖啡与墨镜形成前后呼应，留白文字区域平衡画面。",
+  "aperture_and_dof": "大光圈浅景深，咖啡杯清晰，背景墨镜及桌面纹理虚化。",
+  "camera_effects_and_texture": "null",
+  "lighting": "柔和的侧光，在咖啡杯左侧产生自然阴影，凸显立体感与质感。",
+  "tone_and_color_palette": "暖调、低反差，以棕色木纹与咖啡色为主，辅以白色，色彩柔和统一。"
+}

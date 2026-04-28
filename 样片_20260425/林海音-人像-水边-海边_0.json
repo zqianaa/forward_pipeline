@@ -1,0 +1,19 @@
+{
+  "key": "林海音-人像-水边-海边_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/林海音-人像-水边-海边_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达一种宁静、开阔与自我审视的旅行意境。",
+  "scene": "退潮后的海滩，远景为依山而建的城市建筑群及重叠的山峦。",
+  "subject_position": "主体位于画面视觉中心，站在水面之上，产生镜像倒影。",
+  "subject_posture": "双手自然垂放，身正挺拔，静止站立。",
+  "subject_expression": "面部表情平静，眼神直视镜头，略带疏离感。",
+  "camera_position": "中远距离拍摄，机位较低，贴近水面。",
+  "perspective": "平视偏仰拍，强调主体的修长与环境的开阔。",
+  "focal_length_and_shot_size": "中长焦镜头，展现全景/远景，压缩了背景空间。",
+  "composition": "中心对称构图，利用水面镜像形成上下呼应，前景留白。",
+  "aperture_and_dof": "较小光圈，大景深，确保主体、倒影与背景城市、山脉均清晰。",
+  "camera_effects_and_texture": null,
+  "lighting": "柔和的自然光，侧光或侧逆光，勾勒出主体轮廓及背景山体的立体感。",
+  "tone_and_color_palette": "暖色调为主，金黄色的阳光洒在山体与水面，服装纯白形成视觉焦点。"
+}

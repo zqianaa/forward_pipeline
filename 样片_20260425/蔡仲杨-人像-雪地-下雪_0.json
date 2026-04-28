@@ -1,0 +1,19 @@
+{
+  "key": "蔡仲杨-人像-雪地-下雪_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/蔡仲杨-人像-雪地-下雪_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达浪漫唯美、内敛温情的恋爱氛围。",
+  "scene": "被积雪覆盖的静谧树林雪地。",
+  "subject_position": "一男一女并排位于画面中央，居中偏下，身后是雪松背景。",
+  "subject_posture": "两人单手撑黑伞，另一只手牵手，正向镜头方向漫步。",
+  "subject_expression": "面部神态平静恬淡，视线微微向下，带有含蓄的温情。",
+  "camera_position": "较低的角度，位于两人正前方。",
+  "perspective": "平视/微仰视，突显人物主体的修长与画面的纵深感。",
+  "focal_length_and_shot_size": "中长焦镜头，全身景别。",
+  "composition": "居中轴线对称构图，大面积留白，下方铺垫文字增强海报感。",
+  "aperture_and_dof": "大光圈浅景深，远处的雪松背景呈现柔和虚化。",
+  "camera_effects_and_texture": "画面前景有细微的雪花飘落效果，可能为后期特效或真实雪景。",
+  "lighting": "柔和的漫反射自然光（多云/雪天光线），光比较小，光质均匀。",
+  "tone_and_color_palette": "冷调高明度画面，黑白色调对比强烈，辅以红色书法字体点缀。"
+}

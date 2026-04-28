@@ -1,0 +1,19 @@
+{
+  "key": "林海音-人像-都市夜景_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/林海音-人像-都市夜景_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现都市夜晚的浪漫与活力，突出模特的明媚与自信。",
+  "scene": "都市夜景，似乎在天桥或阶梯处，背景有明亮的建筑或桥梁灯光。",
+  "subject_position": "位于画面中心，占据主要视觉空间，背景为虚化的城市夜景。",
+  "subject_posture": "右手撑着透明雨伞，左手轻提裙摆，身体微微呈现动态姿势。",
+  "subject_expression": "面带灿烂微笑，眼神低垂稍向侧边看，流露自然愉悦的情绪。",
+  "camera_position": "与主体上半身基本平齐的正面中近距离拍摄。",
+  "perspective": "平视视角，带来亲切自然的互动感。",
+  "focal_length_and_shot_size": "中长焦镜头，中景（大腿以上）。",
+  "composition": "中心构图，雨伞的弧线与人物形成视觉焦点，背景灯带形成横向层次。",
+  "aperture_and_dof": "极大光圈，极浅景深，背景灯光形成强烈的光斑虚化。",
+  "camera_effects_and_texture": "轻微的光晕效应（可能因镜头或雨水反光引起），画面有柔雾感。",
+  "lighting": "复杂的夜景人造光，主光从正面偏上照亮面部，背景有冷暖对比的霓虹轮廓光。",
+  "tone_and_color_palette": "冷暖对比强烈的高彩度色彩，红裙与冷蓝色夜景背景形成互补色视觉冲击。"
+}

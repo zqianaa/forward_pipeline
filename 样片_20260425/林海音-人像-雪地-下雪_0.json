@@ -1,0 +1,19 @@
+{
+  "key": "林海音-人像-雪地-下雪_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/林海音-人像-雪地-下雪_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现冬季户外的清新、纯洁与人像的自然唯美。",
+  "scene": "冬季户外雪景，背景为干枯的树林与远山。",
+  "subject_position": "位于画面中央稍靠左侧，坐在雪地上，前后景被雪遮挡包围。",
+  "subject_posture": "身体微侧，侧向镜头，双手轻握放在腿部前方。",
+  "subject_expression": "目光看向侧方，表情柔和、略带微笑。",
+  "camera_position": "较低角度，平行于主体视线或略低。",
+  "perspective": "平视视角，带来自然且亲近的观察感。",
+  "focal_length_and_shot_size": "中长焦镜头，中景人像。",
+  "composition": "利用右侧虚化的前景雪作为框架，形成纵深层次与对比。",
+  "aperture_and_dof": "大光圈浅景深，前景雪花重度虚化，背景树林也被有效虚化。",
+  "camera_effects_and_texture": "画面中间有白色的UI播放按钮叠加，无特殊摄影特效。",
+  "lighting": "明亮的自然光，带有侧光或侧逆光效果，轮廓清晰。",
+  "tone_and_color_palette": "整体高调，色彩以白色（雪、衣服）与冷色（蓝天、蓝色内搭）为主，伴有枯木的暖棕色系。"
+}

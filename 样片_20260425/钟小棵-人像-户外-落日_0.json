@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-户外-落日_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-户外-落日_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达自由、奔放的情感，与自然夕阳交相辉映的唯美氛围。",
+  "scene": "户外日落时分，透过帐篷或遮挡物向外看的草地景象。",
+  "subject_position": "位于画面中央，被前景的三角形框架包围，处于中景位置。",
+  "subject_posture": "背对镜头，双臂张开，呈奔跑或跳跃的动态姿势。",
+  "subject_expression": null,
+  "camera_position": "低角度拍摄，贴近地面。",
+  "perspective": "仰视视角，增强主体的跳跃感与天空的辽阔感。",
+  "focal_length_and_shot_size": "标准至中长焦，全身全景/中远景。",
+  "composition": "框架构图（前景形成三角形遮挡），对称性强，主体位于中心。",
+  "aperture_and_dof": "大光圈浅景深，前景框架和地面草地有一定虚化。",
+  "camera_effects_and_texture": "明显的镜头逆光眩光（耀斑）和光晕效果。",
+  "lighting": "强烈的自然逆光（夕阳直射），主体形成纯黑色剪影。",
+  "tone_and_color_palette": "暖色调，高反差剪影，以橙黄色、金黄色为主，呈现浓烈的日落色彩。"
+}

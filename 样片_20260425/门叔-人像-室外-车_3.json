@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室外-车_3",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室外-车_3.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现人物冷峻、优雅的时尚气质与动态瞬间。",
+  "scene": "户外的草地，停着一辆打开车门的黑色汽车，天空中飘落白色花瓣。",
+  "subject_position": "主体位于画面中央偏右，背靠汽车，身处前景飘落的花瓣之中。",
+  "subject_posture": "一手搭在车门框上，身体微仰，双腿交叉站立，姿态放松。",
+  "subject_expression": "眉眼微低，表情冷峻，视线略微向下看。",
+  "camera_position": "中等距离，略低于人眼高度的微仰拍。",
+  "perspective": "微仰视，凸显人物修长身形与沉稳气场。",
+  "focal_length_and_shot_size": "标准至中长焦，全身景别。",
+  "composition": "中心构图，结合飘落的花瓣形成动态的前景框架，丰富空间层次。",
+  "aperture_and_dof": "大光圈浅景深，背景山体微虚，前景花瓣产生运动模糊。",
+  "camera_effects_and_texture": "飘落的花瓣带有明显的运动模糊效果。",
+  "lighting": "柔和的自然漫反射光（阴天），光线均匀，无强烈阴影。",
+  "tone_and_color_palette": "冷色调为主，黑白服装与黑色汽车形成强烈对比，点缀草地的绿色。"
+}

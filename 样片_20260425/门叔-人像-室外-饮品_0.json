@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室外-饮品_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室外-饮品_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现青春活力与轻盈感，可能为饮料产品宣传。",
+  "scene": "明亮的户外环境，背景可见模糊的建筑和蓝天。",
+  "subject_position": "主体占据画面中心偏右位置，前景为手持的易拉罐。",
+  "subject_posture": "倾斜头部，手持饮料罐靠近脸部，姿态轻松自然。",
+  "subject_expression": "面带微笑，眼神明亮直视镜头，情绪愉悦活泼。",
+  "camera_position": "近距离拍摄，略微带有一点仰角。",
+  "perspective": "平视偏仰角，拉近与观众的距离，增加亲切感和活力。",
+  "focal_length_and_shot_size": "中等偏广角焦距，特写景别（人物脸部与产品）。",
+  "composition": "主体充满画面，易拉罐形成前景引导，斜线构图增加动感。",
+  "aperture_and_dof": "大光圈浅景深，人物发丝和背景出现明显虚化。",
+  "camera_effects_and_texture": "画面有轻微的柔光效果，可能带有一点镜头眩晕带来的高调感。",
+  "lighting": "柔和充足的自然日照，带有明显的侧逆光产生发丝轮廓光。",
+  "tone_and_color_palette": "高调，明快；以暖色调（粉色、肤色）为主，辅以天空的冷色对比。"
+}

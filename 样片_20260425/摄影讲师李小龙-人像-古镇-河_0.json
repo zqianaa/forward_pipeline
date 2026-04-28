@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-古镇-河_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-古镇-河_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现个人在江南水乡的悠然旅行体验与打卡记录。",
+  "scene": "江南传统水乡古镇（乌镇），包含运河、乌篷船与两岸古建筑。",
+  "subject_position": "位于画面右下方前景，坐在桥边俯瞰河道。",
+  "subject_posture": "身体微侧，坐在石栏旁，左手持打开的折扇，头部转向左侧望向河道。",
+  "subject_expression": null,
+  "camera_position": "中近距离，略高于主体视线的微俯拍。",
+  "perspective": "微俯视角，拉开前景人物与背景河道的空间纵深，带有旁观记录感。",
+  "focal_length_and_shot_size": "标准镜头，中景。",
+  "composition": "对角线与引导线构图并用，河道引导视线延伸，前景人物与画面左上角文字形成对角呼应。",
+  "aperture_and_dof": "中等光圈，前景清晰，背景有轻微的自然景深虚化。",
+  "camera_effects_and_texture": null,
+  "lighting": "柔和的自然漫射光，无强烈阴影，推测为多云或非直射阳光时段。",
+  "tone_and_color_palette": "整体明朗的高调，色彩以自然的青绿色（水面）、灰黑色（建筑）与人物的亮白色形成对比。"
+}

@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-古城_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-古城_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达轻松闲适的旅行氛围与享受阳光的愉悦情绪。",
+  "scene": "阳光明媚的户外，背景为传统中式多层飞檐建筑与石砖墙。",
+  "subject_position": "主体位于画面中下部，作为前景占据较大比例，背景为古建筑。",
+  "subject_posture": "身体微后倾坐于石台上，双臂自然下垂撑在两侧，头部后仰。",
+  "subject_expression": "双眼微闭，表情放松，享受阳光。",
+  "camera_position": "中近距离，略带低角度仰拍。",
+  "perspective": "轻微仰视视角，突显主体的悠闲感，同时展现背景建筑的高耸。",
+  "focal_length_and_shot_size": "广角镜头，中景。",
+  "composition": "三角形构图，人物与背景建筑形成层次感，引导视线从人物延伸至塔楼。",
+  "aperture_and_dof": "中小光圈，深景深，人物与背景均保持清晰。",
+  "camera_effects_and_texture": "无明显特效，画质清晰，细节锐利。",
+  "lighting": "强烈的自然直射光，硬光源，典型的前侧光，产生明显阴影。",
+  "tone_and_color_palette": "高饱和度亮调，大面积的蔚蓝天空与人物衣着的蓝白色调形成呼应。"
+}

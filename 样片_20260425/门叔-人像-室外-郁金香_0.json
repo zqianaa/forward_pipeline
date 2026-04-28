@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室外-郁金香_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室外-郁金香_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达青春、活力与自然的生机，带有轻松和向上的情绪氛围。",
+  "scene": "户外环境，天空作为纯净背景，前景有黄色郁金香和带有涂鸦的低矮墙面。",
+  "subject_position": "主体居中偏上，位于前景郁金香之后、天空背景之前，形成明确的层次。",
+  "subject_posture": "头部微微上仰，身体略向左侧转，头发随风扬起。",
+  "subject_expression": "表情自然放松，目光向上方眺望，略显沉醉与惬意。",
+  "camera_position": "采用低角度仰拍，相机低于主体视线。",
+  "perspective": "仰拍视角凸显主体的修长与轻盈感，天空背景使画面更显开阔。",
+  "focal_length_and_shot_size": "标准或略带广角的焦距，人物中景结合前景特写。",
+  "composition": "前景框架构图（郁金香包围），中心构图突出主体，色彩对比鲜明。",
+  "aperture_and_dof": "大光圈浅景深，前景郁金香虚化，主体清晰，背景天空纯净无干扰。",
+  "camera_effects_and_texture": "头发有轻微的动态模糊捕捉（风吹效果），整体画面清晰度高，质感细腻。",
+  "lighting": "柔和的自然光，光线充足且均匀，可能带有微侧逆光勾勒轮廓。",
+  "tone_and_color_palette": "高光调，高反差。色彩明快，黄色郁金香与蓝白天穹形成鲜艳对比。"
+}

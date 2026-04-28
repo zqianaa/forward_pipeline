@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室内-门_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室内-门_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现人物的安静、深沉与内敛气质，具有一定的窥视感或故事感。",
+  "scene": "室内环境，带有结构性遮挡物（可能为门缝或隔断）。",
+  "subject_position": "主体位于画面中央偏左，被明亮的前景遮挡物夹持在中间的暗部区域。",
+  "subject_posture": "身体微侧，头部转向镜头，视线直切镜头。",
+  "subject_expression": "神态平静，眼神深邃专注，略带一丝忧郁或审视。",
+  "camera_position": "与人眼平齐的正前方中近距离拍摄。",
+  "perspective": "平视视角，拉近了观者与人物的心理距离，产生对视感。",
+  "focal_length_and_shot_size": "中长焦镜头，头部及肩胸部的特写/近景。",
+  "composition": "典型的前景框架构图，两侧的明亮遮挡物形成引导线，将视线集中于面部。",
+  "aperture_and_dof": "大光圈浅景深，前景框架和背景均有柔和虚化，主体面部清晰。",
+  "camera_effects_and_texture": "画面质感柔和，有一定的电影感，无明显特殊特效。",
+  "lighting": "柔和的暖色侧光/局部光，打在面部半侧，形成明暗对比与立体感。",
+  "tone_and_color_palette": "整体呈暖调，以金黄色与暗影的深色为主，对比度适中，色彩温和。"
+}

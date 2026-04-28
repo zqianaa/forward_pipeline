@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-餐厅-美食_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-餐厅-美食_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现轻松愉悦的日常聚餐氛围，强调女性的温婉与快乐。",
+  "scene": "室内餐厅环境，有餐桌、食物、花束及背景墙面装饰。",
+  "subject_position": "位于画面中景，居中略偏左，双手托腮倚靠在餐桌旁。",
+  "subject_posture": "身体微倾，双手交叠托住下巴，姿态放松自然。",
+  "subject_expression": "面带微笑，右眼微闭（Wink），传达俏皮与开心的情绪。",
+  "camera_position": "与主体视线基本齐平，中等距离拍摄。",
+  "perspective": "平视视角，拉近观看者与主体的心理距离，具有亲和力。",
+  "focal_length_and_shot_size": "标准焦距，中景构图，既展示人物又包含桌面环境。",
+  "composition": "采用居中构图，前景的大簇红玫瑰与丰富的餐食增加了画面层次与色彩对比。",
+  "aperture_and_dof": "中等光圈，景深较深，人物与前后的花束、食物均保持相对清晰。",
+  "camera_effects_and_texture": "无明显特效，手机或数码相机的常规清晰质感，带有些许美颜磨皮感。",
+  "lighting": "柔和的室内散射光，顶部有些许环境补光，人物面部受光均匀。",
+  "tone_and_color_palette": "整体影调明亮，以暖色调为主，红玫瑰、黄褐色饮品与人物肌肤形成温馨的色彩搭配。"
+}

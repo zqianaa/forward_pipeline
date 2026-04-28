@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-公园-梅花_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-公园-梅花_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达宁静、恬淡的春日氛围与唯美抒情的情感。",
+  "scene": "户外自然环境，背景为蓝天白云与模糊的粉色花海，上方有盛开的红梅枝条。",
+  "subject_position": "位于画面中下偏左，与右上角的花枝形成对角呼应，占画面约三分之一。",
+  "subject_posture": "侧身站立，双手背于身后，微微仰头面朝右上方。",
+  "subject_expression": "面部神情放松，双眼微闭，呈现恬静、享受的状态。",
+  "camera_position": "中距离，略低于人眼高度的微仰拍角度。",
+  "perspective": "微仰视，避开杂乱背景，利用天空留白，带来清新舒展的视觉感受。",
+  "focal_length_and_shot_size": "中长焦镜头，中景（半身像）。",
+  "composition": "对角线构图与对分组合，主体与右上方花枝平衡，背景大面积留白。",
+  "aperture_and_dof": "大光圈浅景深，前景清晰，地平线附近的花丛背景重度虚化。",
+  "camera_effects_and_texture": "无明显特效，画面纯净柔和，质感细腻。",
+  "lighting": "柔和的自然漫射光，无明显硬阴影，照明均匀，光比较小。",
+  "tone_and_color_palette": "高调明快，色彩以白、蓝为主，辅以红梅暖色点缀，整体清新柔和。"
+}

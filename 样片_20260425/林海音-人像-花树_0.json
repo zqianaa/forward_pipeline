@@ -1,0 +1,19 @@
+{
+  "key": "林海音-人像-花树_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/林海音-人像-花树_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达春季户外踏青的轻松、愉悦与清新氛围。",
+  "scene": "春日盛开满樱花的草坡，背景有粗壮的树干。",
+  "subject_position": "位于画面中下部，处于草木前景与樱花背景之间。",
+  "subject_posture": "身体微斜向前行走，一手抓包带，姿态放松。",
+  "subject_expression": "面带温婉微笑，眼神自然看向镜头，情绪愉悦。",
+  "camera_position": "相对主体略低的机位拍摄。",
+  "perspective": "轻微仰视视角，凸显人物修长感与环境的宏大。",
+  "focal_length_and_shot_size": "中长焦焦距，展现主体与环境关系的全景。",
+  "composition": "背景粗壮树干形成自然框架，主体位于画面中下。",
+  "aperture_and_dof": "大光圈浅景深，背景樱花与树木呈现柔和虚化。",
+  "camera_effects_and_texture": null,
+  "lighting": "柔和的漫反射自然光，主体面部受光均匀明快。",
+  "tone_and_color_palette": "清新明快的高调整体，以浅绿、灰白等低饱和色彩为主。"
+}

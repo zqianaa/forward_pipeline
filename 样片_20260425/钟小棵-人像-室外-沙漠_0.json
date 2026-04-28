@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-室外-沙漠_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-室外-沙漠_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达在广袤自然环境中的慵懒、平静与唯美感。",
+  "scene": "空旷起伏的沙漠环境，背景中有零星的稀疏沙生植物。",
+  "subject_position": "位于画面中下部，沿着沙丘脊线横向延展，被广阔的沙面包裹。",
+  "subject_posture": "俯卧于沙丘之上，上身微微撑起，手臂交叠垫于身前，头部侧倾。",
+  "subject_expression": "面部表情慵懒放松，眼神直视镜头，带有淡淡的宁静与柔和。",
+  "camera_position": "相机距离主体较近，顺着沙丘的坡度进行拍摄，带有轻微的仰视错觉（因斜坡导致）。",
+  "perspective": "略带倾斜的平视视角，配合沙丘线条打破了传统的水平平衡，带来动态的视觉流动感。",
+  "focal_length_and_shot_size": "推测为标准定焦镜头，景别介于半身中景与近景之间。",
+  "composition": "对角线构图，沙丘的边缘线贯穿画面，主体顺应线条排布，极简留白突出人物。",
+  "aperture_and_dof": "大光圈浅景深，前景沙面及远景沙丘均被虚化，焦点清晰落在人物面部。",
+  "camera_effects_and_texture": "画面顶部带有明显的镜头眩光（耀斑）和轻微的柔光感，整体画质柔和。",
+  "lighting": "强烈的自然逆光/侧逆光，阳光从画面左上方射入，在人物头发上形成高光边缘。",
+  "tone_and_color_palette": "整体呈暖色调中的高调，以大面积沙漠的暖黄色与人物衣着的浅蓝色形成冷暖对比，色彩柔和低对比度。"
+}

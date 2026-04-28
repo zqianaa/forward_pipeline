@@ -1,0 +1,19 @@
+{
+  "key": "蔡仲杨-人像-现代建筑_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/蔡仲杨-人像-现代建筑_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达都市青年在现代几何建筑环境中的孤独感与沉思状态。",
+  "scene": "现代都市广场，背景有具象的几何结构金属/玻璃幕墙建筑与阴天的天空。",
+  "subject_position": "主体位于画面中下部偏中央，侧面倚靠在前景的石质矮墙上。",
+  "subject_posture": "倾斜倚靠，上身微倾，低头向下看，双腿自然垂落。",
+  "subject_expression": "面部轮廓静谧，呈低头沉思状，情绪内敛平淡。",
+  "camera_position": "中距离相对主体的侧面，略带仰带视角的机位。",
+  "perspective": "轻微仰拍角度，结合广角使背景建筑显得高大并富有压迫感和透视感。",
+  "focal_length_and_shot_size": "广角镜头，全身/中远景，强调人与环境的空间关系。",
+  "composition": "对角线与引导线构图，两翼建筑向中心天空汇聚，右侧矮墙引导视线至人物。",
+  "aperture_and_dof": "小光圈深景深，前景矮墙到背景建筑及天空细节均清晰可见。",
+  "camera_effects_and_texture": "有强烈的锐化与HDR效果，质感偏硬，图像上有文字叠加及播放图标。",
+  "lighting": "阴天漫反射自然光，光线均匀柔和，无强烈定向阴影。",
+  "tone_and_color_palette": "冷峻的低饱和度色调，大面积青灰色天空与建筑，点缀左侧建筑的暗橙色生锈质感。"
+}

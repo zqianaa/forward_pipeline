@@ -1,0 +1,19 @@
+{
+  "key": "林海音-人像-古镇-中式街道_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/林海音-人像-古镇-中式街道_1.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达平静、文艺的旅行日常，突出人物的清冷与环境的古朴质感。",
+  "scene": "多云天气下的传统古镇街道，石板路与木质建筑交错。",
+  "subject_position": "主体位于画面正中央，构成前中景，与虚化的背景分离。",
+  "subject_posture": "自然站立，面朝镜头，双手在身前交握，姿态舒展。",
+  "subject_expression": "表情平静柔和，眼神直视镜头，带有淡淡的疏离感。",
+  "camera_position": "正面平视机位，距离主体约三至五米的适中距离。",
+  "perspective": "平视视角，带来客观纪实感与平等对话的心理暗示。",
+  "focal_length_and_shot_size": "85mm中长焦段，中景（大半身像）景别。",
+  "composition": "中心构图，利用街道两侧建筑形成视觉引导线汇聚于人物。",
+  "aperture_and_dof": "大光圈浅景深，背景行人与建筑产生明显且平滑的虚化。",
+  "camera_effects_and_texture": null,
+  "lighting": "柔和的自然漫反射光，光线均匀，人物面部无明显硬阴影。",
+  "tone_and_color_palette": "低饱和度，冷暖对比（人物服饰的青蓝与环境的暖黄），胶片感影调。"
+}

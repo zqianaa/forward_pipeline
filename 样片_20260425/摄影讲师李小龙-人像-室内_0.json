@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-室内_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-室内_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达一种迷惘、忧郁且带有浪漫氛围的个人情绪。",
+  "scene": "室内空间，似浴室或有瓷砖墙壁的私密环境。",
+  "subject_position": "主体位于画面中央，占据大部分画幅，背景有其自身的侧影。",
+  "subject_posture": "身姿微微侧向，微微仰头，怀抱一束玫瑰花。",
+  "subject_expression": "眼神微放空，嘴唇微张，流露出淡淡的忧伤与渴望。",
+  "camera_position": "近距离，与主体面部基本平齐，微微仰拍。",
+  "perspective": "侧面平视略带仰角，突出面部轮廓与情绪传递。",
+  "focal_length_and_shot_size": "中长焦段，近景/半身特写。",
+  "composition": "中心构图，实体重叠背景侧影形成双重影像，花朵作为前景点缀。",
+  "aperture_and_dof": "大光圈，浅景深，前景花朵和背景略显虚化，焦点在人物面孔。",
+  "camera_effects_and_texture": "画面有轻微的柔光效果，皮肤质感细腻，整体有湿润感。",
+  "lighting": "人造混合光源，带有粉蓝色调的氛围光，多光源塑造面部立体感及背景投影。",
+  "tone_and_color_palette": "柔和的中底反差，冷暖对比色彩，以粉、紫、青蓝色调为主。"
+}

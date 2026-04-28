@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-公园-樱花_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-公园-樱花_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达青春、浪漫与温馨的春日氛围，凸显女性的柔美与活力。",
+  "scene": "盛开粉色花朵的春日户外树林，可能为樱花或桃花林。",
+  "subject_position": "主体位于画面中央偏左，处于前景与重度虚化的背景之间，视觉焦点明确。",
+  "subject_posture": "身体微微前倾，一手轻抚头发，另一手抱书本于胸前，姿态轻盈自然。",
+  "subject_expression": "眉眼舒展，面带自然甜美的微笑，注视镜头，情绪愉悦。",
+  "camera_position": "相机位于中等距离，高度大约与人物胸部平齐。",
+  "perspective": "大致平视，略带一点点仰角，营造亲切且略带仰慕的视觉感受。",
+  "focal_length_and_shot_size": "中长焦镜头，中景景别（腰部以上及部分腿部）。",
+  "composition": "中心构图，利用上方树枝形成半包围框架，背景花海提供强烈的环境烘托。",
+  "aperture_and_dof": "大光圈，极浅景深，背景枝叶重度虚化形成柔美的散景斑块。",
+  "camera_effects_and_texture": "画面有飘落的花瓣（可能是飞花特效），右上方有轻微的镜头逆光光晕（flare）。",
+  "lighting": "柔和的自然逆光/侧逆光，上方洒落的光线为发丝勾勒出高光边缘，面部补光均匀柔和。",
+  "tone_and_color_palette": "高调、低反差。整体色彩以柔和的粉紫色调为主，搭配纯洁明亮的白色，色彩浪漫唯美。"
+}

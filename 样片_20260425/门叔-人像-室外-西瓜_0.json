@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室外-西瓜_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室外-西瓜_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现夏日清凉、青春活力与轻松愉悦的日常氛围。",
+  "scene": "户外阳光下的开阔场景，背景可见蓝天与模糊的绿植。",
+  "subject_position": "主体占据画面中心偏右位置，距离镜头极近，充满整个画幅。",
+  "subject_posture": "手持西瓜贴近嘴边做咬食状，头部微侧。",
+  "subject_expression": "面带灿烂笑容，眼神向侧方看，表现出开心、俏皮的情绪。",
+  "camera_position": "极近距离拍摄，略微仰视或平视，镜头贴近主体面部。",
+  "perspective": "平视/微仰视角，带来亲切、生动且具代入感的视觉体验。",
+  "focal_length_and_shot_size": "推测为标准至中长焦距，呈现面部特写景别。",
+  "composition": "饱满构图，西瓜横向线条打破垂直感，发丝增添动感层次。",
+  "aperture_and_dof": "大光圈浅景深，背景蓝天与绿植被柔和虚化，突出主体面部。",
+  "camera_effects_and_texture": "画面清晰锐利，发丝有轻微动态模糊，可能使用了平滑肤质的算法效果。",
+  "lighting": "明朗的自然光，疑似顺光或侧顺光，面部受光均匀，眼神光清透。",
+  "tone_and_color_palette": "高调明快色彩，蓝天冷调与肌肤/西瓜暖调形成强烈的冷暖对比，饱和度较高。"
+}

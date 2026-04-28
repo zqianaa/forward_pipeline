@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室外-车_4",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室外-车_4.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现时尚前卫的双人造型，兼具冷冽氛围与复古电影感。",
+  "scene": "夜间降雪的户外街道，背景有老旧平房与车身覆雪的黑色肌肉车。",
+  "subject_position": "两名男性主体位于画面中下部，倚靠在引擎盖上，与背景建筑形成前后层次。",
+  "subject_posture": "左侧人物单腿微屈，双手下垂；右侧人物双腿交叉，双手交叠于腹前。",
+  "subject_expression": "两人皆直视镜头，神情冷峻、专注，带有一定疏离感。",
+  "camera_position": "中等距离，略微低角度仰拍，增强人物气势。",
+  "perspective": "较平的透视关系，仰拍带来一定的主导感与画面的稳定感。",
+  "focal_length_and_shot_size": "标准至中长焦段，全身至膝以上中近景，突出人物与环境的互动。",
+  "composition": "双人居中偏下配置，利用汽车横向稳定画面，以飘雪增加空间深度感。",
+  "aperture_and_dof": "中小光圈，景深较深，人物、汽车及背景建筑均相对清晰。",
+  "camera_effects_and_texture": "画面前景有明显高强度的白色雪花（可能为后期合成或闪光灯补光效果）。",
+  "lighting": "正面人造硬光为主，照亮人物与前景雪花，背景主要靠环境弱光。",
+  "tone_and_color_palette": "冷色调夜景背景与高饱和度的芥末黄、海蓝色西装形成强烈冷暖对比。"
+}

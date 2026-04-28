@@ -1,0 +1,19 @@
+{
+  "key": "泽一-人像-花树_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/泽一-人像-花树_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现秋日户外的闲适光景与旅行日常，氛围明快轻松。",
+  "scene": "秋季户外林荫步道，两侧种满金黄银杏树，右侧临近公路。",
+  "subject_position": "主体位于画面中下方小道中央，置身于树林环境之中。",
+  "subject_posture": "双脚分开站立，身体微侧，头部转向画面左侧眺望。",
+  "subject_expression": "面部细节较模糊，整体呈现从容、平静的神态。",
+  "camera_position": "正面拍摄，相机高度约在主体胸腹部位置。",
+  "perspective": "平视略带微仰，展现客观视角同时交代高大的树冠环境。",
+  "focal_length_and_shot_size": "标准至广角焦段，全景景别展现人物全身及广阔环境。",
+  "composition": "中心构图与垂直引导线结合，两侧树干强化空间进深感。",
+  "aperture_and_dof": "深景深，前后景均相对清晰，推测为小光圈或手机拍摄。",
+  "camera_effects_and_texture": null,
+  "lighting": "晴天自然硬光，光源自右上方照射，形成明显明暗反差。",
+  "tone_and_color_palette": "高明度高饱和，以金黄秋叶与清澈蓝天形成鲜明对比调。"
+}

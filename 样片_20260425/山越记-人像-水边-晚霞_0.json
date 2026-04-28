@@ -1,0 +1,19 @@
+{
+  "key": "山越记-人像-水边-晚霞_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/山越记-人像-水边-晚霞_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达一种宁静、孤独与大自然浩淼相融的氛围。",
+  "scene": "开阔的水面与起伏的岸边剪影，水波纹理丰富。",
+  "subject_position": "远处岸边及近处右下角各有人物剪影，作为画面的点缀。",
+  "subject_posture": "站立或走动，呈现黑色的轮廓剪影状态。",
+  "subject_expression": null,
+  "camera_position": "远距离拍摄，稍带俯视角度。",
+  "perspective": "平远视角，展现水面的广阔与空间的延伸感。",
+  "focal_length_and_shot_size": "长焦镜头，远景，压缩了空间透视。",
+  "composition": "利用水面的明暗横向条纹形成引导线和层次，人物点缀打破单调。",
+  "aperture_and_dof": "小光圈深景深，画面整体清晰，细节丰富。",
+  "camera_effects_and_texture": "画面中心有一个明显的半透明播放按钮图标覆盖。",
+  "lighting": "逆光或侧逆光，水面泛出大面积高光，人物和岸边形成深色剪影。",
+  "tone_and_color_palette": "冷色调为主，深蓝色水面与暖白/淡黄色高光形成冷暖对比，高反差影调。"
+}

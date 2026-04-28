@@ -1,0 +1,19 @@
+{
+  "key": "蔡仲杨-人像-田间_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/蔡仲杨-人像-田间_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现乡村秋收的辛勤劳作与丰收喜悦的纪实感。",
+  "scene": "户外梯田，背景是起伏的山丘和树林，天空晴朗。",
+  "subject_position": "位于画面中央偏右，处于中景位置，被前景稻穗部分遮挡。",
+  "subject_posture": "身体微倾，双手握刀割取稻谷，呈现劳作姿态。",
+  "subject_expression": "面带微笑，低头注视手中的农活，流露出质朴与专注。",
+  "camera_position": "中近距离，略带低角度仰拍。",
+  "perspective": "微微仰视，突出劳动者的形象与力量感。",
+  "focal_length_and_shot_size": "标准焦距，中景。",
+  "composition": "利用前景虚化的稻穗形成框架，主体位于右侧三分线上。",
+  "aperture_and_dof": "大光圈浅景深，前景虚化显著，背景略微虚化。",
+  "camera_effects_and_texture": null,
+  "lighting": "柔和的自然光，侧逆光带来轮廓光效果，光质较为温暖。",
+  "tone_and_color_palette": "暖色调为主，高反差，金黄与绿色对比鲜明，充满秋意。"
+}

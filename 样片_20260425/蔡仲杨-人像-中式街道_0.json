@@ -1,0 +1,19 @@
+{
+  "key": "蔡仲杨-人像-中式街道_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/蔡仲杨-人像-中式街道_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现两位男士沉稳、酷飒的气质与随性状态。",
+  "scene": "带有木质结构的复古建筑外廊，悬挂标有红穗的灯笼，背景有绿植。",
+  "subject_position": "一前一后，前景男士位于画面左侧，背景男士位于右侧偏后，形成空间纵深。",
+  "subject_posture": "前者靠柱站立，单手插兜；后者斜靠栏杆，单手插兜，皆眺望远方。",
+  "subject_expression": "表情冷峻、专注，带着墨镜的男士神态自信，另一位神情平和。",
+  "camera_position": "位于两人正面偏下，保持适中距离。",
+  "perspective": "略微仰拍，增强人物的挺拔感与气场。",
+  "focal_length_and_shot_size": "中长焦镜头，中景景别，压缩透视并突出人物。",
+  "composition": "对角线与前后景交错构图，利用建筑线条引导视线，层次分明。",
+  "aperture_and_dof": "大光圈浅景深，前景人物清晰，背景具有一定的虚化效果。",
+  "camera_effects_and_texture": "画面中心有明显的半透明播放按钮覆盖（ui元素）。",
+  "lighting": "柔和的自然漫反射光，光线均匀，无强烈阴影。",
+  "tone_and_color_palette": "复古暖色调为主，木色、棕色与绿植形成对比，整体色彩浓郁沉稳。"
+}

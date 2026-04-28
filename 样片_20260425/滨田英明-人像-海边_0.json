@@ -1,0 +1,19 @@
+{
+  "key": "滨田英明-人像-海边_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/滨田英明-人像-海边_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "传达轻松、治愈、自然的日系清新氛围与开朗情绪。",
+  "scene": "户外海边，背景为开阔的海面与晴朗的天空。",
+  "subject_position": "主体居中偏左，占据主导地位，海平面作为背景衬托。",
+  "subject_posture": "侧身站立，头部回转看向镜头，呈现生动的回眸姿态。",
+  "subject_expression": "笑容灿烂，眼神明亮温暖，流露亲切开朗的情绪。",
+  "camera_position": "与人物眼部基本平齐，保持适中的社交距离。",
+  "perspective": "平视视角，带来自然、亲切且客观的视觉交流感。",
+  "focal_length_and_shot_size": "中长焦镜头，近景/半身像，使人物与背景比例协调。",
+  "composition": "中心构图结合水平线构图，人物打破海平面线条增加动感。",
+  "aperture_and_dof": "大光圈浅景深，背景海面呈现柔和虚化，突出人物主体。",
+  "camera_effects_and_texture": "画面清透，高亮区域柔和溢出，呈现典型的日系写真质感。",
+  "lighting": "柔和充足的自然顺光，面部受光均匀，白衣高光略微溢出。",
+  "tone_and_color_palette": "高明度、低反差。以明蓝、纯白与自然肤色为主的清新冷暖对比。"
+}

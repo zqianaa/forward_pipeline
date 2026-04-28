@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-建筑-伞_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-建筑-伞_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现优雅、复古的个人气质与浪漫情怀",
+  "scene": "晴朗白天的户外，背景为具有欧式古典风格的建筑",
+  "subject_position": "主体位于画面偏左侧，中景位置，与背景建筑形成明显前后空间关系",
+  "subject_posture": "身体微侧，单手撑伞，面朝镜头",
+  "subject_expression": "表情平静，眼神略带清冷与从容",
+  "camera_position": "中等距离，大致与主体视线平齐",
+  "perspective": "平视视角，带来客观且亲近的视觉感受",
+  "focal_length_and_shot_size": "中长焦镜头，半身中景",
+  "composition": "三分法构图，主体偏左，背景建筑在右侧形成平衡",
+  "aperture_and_dof": "大光圈，浅景深，背景建筑明显虚化",
+  "camera_effects_and_texture": "null",
+  "lighting": "柔和的自然光，偏前侧光，面部受光均匀",
+  "tone_and_color_palette": "整体暖色调，低反差，以米白和暖灰色为主，色彩柔和低饱和"
+}

@@ -1,0 +1,19 @@
+{
+  "key": "蔡仲杨-人像-花树_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/蔡仲杨-人像-花树_1.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现清新、甜美、自然的少女氛围与日常美好。",
+  "scene": "户外花园或绿化带，背景为繁茂的白色花丛（类似绣球花）与绿叶。",
+  "subject_position": "主体位于画面中下方，四周被花朵和植物环绕包围。",
+  "subject_posture": "头部微侧仰，单手轻抚面颊，闭眼享受状。",
+  "subject_expression": "面带微笑，闭眼，神态轻松愉悦、甜美温柔。",
+  "camera_position": "中近距离，轻微俯拍。",
+  "perspective": "微俯视视角，带来亲切感与被包裹的安全感。",
+  "focal_length_and_shot_size": "标准至中长焦，半身特写/近景。",
+  "composition": "居中构图结合框架构图（被花丛包围），前景有花朵轻微遮挡，增加层次感。",
+  "aperture_and_dof": "大光圈浅景深，背景和前景边缘有明显虚化，突出主体人物。",
+  "camera_effects_and_texture": "画面有轻微的柔光/雾化效果（可能是后期或镜头滤镜），边缘有漏光感。",
+  "lighting": "柔和的散漫光/自然散射光，光线均匀，无强烈阴影，肤色显白皙。",
+  "tone_and_color_palette": "高调、低反差。色彩以清新绿、纯白花朵与人物柔和肤色为主，辅以明艳唇色点缀。"
+}

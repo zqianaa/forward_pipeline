@@ -1,0 +1,19 @@
+{
+  "key": "滨田英明-人像-室内家庭-窗户_4",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/滨田英明-人像-室内家庭-窗户_4.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现温馨日常的家庭亲子互动，传递关爱与陪伴的氛围。",
+  "scene": "日式风格的室内，背景带有木质网格推拉门，自然光充足。",
+  "subject_position": "两位主要人物（父亲与站立的儿童）位于画面中景偏左及中心，背景左下方有另一儿童。",
+  "subject_posture": "父亲盘腿坐在地板上面向儿童伸出双手，站立的儿童略微低头看向父亲。",
+  "subject_expression": "父亲面带温暖的微笑，儿童神情专注而平静。",
+  "camera_position": "在靠近地面的低角度拍摄，与坐着的成年人视线平齐。",
+  "perspective": "平视/微仰视，营造出平等、亲切客观的家庭生活纪实感。",
+  "focal_length_and_shot_size": "标准焦距（约50mm），中景，包含人物大半身及环境。",
+  "composition": "利用背景的网格线条形成框架结构，主体之间形成互动的视觉引导线。",
+  "aperture_and_dof": "大光圈浅景深，背景人物及窗外景物有明显的柔和虚化。",
+  "camera_effects_and_texture": "具有轻微的胶片颗粒感，高光区域呈现柔和的光晕扩展。",
+  "lighting": "柔和的自然逆光/侧逆光（来自背景窗户），人物面部处于暗部但受漫反射柔和照亮。",
+  "tone_and_color_palette": "暖调，中等反差，色彩偏向温润的黄棕色调，呈现经典的日系胶片质感。"
+}

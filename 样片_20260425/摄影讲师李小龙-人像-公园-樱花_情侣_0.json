@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-公园-樱花_情侣_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-公园-樱花_情侣_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现春日情侣与宠物出游的欢乐、温馨与浪漫氛围。",
+  "scene": "户外阳光明媚的樱花树下，背景有蓝天与粉色花海。",
+  "subject_position": "男士居右前景，女士居中，宠物狗居左下角，呈错落分布。",
+  "subject_posture": "男士微俯身递相机，女士张开双臂呈奔跑或欢呼状。",
+  "subject_expression": "两人均面带灿烂笑容，洋溢着喜悦与幸福。",
+  "camera_position": "极近距离，低角度仰拍。",
+  "perspective": "仰视视角，增强了人物的动态感与画面的欢快张力。",
+  "focal_length_and_shot_size": "广角镜头，全身/中近景，带有明显的透视夸张。",
+  "composition": "对角线式动态构图，樱花枝条形成上方框架，前景相机增加层次。",
+  "aperture_and_dof": "大光圈浅景深，前景相机与左下角宠物适度虚化，聚焦于人物面部。",
+  "camera_effects_and_texture": "画面中央有播放键（UI元素），无明显胶片颗粒或运动模糊。",
+  "lighting": "明亮的自然硬质顶侧光，高光部分（如白裙）较强。",
+  "tone_and_color_palette": "高调明亮，色彩饱和度高，以粉色、蓝色与白色为主，对比鲜明。"
+}

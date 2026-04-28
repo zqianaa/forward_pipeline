@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-古镇-雪山_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-古镇-雪山_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达旅行中的惬意、放松与沉浸于自然古镇美景的氛围。",
+  "scene": "阳光明媚的古镇二楼露台，背景为传统建筑街道与远处的雪山。",
+  "subject_position": "位于画面靠左的前景，倚靠木质栏杆，与右侧背景空间呼应。",
+  "subject_posture": "侧身站立，身体微靠栏杆，面朝右侧远眺。",
+  "subject_expression": "人物神态平静自然，眼神望向远方，流露出惬意与放松。",
+  "camera_position": "距离主体较近，与主体面部基本等高的机位。",
+  "perspective": "平视视角，带来客观真实的观感，拉近观者与场景的距离。",
+  "focal_length_and_shot_size": "标准焦距，中景景别，清晰交代人物主体与环境的关系。",
+  "composition": "三分法构图，利用前景栏杆、中景街道与远景雪山构建强烈空间纵深。",
+  "aperture_and_dof": "中小光圈带来较深景深，人物细节与背景古镇、雪山均保持清晰。",
+  "camera_effects_and_texture": null,
+  "lighting": "明亮的自然光，硬质侧前光，在人物面部与建筑上形成明显光影。",
+  "tone_and_color_palette": "高明度、色彩明快。天空与雪山的冷蓝色同古镇建筑的暖色形成对比。"
+}

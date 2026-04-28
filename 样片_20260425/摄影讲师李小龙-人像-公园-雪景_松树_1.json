@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-公园-雪景_松树_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-公园-雪景_松树_1.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现冬季静谧氛围，突出人物安静、深沉的气质。",
+  "scene": "冬季户外环境，背景和前景有挂满白霜的树枝。",
+  "subject_position": "位于画面中下方，前景树枝构成框架，背景树林被虚化。",
+  "subject_posture": "身体微侧，面部正朝前端注视镜头。",
+  "subject_expression": "表情平静，眼神专注且略带柔和。",
+  "camera_position": "中近距离，与人物眼部基本齐平的分镜位置。",
+  "perspective": "平视视角，营造客观、平和且具有交流感的视觉体验。",
+  "focal_length_and_shot_size": "中长焦镜头，近景/半身特写。",
+  "composition": "居中构图结合前景框架遮挡，增强画面的空间感与层次感。",
+  "aperture_and_dof": "大光圈，浅景深，背景和前景树枝显著虚化，突出主体。",
+  "camera_effects_and_texture": "画面干净，有细微的雪花飘落带来的点缀感。",
+  "lighting": "柔和的自然漫反射光（阴天/雪天光线），光影平滑，无强硬阴影。",
+  "tone_and_color_palette": "冷色调背景，人物蓝围巾作为视觉中心形成色彩对比并提亮画面。"
+}

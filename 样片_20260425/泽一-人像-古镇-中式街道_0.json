@@ -1,0 +1,19 @@
+{
+  "key": "泽一-人像-古镇-中式街道_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/泽一-人像-古镇-中式街道_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达旅行中的闲适感与对传统古建文化的探索。",
+  "scene": "中国传统木构彩绘长廊，两侧有红柱与美人靠。",
+  "subject_position": "位于画面中下方，处于长廊的中心线上。",
+  "subject_posture": "身体正面朝向镜头，头部向左侧转动眺望。",
+  "subject_expression": "表情平静放松，带有观看风景的专注。",
+  "camera_position": "离主体较近的全貌视角。",
+  "perspective": "平视，带来客观、沉浸的跟随感。",
+  "focal_length_and_shot_size": "标准焦距，中景至近景。",
+  "composition": "强烈的居中对称构图，利用长廊柱子形成向心引导线。",
+  "aperture_and_dof": "中等光圈，背景有轻微景深但不完全虚化，保留环境细节。",
+  "camera_effects_and_texture": "无明显特效，画面中央有播放键UI覆盖。",
+  "lighting": "柔和的自然漫反射光，光线均匀，无强烈阴影。",
+  "tone_and_color_palette": "明亮的高调画面，建筑的红蓝暖色与人物白衣黑裙形成对比。"
+}

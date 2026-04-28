@@ -1,0 +1,19 @@
+{
+  "key": "蔡仲杨-人像-公路旅行-豪车_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/蔡仲杨-人像-公路旅行-豪车_1.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达秋日休闲、惬意出行与现代汽车生活方式的结合。",
+  "scene": "户外空旷地带，包含干枯草地、道路及背景蔚蓝的天空与少量白云。",
+  "subject_position": "人物主体位于画面右下侧，倚靠在占据画面左侧的汽车车头上。",
+  "subject_posture": "身体后倾放松倚靠车身，一手托腮，目光望向画面左侧远方。",
+  "subject_expression": "表情平静放松，带有一种若有所思的惬意感。",
+  "camera_position": "中远距离拍摄，机位大致与人物腰部等高。",
+  "perspective": "平视偏低角度拍摄，突出人与车的高度与挺拔感，天空背景广阔。",
+  "focal_length_and_shot_size": "标准到中长焦段，全景，展现人物全身及汽车前半部分。",
+  "composition": "三分法构图，地平线位于下三分之一处，大量留白用于文字排版。",
+  "aperture_and_dof": "较小光圈，大景深，确保人物、汽车及背景天空均清晰可见。",
+  "camera_effects_and_texture": "画面干净明亮，无明显颗粒或运动模糊，有叠加的排版文字及播放图标。",
+  "lighting": "柔和明朗的自然光（日光），顺光或微侧光，光影过渡自然，无强烈反差。",
+  "tone_and_color_palette": "明亮清新的高调画面，色彩以天空蓝、车身淡蓝与人物风衣卡其色、草地黄绿为主，对比柔和。"
+}

@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-室外-寺庙_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-室外-寺庙_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现松赞林寺的宗教氛围与民族风情，传达宁静与虔诚。",
+  "scene": "晴朗天气的户外，背景为松赞林寺的宏大建筑群。",
+  "subject_position": "位于画面右中偏下，处于前景，与虚化的背景建筑形成纵深。",
+  "subject_posture": "侧身站立，头部微扬，双手持转经筒置于胸前。",
+  "subject_expression": "面带微笑，神态愉悦且虔诚，仰望上方。",
+  "camera_position": "中近距离正面偏右拍摄。",
+  "perspective": "平视视角，带有轻微的仰视感，突显主体的虔诚与背景的宏伟。",
+  "focal_length_and_shot_size": "中长焦镜头，中景景别。",
+  "composition": "三分法构图，主体位于右侧三分线上，背景建筑横向展开，平衡画面。",
+  "aperture_and_dof": "大光圈浅景深，背景建筑适度虚化，突出前景人物。",
+  "camera_effects_and_texture": "无明显特殊镜头特效，画面清晰锐利。",
+  "lighting": "明亮的自然光，光源在上方偏前，光线柔和，人物面部补光均匀。",
+  "tone_and_color_palette": "明亮高调，色彩鲜艳饱和，以蓝天、金黄建筑与彩色民族服饰对比为主。"
+}

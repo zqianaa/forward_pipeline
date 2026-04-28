@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室外-车_2",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室外-车_2.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现休闲、自信的生活状态与人车互动的展示氛围。",
+  "scene": "户外开阔的绿色草地，背景为茂密的树林与远山。",
+  "subject_position": "主体位于画面左中侧，右侧与汽车相连，处于前景中。",
+  "subject_posture": "身体向右倾斜，单手搭在车盖上，双腿交叉，姿态放松。",
+  "subject_expression": "面带微笑，神态轻松自信，目光直视镜头。",
+  "camera_position": "中等距离的正前方拍摄，高度基本与主体胸腰部齐平。",
+  "perspective": "平视视角，带来客观、自然且亲切的视觉心理感受。",
+  "focal_length_and_shot_size": "标准焦距，中远景/全身景别，交代人车与环境关系。",
+  "composition": "左右平衡构图，人物与汽车占据视觉重心，背景呈现横向层次。",
+  "aperture_and_dof": "中等光圈，前中景清晰，背景树林与远山呈轻度虚化。",
+  "camera_effects_and_texture": null,
+  "lighting": "柔和的自然漫反射光（多云/阴天），光位均匀，无强烈生硬阴影。",
+  "tone_and_color_palette": "反差适中的自然调，以大面积环境绿、人物白T与深色车体构成对比。"
+}

@@ -1,0 +1,19 @@
+{
+  "key": "蔡仲杨-人像-花海矮花_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/蔡仲杨-人像-花海矮花_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现夏日清新宁静的氛围，以及人与自然的和谐共处。",
+  "scene": "户外大面积盛开的荷塘，背景为茂密的绿色树木。",
+  "subject_position": "主体位于画面视觉中心偏下方，置身于前后景的荷叶之中。",
+  "subject_posture": "背对镜头，头部向左侧回望，双手插兜，姿态放松。",
+  "subject_expression": "表情平和，目光注视画外，带有悠闲沉思的意味。",
+  "camera_position": "中远距离拍摄，与主体大致平齐的高度。",
+  "perspective": "平视视角，营造客观记录与自然融入的视觉感受。",
+  "focal_length_and_shot_size": "中长焦镜头，中远景，压缩了背景空间。",
+  "composition": "中心构图结合明显的前中后景层次，荷叶作为前景形成框架与纵深。",
+  "aperture_and_dof": "大光圈浅景深，前景和背景的荷叶及树林均有明显的虚化效果。",
+  "camera_effects_and_texture": null,
+  "lighting": "柔和的自然漫反射光，光线均匀，无强烈阴影，适合表现自然原生态。",
+  "tone_and_color_palette": "偏明亮的生机勃勃色调，主打高饱和度的绿色与人物浅色服装的对比。"
+}

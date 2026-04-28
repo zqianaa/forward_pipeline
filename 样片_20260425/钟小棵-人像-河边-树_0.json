@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-河边-树_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-河边-树_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达宁静、闲适与自然和谐共处的唯美氛围。",
+  "scene": "阳光明媚的湖畔，有高大的树木、草地和反光的湖面。",
+  "subject_position": "位于画面中下部，坐于水边岩石上，背景为开阔湖面。",
+  "subject_posture": "由身侧抱膝坐姿，一条腿伸直，身体轻微向右侧转。",
+  "subject_expression": "面部特征不可见，但姿态显得平静、放松。",
+  "camera_position": "中距离，与人物视线大致平行的微仰角度。",
+  "perspective": "侧面平视，带来客观且不具侵略性的观察感。",
+  "focal_length_and_shot_size": "标准焦距，全身景别。",
+  "composition": "树干形成左侧框架，引导视线至右下角的人物，视觉平衡。",
+  "aperture_and_dof": "中等光圈，人物及近景树木清晰，远景湖面及对岸轻度模糊。",
+  "camera_effects_and_texture": "无明显特效，画面纯净，有一定的色彩饱和度提升。",
+  "lighting": "自然光，从左前上方照射形成的侧光，水面有波光反射。",
+  "tone_and_color_palette": "高调，明度较高，以生机勃勃的绿色与人物的白色衣物为主调。"
+}

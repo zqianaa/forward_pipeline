@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-花丛-花_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-花丛-花_1.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现清新、自由、浪漫的夏日田园氛围。",
+  "scene": "户外花海，蓝天白云，盛开着橙色花朵的田野。",
+  "subject_position": "位于画面中央偏下，被四周分布的花朵作为前景环绕。",
+  "subject_posture": "身体微侧，单手轻抚草帽边沿，另一手臂向后自然伸展，抬头仰望。",
+  "subject_expression": "面部半侧，神情宁静享受。",
+  "camera_position": "略低角度拍摄。",
+  "perspective": "轻微仰拍，凸显人物修长身姿与广阔天空的对比。",
+  "focal_length_and_shot_size": "中等偏广角焦距，全身/中远景。",
+  "composition": "中心构图结合前景框架遮挡，利用边缘花朵虚化增加空间纵深感。",
+  "aperture_and_dof": "大光圈，浅景深。前景花朵明显虚化，主体清晰。",
+  "camera_effects_and_texture": null,
+  "lighting": "明朗的自然光，侧逆光/顶光，光线柔和但充足。",
+  "tone_and_color_palette": "高调，清新明亮。以天空蓝、白色裙子与橙色花朵形成对比色搭配。"
+}

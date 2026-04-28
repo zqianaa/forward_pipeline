@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-海-雕塑_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-海-雕塑_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达青春活力、夏日海滩度假的轻松愉悦氛围。",
+  "scene": "晴朗白天的海滩，背景有巨大的鲸鱼雕塑和蔚蓝大海与天空。",
+  "subject_position": "主体位于画面中左侧，站在沙滩上，背后是海平线和巨大雕塑。",
+  "subject_posture": "双腿交叉站立，左臂高高举起，右臂自然下垂提着草帽，身体微微后仰。",
+  "subject_expression": "面带微笑，表情轻松自然，享受阳光照射。",
+  "camera_position": "中远距离拍摄，略低于视平线的平视角度。",
+  "perspective": "平视略带仰角，展现人物修长身形，同时强调背景雕塑的高大。",
+  "focal_length_and_shot_size": "标准焦距，全身全景，完整交代人物与环境的比例关系。",
+  "composition": "三分法构图，人物位于左侧交点，右侧巨大鲸鱼雕塑平衡画面视觉重心。",
+  "aperture_and_dof": "中小光圈，全景深，人物、沙滩与背景雕塑、海平线均清晰。",
+  "camera_effects_and_texture": "画面中央有半透明的UI播放按钮遮挡，无明显光学特效。",
+  "lighting": "顺光偏顶光（强烈的自然日光），光照充足，人物面部和身体有清晰的明暗对比及投影。",
+  "tone_and_color_palette": "高明度、高饱和度的明快色调，以天空海水的纯蓝色、沙滩的暖黄色为主，色彩对比鲜明。"
+}

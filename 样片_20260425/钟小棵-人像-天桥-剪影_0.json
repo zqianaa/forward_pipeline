@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-天桥-剪影_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-天桥-剪影_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达自由、浪漫与略带忧郁的孤独感。",
+  "scene": "多云天气下的户外天桥或阶梯，背景为大片云层。",
+  "subject_position": "主体位于画面中心偏下的楼梯平台上，背对着天空。",
+  "subject_posture": "侧身站立，头部微仰，单手举着花束靠近脸部，长发随风飘动。",
+  "subject_expression": null,
+  "camera_position": "低于主体位置，呈仰拍姿态。",
+  "perspective": "仰视视角，突显主体的轮廓与天空的广阔，带有一定的抽离感。",
+  "focal_length_and_shot_size": "中长焦镜头，全身景别。",
+  "composition": "对角线构图（楼梯线条）结合剪影手法，主体处于视觉中心。",
+  "aperture_and_dof": "中小光圈，景深较深，主体与背景云层均较清晰。",
+  "camera_effects_and_texture": null,
+  "lighting": "逆光拍摄，自然光，无补光，形成强烈的剪影效果。",
+  "tone_and_color_palette": "冷色调为主，低保和、高反差环境，大面积深蓝色与黑色剪影形成对比。"
+}

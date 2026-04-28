@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室外-圣诞树_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室外-圣诞树_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "传达欢乐活泼的节日氛围与俏皮的互动感。",
+  "scene": "室内装饰有圣诞树的节日环境。",
+  "subject_position": "居中，利用双手形成的夸张前景与镜头产生强烈空间联系。",
+  "subject_posture": "身体微侧，双手张开向镜头伸出作扑捉或互动状。",
+  "subject_expression": "闭合双眼，张嘴大笑，情绪极度喜悦放松。",
+  "camera_position": "极近距离，正面略微俯角的机位。",
+  "perspective": "轻微俯拍结合近距夸张透视，增强亲切感与视觉冲击力。",
+  "focal_length_and_shot_size": "广角镜头，中近景。",
+  "composition": "利用双手作为前景框架引导视线至人物面部，形成纵深层次。",
+  "aperture_and_dof": "大光圈浅景深，焦点锁定面部，前/后景均呈现虚化。",
+  "camera_effects_and_texture": "明显的广角透视形变（前景手部显著放大）。",
+  "lighting": "正面柔和的均匀补光，面部光线平滑，无强硬阴影。",
+  "tone_and_color_palette": "鲜明的红绿对比色调，高饱和度，整体呈现温暖明亮的高调氛围。"
+}

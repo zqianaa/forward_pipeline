@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-图书馆-书架_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-图书馆-书架_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现宁静、文艺的阅读氛围，突出人物在书海中的沉浸感。",
+  "scene": "木质结构的大型图书馆或书店，书架内嵌有暖色照明灯条。",
+  "subject_position": "主体位于画面中下部，背靠书架坐在木地板上。",
+  "subject_posture": "双腿盘坐或微屈，双手捧书，低头专注阅读。",
+  "subject_expression": "面部神态平静、专注，略带一点文艺的清冷感。",
+  "camera_position": "处于较低位置（贴近地板水平），斜向面对主体及书架。",
+  "perspective": "低角度仰拍，增强了书架的延伸感和宏大感，凸显主体。",
+  "focal_length_and_shot_size": "标准至广角焦距，全景/中远景交界，包含人物全身及环境。",
+  "composition": "利用书架形成的对角线引导视线，主体置于黄金分割点附近。",
+  "aperture_and_dof": "中小光圈，景深较深，前景地板到背景书架均有清晰细节。",
+  "camera_effects_and_texture": null,
+  "lighting": "混合光源；书架内置暖光灯条提供局部照明，面部有柔和的漫反射光。",
+  "tone_and_color_palette": "整体呈暖色调，原木色与白裙形成对比，色彩饱和度适中且自然。"
+}

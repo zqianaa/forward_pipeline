@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-河边-郁金香_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-河边-郁金香_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "传达唯美、清新、浪漫的春日女性氛围。",
+  "scene": "户外水景旁，前景为盛开的粉色郁金香，背景为波光粼粼的水面。",
+  "subject_position": "主体位于画面视觉中心偏右，处于前景花朵与虚化水面之间，具有明显的空间纵深感。",
+  "subject_posture": "侧身站立，头部微低，肩膀微微向后收，展现出柔和内敛的姿态。",
+  "subject_expression": "眉眼低垂，表情平静温婉，带有沉思与柔和的美感。",
+  "camera_position": "中距离，略高于花朵的人眼平视位置。",
+  "perspective": "平视视角，带来自然、亲切且客观的观察感，拉近观者与主体的距离。",
+  "focal_length_and_shot_size": "中长焦镜头，中景（膝上/腰上取景）。",
+  "composition": "利用前景的郁金香作为框架与遮挡，衬托中心主体，三分法构图。",
+  "aperture_and_dof": "大光圈，浅景深。前景花朵部分虚化，背景水面重度虚化。",
+  "camera_effects_and_texture": null,
+  "lighting": "自然光环境，偏暖的侧逆光勾勒修饰主体边缘（如头发和身体轮廓）。",
+  "tone_and_color_palette": "明亮的高调画面，色彩鲜艳。粉色花朵、蓝色水面与黄色连衣裙形成丰富的明快对比。"
+}

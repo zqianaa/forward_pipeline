@@ -1,0 +1,19 @@
+{
+  "key": "林海音-人像-都市街拍_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/林海音-人像-都市街拍_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达城市黄昏的日常观察，结合现实与镜面反射产生空间趣味性。",
+  "scene": "黄昏时分的欧洲城市街道公交站，背景有标志性哥特式尖塔建筑。",
+  "subject_position": "主体倚靠在画面右侧偏中的公交站牌立柱上，在右侧玻璃有反射。",
+  "subject_posture": "背靠立柱，手臂微抬，手中似乎持有线状物或正在操作。",
+  "subject_expression": "null",
+  "camera_position": "人眼高度前方平视。",
+  "perspective": "平视带来客观的旁观者感，右侧镜面反射扩展了视觉空间。",
+  "focal_length_and_shot_size": "标准或中长焦镜头，中远景。",
+  "composition": "利用右侧玻璃形成对称反射构图，视觉中心被柱子分割。",
+  "aperture_and_dof": "大光圈浅景深，背景建筑与车辆有明显虚化。",
+  "camera_effects_and_texture": "有屏幕中间的播放键覆盖物，画面具有一定的电影质感和车灯眩光。",
+  "lighting": "黄昏自然漫反射光为背景，前景受到左侧路口车辆灯光的侧逆光影响。",
+  "tone_and_color_palette": "冷暖对比影调，背景天空为冷蓝色，地面与灯光点缀暖黄色与橙色。"
+}

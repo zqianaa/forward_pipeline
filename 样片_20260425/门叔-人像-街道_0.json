@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-街道_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-街道_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达都市夜归人的清冷、疏离与独立气质。",
+  "scene": "夜晚的城市街道边，靠近有栏杆的人行道或天桥阶梯处。",
+  "subject_position": "主体占据画面中下部，背对镜头，面部向右侧回望，背景为街道和斑马线。",
+  "subject_posture": "背对镜头，微微向右后方转头回眸，姿态优雅冷峻。",
+  "subject_expression": "眼神向下微敛，表情清冷平静，略带一丝忧郁或思索。",
+  "camera_position": "位于主体后方略偏左的位置，中近距离拍摄。",
+  "perspective": "略微的俯视视角，增加了一定的距离感与观察者的主观视点。",
+  "focal_length_and_shot_size": "中长焦镜头，半身中景。",
+  "composition": "三分法构图，栏杆提供斜向引导线，人物黑色大衣形成大面积暗部压住画面。",
+  "aperture_and_dof": "大光圈浅景深，背景街道和斑马线呈现柔和虚化。",
+  "camera_effects_and_texture": "画面有一定的噪点/颗粒感，符合夜景拍摄特征。",
+  "lighting": "路灯等环境光提供的顶部/侧逆光，勾勒出人物面部和发丝轮廓，光线较硬。",
+  "tone_and_color_palette": "低调暗调，整体呈青冷色调，黑色为主，辅以皮肤的暖色形成微弱对比。"
+}

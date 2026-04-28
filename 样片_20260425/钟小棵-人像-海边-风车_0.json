@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-海边-风车_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-海边-风车_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现冬季海边的人物情绪与随性自然的氛围。",
+  "scene": "阴天的海滩，背景有海浪和远处的风力发电机。",
+  "subject_position": "主体位于画面中央偏右，作为视觉中心，背景为海滩和远景。",
+  "subject_posture": "侧身回头看向镜头，单手轻轻触碰脸颊或整理围巾。",
+  "subject_expression": "表情平静略带柔和，眼神注视镜头，带有淡淡的情绪感。",
+  "camera_position": "稍近距离，大致与主体视线平齐的水平角度。",
+  "perspective": "平视视角，带来客观、亲近且真实的视觉感受。",
+  "focal_length_and_shot_size": "中焦距，中景至半身特写。",
+  "composition": "中心偏右构图，海岸线作为引导线将视线延伸，背景风车增加层次。",
+  "aperture_and_dof": "大光圈浅景深，背景海浪与风力发电机呈现明显虚化。",
+  "camera_effects_and_texture": "画面有一定的柔和感，无明显特殊镜头特效。",
+  "lighting": "阴天的漫反射自然光，光线极其柔和，缺乏明显的方向性阴影。",
+  "tone_and_color_palette": "低饱和度与柔和对比度的冷色调，主体服装为中性色配合绿色围巾点缀。"
+}

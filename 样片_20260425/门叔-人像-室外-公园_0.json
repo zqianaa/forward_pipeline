@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室外-公园_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室外-公园_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现夏日童真与温馨闲适的日常生活。",
+  "scene": "晴朗户外的休息亭，背景有绿植与蓝天。",
+  "subject_position": "两位主体并排位于画面中下部，占据主要画幅。",
+  "subject_posture": "盘腿或屈膝坐在木椅上，双手捧着西瓜正在食用。",
+  "subject_expression": "男孩神情专注；女孩直视镜头，眼神明亮纯真。",
+  "camera_position": "中近距离拍摄，高度与儿童视线基本齐平。",
+  "perspective": "平视视角，拉近观者与主体的距离，带来亲切客观感。",
+  "focal_length_and_shot_size": "标准焦距，中近景。",
+  "composition": "双人中心构图，背景白色立柱增加画面稳定感与垂直层次。",
+  "aperture_and_dof": "大光圈，背景绿植轻度虚化，突出主体人物。",
+  "camera_effects_and_texture": "无明显特殊镜头特效，画面数字感较强。",
+  "lighting": "户外自然明亮散射光，人物受光均匀柔和，无生硬阴影。",
+  "tone_and_color_palette": "高调高饱和度，以红蓝绿对比为主，呈现明快清新的夏日色彩。"
+}

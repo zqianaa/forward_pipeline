@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-山-牛_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-山-牛_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达人在自然中的宁静与松弛感，营造秋日牧场的温婉氛围。",
+  "scene": "秋冬季节的自然牧场，背景有牛群、河流及茂密的森林。",
+  "subject_position": "主体位于画面左下侧前景，坐在横向木栅栏上。",
+  "subject_posture": "优雅地坐在木栏上，上身微直，头部侧转望向画面左侧。",
+  "subject_expression": "神态平静松弛，眼神温柔略带沉思地凝视远方。",
+  "camera_position": "与主体保持中等距离，机位与主体视线大致齐平。",
+  "perspective": "平视视角，客观记录并自然融入环境，无强烈压迫感。",
+  "focal_length_and_shot_size": "中长焦距，中景（膝部以上）拍摄，带来空间压缩感。",
+  "composition": "三分法构图，环境的水平线条构建了丰富的远近层次分布。",
+  "aperture_and_dof": "大光圈浅景深，背景的牛群及森林被柔和虚化，突出主体。",
+  "camera_effects_and_texture": null,
+  "lighting": "柔和的自然漫反射光，光线均匀舒缓，人物面部无硬锐阴影。",
+  "tone_and_color_palette": "低饱和度的大地色调（棕褐、灰绿、暗黄），影调柔和中等反差。"
+}

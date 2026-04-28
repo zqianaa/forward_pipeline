@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-河边-桥_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-河边-桥_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现个体在宏大城市夜景下的静谧与沉思，营造一种孤独但温暖的意境。",
+  "scene": "夜晚的江边，背景是一座被橙红色灯光照亮的宏大悬索桥，水面有强烈的灯光倒影。",
+  "subject_position": "主体位于画面右下方中前景，背靠江水与大桥。",
+  "subject_posture": "侧身站立，头部微微仰起，望向画面左上方的大桥方向。",
+  "subject_expression": "表情平静，眼神专注，带有沉思或欣赏的意味。",
+  "camera_position": "中远距离拍摄，与主体大致持平的低机位。",
+  "perspective": "平视主体，同时以略微仰视的角度带入背景的桥梁，增强后景的宏大感。",
+  "focal_length_and_shot_size": "中长焦镜头，展现人物的中景与桥梁的远景，压缩了空间透视。",
+  "composition": "对角线构图（桥的延伸线），主体被安置在右下角的三分线交点附近，留白给倒影和桥梁。",
+  "aperture_and_dof": "中等光圈，景深较深，人物与背景大桥及水面波纹均保持一定的清晰度。",
+  "camera_effects_and_texture": "画面较为纯净，水面波纹反光带来自然的光影质感。",
+  "lighting": "混合光源，背景大桥的橙红色人造光为主要环境光，主体面部有柔和的侧顺光补光。",
+  "tone_and_color_palette": "高反差暖色调为主，橙红色大桥及倒影与暗色天空、深色服装形成强烈对比。"
+}

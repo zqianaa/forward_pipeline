@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-河边-栏杆_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-河边-栏杆_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达轻松、宁静、享受阳光与微风的惬意氛围。",
+  "scene": "户外的水边栏杆处，背景有水面和远处城市天际线，天空晴朗。",
+  "subject_position": "主体位于画面中下部偏右，处于前景与中景之间，背靠天空与水面。",
+  "subject_posture": "侧身站立，双手扶着前方的栏杆，头部微仰。",
+  "subject_expression": "双眼微闭，神情放松，显得平静且享受。",
+  "camera_position": "中距离，略低于主体视线的水平位置。",
+  "perspective": "略微仰视，突显主体的挺拔与天空的广阔。",
+  "focal_length_and_shot_size": "标准焦距，中景至半身像景别。",
+  "composition": "采用三分法，主体占据右侧，天空留白丰富，黄色栏杆构成引导与框架。",
+  "aperture_and_dof": "中等光圈，主体清晰，背景略有虚化但依然可辨认（水面与城市）。",
+  "camera_effects_and_texture": null,
+  "lighting": "明亮的自然光，侧顺光，在人物面部和衣服上形成柔和的立体感与阴影。",
+  "tone_and_color_palette": "明调，色彩清新明快，以天空蓝、水面灰蓝与栏杆土黄为主，呈对比和谐。"
+}

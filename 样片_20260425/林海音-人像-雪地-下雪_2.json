@@ -1,0 +1,19 @@
+{
+  "key": "林海音-人像-雪地-下雪_2",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/林海音-人像-雪地-下雪_2.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现充满活力与欢乐的冬季户外氛围，人与自然互动。",
+  "scene": "晴朗冬季的雪山脚下，背景有连绵的雪峰与光秃的树林。",
+  "subject_position": "主体位于画面中景，偏右侧，与前方的扬雪和背景雪山形成层次。",
+  "subject_posture": "双手向前上方扬起，正处于向空中洒雪的动态瞬间。",
+  "subject_expression": "面带灿烂笑容，双眼微闭，表情欢快自然。",
+  "camera_position": "中距离平视拍摄。",
+  "perspective": "平视视角，带来客观且亲临其境的视觉感受。",
+  "focal_length_and_shot_size": "标准至中长焦，中景景别。",
+  "composition": "三分法构图，扬起的雪花形成视觉引导与前景点缀，背景呈V型山谷呼应。",
+  "aperture_and_dof": "中等光圈，景深较深，人物与背景山峰均保持一定的清晰度。",
+  "camera_effects_and_texture": "飞舞的雪花有轻微动态模糊，画面清晰通透。",
+  "lighting": "明亮的自然顺光，光线硬朗，塑造出雪山与人物的立体感。",
+  "tone_and_color_palette": "明亮的高调画面，色彩以冷色系（蓝天白雪）为主，人物白色毛衣融入环境。"
+}

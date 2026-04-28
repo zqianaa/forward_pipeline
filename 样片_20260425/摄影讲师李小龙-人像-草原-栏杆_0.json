@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-草原-栏杆_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-草原-栏杆_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达在壮阔自然环境中的自由、放松与青春活力氛围。",
+  "scene": "阳光明媚的高山草甸或草原，有木质栈道和白色链条围栏，背景是蓝天白云。",
+  "subject_position": "主体位于画面中央偏下，站在前景的木栈道上，与广阔的背景形成对比。",
+  "subject_posture": "双腿交叉站立，左手轻倚围栏柱，右手微垂，头部侧仰迎着阳光，发丝飘动。",
+  "subject_expression": "面部放松，双眼微闭或看向一侧，享受阳光沐浴，神态惬意自然。",
+  "camera_position": "中近距离，略低的仰拍角度，突出身材比例并纳入更多天空。",
+  "perspective": "自然透视，低角度仰拍增强了主体的修长感和气势，同时展现开阔背景。",
+  "focal_length_and_shot_size": "标准至广角焦距（手机主摄常见），全身景别（Full Shot）。",
+  "composition": "居中构图，地平线位于画面中下部，白色围栏斜向延伸提供空间纵深感。",
+  "aperture_and_dof": "小光圈深景深，人物与背景的草原、天空均清晰可见。",
+  "camera_effects_and_texture": "无明显特效，画面纯净，光照充足带来清晰锐利的数字摄影质感。",
+  "lighting": "强烈的自然直射侧光（可能偏向侧逆光），在主体身体右侧形成高光和边缘轮廓。",
+  "tone_and_color_palette": "高光且色彩明亮的影调，以蓝白（天空）与绿（草地）、暖黄（肤色及木板）为主。"
+}

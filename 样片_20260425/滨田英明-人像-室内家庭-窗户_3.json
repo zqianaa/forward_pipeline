@@ -1,0 +1,19 @@
+{
+  "key": "滨田英明-人像-室内家庭-窗户_3",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/滨田英明-人像-室内家庭-窗户_3.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现充满童趣、无忧无虑的温馨夏日日常时光。",
+  "scene": "明亮通透的室内空间，可能是传统的日式榻榻米房间，背景有窗户。",
+  "subject_position": "两名儿童位于画面中右侧，面对左侧的风扇，呈前后错落排列。",
+  "subject_posture": "右侧儿童抱着吉他仰头张嘴，左侧儿童凑近风扇张大嘴巴，均处于放松状态。",
+  "subject_expression": "双眼微闭或紧闭，张大嘴巴，表情夸张、沉醉且欢乐。",
+  "camera_position": "中近距离，约为儿童坐姿视平线高度的侧方拍摄。",
+  "perspective": "平视视角，拉近观者与被摄者的距离，充满代入感与亲切感。",
+  "focal_length_and_shot_size": "标准至中长焦段，近景/半身特写。",
+  "composition": "左侧风扇与右侧儿童形成视觉平衡，利用浅景深突出主体人物关系。",
+  "aperture_and_dof": "大光圈，浅景深，背景窗户及前景吉他边缘均有明显虚化。",
+  "camera_effects_and_texture": "画面顶部有明显的镜头眩光（耀斑）和轻微雾化柔光效果。",
+  "lighting": "柔和的自然逆光/侧逆光，来源于背景窗户，在发丝上形成轮廓光。",
+  "tone_and_color_palette": "明亮的日系高调，低对比度，色彩饱和度偏低，以暖黄与青绿为主。"
+}

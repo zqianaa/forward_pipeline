@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-草原-闺蜜_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-草原-闺蜜_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达宁静、自由与自然融合的惬意氛围。",
+  "scene": "开阔的草原自然环境，背景有连绵的低矮山丘与多云的天空。",
+  "subject_position": "两位女性主体占据画面中下部，呈前后错落排列，与背景形成层次。",
+  "subject_posture": "两人均呈现侧面，头部向后仰起，闭眼感受自然。",
+  "subject_expression": "面部表情平静、放松，闭眼呈现出沉醉与宁静的情绪。",
+  "camera_position": "近距离，与主体面部基本平行的机位。",
+  "perspective": "平视视角，带来客观且亲近的观察感受。",
+  "focal_length_and_shot_size": "中长焦，特写至中景，压缩了空间并突出人物面部轮廓。",
+  "composition": "人物错落重叠构成斜线引导，背景地平线提供稳定感，主体居中。",
+  "aperture_and_dof": "大光圈浅景深，背景山脉与草原产生柔和虚化，分离主体。",
+  "camera_effects_and_texture": "画面干净清晰，头发有微风吹拂的动态，无明显特殊特效。",
+  "lighting": "柔和的自然漫反射光（可能是阴天或多云），光线均匀，无强烈阴影。",
+  "tone_and_color_palette": "整体呈低反差的中性色调，大地色系（肤色、驼色衣服）与背景的低饱和绿色相协调。"
+}

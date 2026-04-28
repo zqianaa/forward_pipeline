@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-室外-古镇_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-室外-古镇_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现人物在古镇旅行中的休闲与惬意氛围，强调人与环境的融合。",
+  "scene": "青石板铺就的古镇街道，两旁是传统木质建筑，远景有模糊的山脉。",
+  "subject_position": "主体位于画面中下部偏左，处于街道的前景，与背景建筑形成纵深关系。",
+  "subject_posture": "身体微侧，左手插兜，右手抓着单肩包带，头部转向画面右侧。",
+  "subject_expression": "表情自然放松，眼神望向画外，带着淡淡的惬意与好奇。",
+  "camera_position": "正面适中距离，大约与主体胸部/面部平齐拍摄。",
+  "perspective": "平视视角，带来客观、真实的旁观者感受，拉近观众与主体的距离。",
+  "focal_length_and_shot_size": "中长焦镜头，中景（半身像），突出人物同时保留环境特征。",
+  "composition": "三分法构图与建筑形成的视觉引导线相结合，纵深感强烈，两侧建筑形成框架。",
+  "aperture_and_dof": "大光圈浅景深，背景建筑和远山被适度虚化，使人物主体清晰突出。",
+  "camera_effects_and_texture": "null",
+  "lighting": "柔和的自然光，侧顺光打在人物面部，光影过渡自然，立体感适中。",
+  "tone_and_color_palette": "暖调为主，古镇的土黄/红木色与人物身上浅紫色、白色的冷暖对比，色彩自然和谐。"
+}

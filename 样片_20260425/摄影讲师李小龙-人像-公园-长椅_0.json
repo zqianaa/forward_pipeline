@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-公园-长椅_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-公园-长椅_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现轻松、闲适的秋日户外时光与人物的松弛感",
+  "scene": "秋日落叶公园，有大片草坪与枝叶繁茂的秋树",
+  "subject_position": "位于画面中下方，坐在横置于画面右下方的长椅上",
+  "subject_posture": "身体微侧，翘着二郎腿，一手持杯，一手搭在椅背上，姿态放松",
+  "subject_expression": "面部偏向一侧，目光望向画外，表情平静自然",
+  "camera_position": "中距离拍摄，高度大致与人物视线平齐或微低",
+  "perspective": "平视视角，带入感强，呈现自然客观的观察视角",
+  "focal_length_and_shot_size": "标准焦距，全身/中远景",
+  "composition": "居中偏下的主体构图，右侧大树与左侧留白形成对比，长椅提供视觉稳定感",
+  "aperture_and_dof": "中小光圈，景深较深，人物与背景的树木、草坪均较为清晰",
+  "camera_effects_and_texture": "画面中央有播放暂停键图标叠加，无明显摄影特效",
+  "lighting": "自然的侧逆光/阳光直射，光线硬朗，在草地和长椅上留下明显阴影",
+  "tone_and_color_palette": "暖调、高明度，以秋季典型的金黄、棕褐色与蓝天对比色为主"
+}

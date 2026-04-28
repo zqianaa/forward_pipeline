@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室外-公园_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室外-公园_1.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达儿童之间纯真、快乐的互动氛围，充满生活气息的温馨日常。",
+  "scene": "户外的自然环境，背景多为绿色树叶和植被，阳光明媚的傍晚或清晨。",
+  "subject_position": "两位儿童位于画面前景，占据主要空间，男孩偏左后，女孩偏右前。",
+  "subject_posture": "男孩侧身向右，左手举起越过女孩头顶；女孩身体微侧，面向右方。",
+  "subject_expression": "男孩面带微笑，眼神注视女孩；女孩展现灿烂开心的笑容，目光看向画外空间。",
+  "camera_position": "与儿童头部高度相近的平视角度，距离较近。",
+  "perspective": "平视视角，带来亲切、自然的客观记录感。",
+  "focal_length_and_shot_size": "中长焦距，近景/半身特写。",
+  "composition": "双主体构图，一前一后形成空间层次，利用男孩的手部动作产生互动引导。",
+  "aperture_and_dof": "大光圈浅景深，背景植被被柔化虚化，突出人物主体。",
+  "camera_effects_and_texture": "画面清晰，发丝处有少许顺光带来的高光，无明显特效。",
+  "lighting": "柔和的自然侧逆光，阳光从右后方打来，在人物头发和边缘形成轮廓光。",
+  "tone_and_color_palette": "整体高调明快，暖色调为主。大面积的绿色背景与人物的白衬衫、蓝色格子裙形成清新对比。"
+}

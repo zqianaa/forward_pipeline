@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-公园-梧桐_2",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-公园-梧桐_2.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现轻松、愉悦的秋日氛围与互动感。",
+  "scene": "户外街道边缘，有阳光洒下的柏油路面，散落着秋季落叶。",
+  "subject_position": "位于画面中下部，被极近前景的树叶框取，背景为路面。",
+  "subject_posture": "蹲坐在路边，身体微微前倾，一手拿着落叶递向镜头。",
+  "subject_expression": "面带微笑，眼神注视镜头，显得自然欢快。",
+  "camera_position": "稍高的高位俯拍，距离主体较近。",
+  "perspective": "俯拍视角，拉近了观看者与主体的心理距离，增添亲切感。",
+  "focal_length_and_shot_size": "标准焦距，中景兼具局部特写（因前景遮挡）。",
+  "composition": "利用巨大的虚化树叶作为前景框架构图，视线聚焦于中心人物。",
+  "aperture_and_dof": "大光圈浅景深，极度虚化极近距离的前景树叶以突出人物。",
+  "camera_effects_and_texture": "画面清晰锐利，无明显添加特效，带有视频播放图标重叠。",
+  "lighting": "温暖的侧逆光/侧光，在人物头发及面部形成立体光影与发丝轮廓光。",
+  "tone_and_color_palette": "暖色调，高对比度，以秋季的橙黄、棕色及温暖光线为主。"
+}

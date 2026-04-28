@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-仓库-车_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-仓库-车_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展示人物又酷又飒的时尚态度与汽车的结合",
+  "scene": "夜晚或室内光线下的工业风场地（如车库或高架桥下），背景有复杂的金属桁架",
+  "subject_position": "主体位于画面中央偏下，坐在打开车门的汽车门槛处",
+  "subject_posture": "身体后倾靠在座椅上，双腿一曲一伸向镜头前方舒展",
+  "subject_expression": "眼神冷峻，表情带有一丝慵懒与不羁",
+  "camera_position": "极近距离，低角度仰拍",
+  "perspective": "低视角仰拍拉长了人物下半身比例，增强了压迫感与酷感",
+  "focal_length_and_shot_size": "超广角/广角镜头，全身景别",
+  "composition": "对角线构图（人物伸展的腿）结合透视形变，背景横向线条增加纵深",
+  "aperture_and_dof": "小光圈深景深，前后景均相对清晰",
+  "camera_effects_and_texture": "画面清晰锐利，无明显颗粒或模糊特效",
+  "lighting": "正面硬质闪光灯或人造光源补光，背景混合了环境暖光",
+  "tone_and_color_palette": "高反差，红蓝对比鲜明（红色车贴与蓝色牛仔服），偏暖的工业色调"
+}

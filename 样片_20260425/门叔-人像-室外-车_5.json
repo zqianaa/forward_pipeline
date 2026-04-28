@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室外-车_5",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室外-车_5.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "古典与现代元素的碰撞，营造静谧、诗意的温婉氛围。",
+  "scene": "户外阴天环境，白色汽车旁，背景为模糊的自然山林流水。",
+  "subject_position": "画面中下部，依托汽车车窗，处于清晰前景与虚化背景之间。",
+  "subject_posture": "侧身站立，单手向斜上方高举撑开的油纸伞。",
+  "subject_expression": "面带微笑眺望远方，神态恬静柔和。",
+  "camera_position": "主体前侧方中等距离，高度大致与主体视线或胸部平齐。",
+  "perspective": "平视视角，客观自然，伞柄的斜度带来视觉延伸感。",
+  "focal_length_and_shot_size": "中长焦镜头，中景景别。",
+  "composition": "中心偏右构图，伞柄形成明显的斜向引导线，汽车占据下方三分之一。",
+  "aperture_and_dof": "大光圈，浅景深，背景树木被明显虚化以突出人物。",
+  "camera_effects_and_texture": null,
+  "lighting": "柔和的自然漫反射光（阴天），光比小，无强烈阴影。",
+  "tone_and_color_palette": "整体清冷的蓝灰调，低饱和低反差，白色衣物与车身形成高调对比。"
+}

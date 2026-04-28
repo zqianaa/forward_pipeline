@@ -1,0 +1,19 @@
+{
+  "key": "蔡仲杨-人像-网红咖啡馆_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/蔡仲杨-人像-网红咖啡馆_1.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达日系复古、休闲时尚的街头生活方式与文艺氛围。",
+  "scene": "带有工业风水泥墙面和玻璃推拉门的咖啡馆或餐厅入口处。",
+  "subject_position": "主体位于画面中右侧，站在门框内侧，与左侧玻璃门形成视觉平衡。",
+  "subject_posture": "倾斜倚靠在门边，左腿交叉在右腿前，手持饮品，头部左偏看向画外。",
+  "subject_expression": "表情轻松自然，眼神略带放空，营造不经意的抓拍感。",
+  "camera_position": "相机位于中等距离，高度大约与人物胸部平齐。",
+  "perspective": "平视视角，客观记录，带有杂志封面的排版感。",
+  "focal_length_and_shot_size": "标准焦距，全身景别，交代人物与环境的完整关系。",
+  "composition": "框架构图（利用门框），并结合排版文字形成典型的杂志封面对称与平衡。",
+  "aperture_and_dof": "中等光圈，景深较深，人物与前后的玻璃、墙面文字均清晰可见。",
+  "camera_effects_and_texture": "画面整体具有数码摄影的清晰质感，无明显特效。",
+  "lighting": "柔和的自然漫反射光，光线均匀，无强烈阴影，推测为阴天或非直射时段。",
+  "tone_and_color_palette": "低对比度，复古冷色调为主，辅以黄棕色皮靴的局部暖色点缀。"
+}

@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-山-戈壁_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-山-戈壁_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达在旷野中的自由与随性，展现人与自然环境的融合与时尚感。",
+  "scene": "干旱的荒漠甚至戈壁地带，背景有连绵起伏的裸露山脉，天空多云。",
+  "subject_position": "主体人物位于画面偏左侧三分线处，占据画面中下部，与背景大山形成前后空间关系。",
+  "subject_posture": "右手轻抚帽檐，左手插在裤兜，头部微扬，身体呈放松的站立姿态。",
+  "subject_expression": "双眼微闭，表情放松享受，透出一丝自信与沉醉。",
+  "camera_position": "中距离平视拍摄。",
+  "perspective": "平视视角，带来客观写实的视觉感受，让人视线自然聚焦于人物。",
+  "focal_length_and_shot_size": "标准焦距，中景景别（半身像）。",
+  "composition": "三分法构图，人物位于视觉中心，背景山脉斜线形成稳定的背景依托，层次分明。",
+  "aperture_and_dof": "较小光圈，景深较深，背景山脉依然保留清晰细节，没有重度虚化。",
+  "camera_effects_and_texture": null,
+  "lighting": "柔和的自然光，光线均匀漫反射，无明显强烈阴影，推测为多云天气。",
+  "tone_and_color_palette": "整体中低饱和度，冷暖对比微弱，以灰褐色山体与肤色为主，黑色服装形成视觉锚点。"
+}

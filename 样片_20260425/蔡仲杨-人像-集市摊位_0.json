@@ -1,0 +1,19 @@
+{
+  "key": "蔡仲杨-人像-集市摊位_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/蔡仲杨-人像-集市摊位_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现轻松的日常购物氛围与生活气息。",
+  "scene": "热闹的户外夜市或文创集市摊位前。",
+  "subject_position": "主体位于画面中右侧，面向左侧的摊位。",
+  "subject_posture": "站立，左手提起一个玩偶正在端详。",
+  "subject_expression": "表情自然放松，目光专注在手中的物品上。",
+  "camera_position": "中近距离拍摄。",
+  "perspective": "平视视角，带来客观纪实的代入感。",
+  "focal_length_and_shot_size": "标准焦距，中景（半身像）。",
+  "composition": "三分法构图，主体占据右侧三分之一，左侧摊位平衡画面。",
+  "aperture_and_dof": "大光圈浅景深，背景人物和远处的摊位被虚化。",
+  "camera_effects_and_texture": null,
+  "lighting": "主要受摊位顶部的柔和人造暖光照明，形成丰富的立体感。",
+  "tone_and_color_palette": "整体呈暖色调，摊位灯光带来明亮的黄色调，与人物棕色外套呼应。"
+}

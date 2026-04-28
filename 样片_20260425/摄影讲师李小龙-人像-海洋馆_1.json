@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-海洋馆_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-海洋馆_1.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达沉浸感与青春梦幻的氛围，展现少女在水族馆的宁静时刻。",
+  "scene": "大型水族馆内部，蓝色巨型水族箱作为背景，内部有丰富的鱼群。",
+  "subject_position": "主体位于画面右下角，处于中景，背景被大面积的水族箱包围。",
+  "subject_posture": "侧身站立，头部微微上仰，单手轻抚耳机，自然挎包。",
+  "subject_expression": "面部表情平静，眼神专注且带有一丝向往地仰望上方。",
+  "camera_position": "位于主体侧前方，略低于主体头部，形成微仰拍角度。",
+  "perspective": "微仰视视角，凸显了水族箱的宏大，增强了画面的沉浸感。",
+  "focal_length_and_shot_size": "推测为标准到广角焦距，中景（半身至大腿以上）。",
+  "composition": "三分法构图，主体居右下，鱼群及水族箱结构形成向上的视觉引导。",
+  "aperture_and_dof": "景深较深，主体与背景鱼群均相对清晰，推测为中等或小光圈。",
+  "camera_effects_and_texture": "水体表面透过来的折射光斑，画面中央包含视频UI播放按钮残留。",
+  "lighting": "主要光源来自水族箱顶部的人造光，形成柔和的顶光和侧面光。",
+  "tone_and_color_palette": "整体偏冷的高调画面，大面积海洋蓝与人物白衬衫、暖肤色形成冷暖对比。"
+}

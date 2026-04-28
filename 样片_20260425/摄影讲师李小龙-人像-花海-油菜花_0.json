@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-花海-油菜花_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-花海-油菜花_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达浪漫、唯美与自然的融合，营造温暖治愈的氛围。",
+  "scene": "开阔的室外场地，大片盛开着黄色花朵的花海，远景有树林和房屋。",
+  "subject_position": "主体人物位于画面中下部，被前景花卉部分遮挡，处于花海之中。",
+  "subject_posture": "背对镜头，头部微侧，双手微微向两侧张开，姿态轻盈。",
+  "subject_expression": "面部仅露出侧脸，表情平和柔美。",
+  "camera_position": "中远距离拍摄，平视略微俯角。",
+  "perspective": "自然平视视角，带入感强，展现人在自然中的和谐状态。",
+  "focal_length_and_shot_size": "中长焦镜头，中远景景别。",
+  "composition": "居中构图结合三分法，前景花卉形成自然框架，层次感丰富。",
+  "aperture_and_dof": "大光圈浅景深，前景与远景背景均呈现明显柔和的虚化效果。",
+  "camera_effects_and_texture": "画面有轻微的柔光滤镜感，整体柔和无明显锐利边缘。",
+  "lighting": "柔和的自然顺侧光，光线均匀洒在花海与人物身上，带有暖色调。",
+  "tone_and_color_palette": "明亮且低反差的高调画面，以温暖的黄色、绿色和白色为主，色彩柔和。"
+}

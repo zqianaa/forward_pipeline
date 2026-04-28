@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-山水-栏杆_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-山水-栏杆_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现人物与自然山水的和谐，传达轻松、愉悦的旅行氛围。",
+  "scene": "高山湖泊风景区，背景有茂密的针叶林山脉、云雾和清澈湛蓝的湖水。",
+  "subject_position": "主体位于画面中下部，偏右侧，倚靠在木质栏杆旁，背景为广阔的湖面和山脉。",
+  "subject_posture": "身体侧向镜头，双手轻扶木栏杆，头部微倾，姿态放松自然。",
+  "subject_expression": "面带微笑，眼神柔和，流露出自信与愉悦的情绪。",
+  "camera_position": "中近距离，与主体面部基本平齐的高度拍摄。",
+  "perspective": "平视视角，带来亲切、客观的视觉感受。",
+  "focal_length_and_shot_size": "标准焦距，半身中景，兼顾人物细节与环境全貌。",
+  "composition": "三分法构图，栏杆形成从右下向左上的引导线，增强空间纵深感。",
+  "aperture_and_dof": "中等光圈，人物清晰，背景有轻微的自然大景深虚化，保留环境细节。",
+  "camera_effects_and_texture": null,
+  "lighting": "柔和的自然散射光（可能为阴天漫反射），光线均匀，无明显硬阴影。",
+  "tone_and_color_palette": "冷暖对比色的应用，背景大面积冷青色（湖水、森林），与人物披肩的暖色调（橙红）形成鲜明视觉反差。"
+}

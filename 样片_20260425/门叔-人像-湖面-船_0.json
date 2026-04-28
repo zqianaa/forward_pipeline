@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-湖面-船_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-湖面-船_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达古典温婉、清冷闲适的东方古风意境，人与自然和谐交融。",
+  "scene": "长满青翠荷叶与零星荷花的宁静水塘，带篷木质小船停泊其间。",
+  "subject_position": "位于画面中部的船上，被右下方大面积前景荷叶环绕呼应。",
+  "subject_posture": "侧卧倚靠于船身，单手向画外伸出，指尖轻触一株莲蓬。",
+  "subject_expression": "眉眼低垂，神态平和恬静，流露出慵懒闲适的微弱情绪。",
+  "camera_position": "稍高机位的斜侧方，距主体有一定距离。",
+  "perspective": "俯拍视角，客观展现主体所处环境，带来平静与抽离感。",
+  "focal_length_and_shot_size": "标准至中长焦段，全景（展现全身及周围环境）。",
+  "composition": "对角线构图（船体），大片荷叶作为前景填充，营造良好的空间层次感。",
+  "aperture_and_dof": "中等光圈，景深较深，从前景荷叶到后景水面均相对清晰。",
+  "camera_effects_and_texture": "画面整体柔和纯净，无明显镜头特效或粗糙颗粒感。",
+  "lighting": "柔和的漫反射自然光，光线均匀，无明显方向性及生硬阴影。",
+  "tone_and_color_palette": "冷色调为主，极具统一感的青绿色系，低反差与低饱和度呈现淡雅氛围。"
+}

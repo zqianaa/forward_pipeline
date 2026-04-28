@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-室内-窗帘_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-室内-窗帘_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "传达静谧、沉思与些许忧郁的内心情感氛围。",
+  "scene": "室内窗边，厚重的窗帘半掩，透入自然光。",
+  "subject_position": "主体位于画面偏右侧，面部朝向左侧明亮的窗缝。",
+  "subject_posture": "背对镜头，头部侧转仰望，左手似在拉开窗帘。",
+  "subject_expression": "目光游离略带迷茫，神情平静而深沉。",
+  "camera_position": "中近距离，与主体视线基本齐平略偏低。",
+  "perspective": "平视微仰，营造一种客观凝视且带有些许疏离感的视角。",
+  "focal_length_and_shot_size": "中长焦段，半身特写景别（近景）。",
+  "composition": "利用窗帘形成明暗对比与框架构图，视线引导向左侧高光区域。",
+  "aperture_and_dof": "大光圈浅景深，背景（除窗外高光）完全虚化褪入暗部。",
+  "camera_effects_and_texture": "画面有柔化效果，明暗交界处产生轻微的光晕感（溢光）。",
+  "lighting": "冷调自然光作为主光源，从左前侧窗缝射入，形成强烈的明暗反差与侧逆光效果。",
+  "tone_and_color_palette": "低调高反差，整体色彩偏冷，冷青色调与肤色形成对比。"
+}

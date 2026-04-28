@@ -1,0 +1,19 @@
+{
+  "key": "滨田英明-人像-天台_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/滨田英明-人像-天台_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达自由、轻盈与清新的日系情绪氛围。",
+  "scene": "空旷的户外，拥有大片纯净蓝天与少许白云。",
+  "subject_position": "位于画面中央偏左，置于广阔蓝天背景前。",
+  "subject_posture": "侧身站立，双手向右前侧自然伸展，衣摆随风飘动。",
+  "subject_expression": "神情平静淡然，目光专注地望向画外侧方。",
+  "camera_position": "中近距离，略带低角度仰视拍摄。",
+  "perspective": "仰拍视角，有效剔除了杂乱地面，赋予画面开阔舒展感。",
+  "focal_length_and_shot_size": "标准至中长焦，人物中景（膝上构图）。",
+  "composition": "负空间留白构图，手臂动作形成了强烈的右向视觉引导。",
+  "aperture_and_dof": "中大光圈，焦点实于人物，底部远处的树木轻微虚化。",
+  "camera_effects_and_texture": "带有轻微的胶片颗粒质感，整体清透无明显特效。",
+  "lighting": "强烈的自然阳光侧光，光质偏硬，在面部及衣物产生明暗立体感。",
+  "tone_and_color_palette": "高调明快影调，经典的日系小清新色彩，主打蓝白色系搭配。"
+}

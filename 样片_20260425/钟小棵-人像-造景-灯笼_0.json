@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-造景-灯笼_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-造景-灯笼_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达温馨、甜美的人像情绪与节日氛围",
+  "scene": "室内装饰场景，包含白色人造竹叶与橙色发光灯笼",
+  "subject_position": "位于画面中下部，被银白色枝叶环绕，背靠灯笼装置",
+  "subject_posture": "坐姿，身体向左侧微微倾斜，双手轻抚发光的灯笼",
+  "subject_expression": "笑容灿烂，眼神看着镜头，展现喜悦与活泼",
+  "camera_position": "与人物视线大致平行的近距离拍摄",
+  "perspective": "平视视角，拉近观者与被摄者的距离感，显得亲切",
+  "focal_length_and_shot_size": "中焦距，中景（半身人像）",
+  "composition": "居中构图，前景有白色枝叶作为框架遮挡，增加层次感",
+  "aperture_and_dof": "中等光圈，景深较浅，背景略有虚化以突出主体",
+  "camera_effects_and_texture": null,
+  "lighting": "环境光为主，左前方的灯笼作为主光源照亮人物面部（暖色侧光）",
+  "tone_and_color_palette": "暖调，高饱和度。以灯笼的橙暖色与白色的枝叶、衣服形成对比，色彩明快"
+}

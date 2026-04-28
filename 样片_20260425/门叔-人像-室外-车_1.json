@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室外-车_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室外-车_1.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现休闲随性、融合自然与现代工业生活方式的独特氛围。",
+  "scene": "开阔的户外绿色草坪，背景为连绵起伏的山脉与林地。",
+  "subject_position": "男性主体位于画面中下部，羊驼居左，黑色汽车居于后方远景。",
+  "subject_posture": "主体仰卧于草甸之上，双臂自然垂放，双腿舒展分开。",
+  "subject_expression": "面部表情平静放松，眼神直视镜头，略带慵懒感。",
+  "camera_position": "前方中高角度，与被摄者保持一定距离。",
+  "perspective": "俯拍视角，呈现全局空间关系，带来客观且略带抽离的旁观感。",
+  "focal_length_and_shot_size": "较广焦距（广角至标准镜头），全身景别兼顾环境全景。",
+  "composition": "散点式构图配合透视引导，前景白花与人物、中景羊驼、远景汽车形成纵深。",
+  "aperture_and_dof": "小光圈大景深，前景人物至远景汽车均保持较高清晰度。",
+  "camera_effects_and_texture": null,
+  "lighting": "柔和的自然漫反射光（阴天或多云），光线均匀，无强烈生硬阴影。",
+  "tone_and_color_palette": "冷峻的自然色调，高饱和绿草地与黑白色调（人物衣着、动物、汽车）形成对比。"
+}

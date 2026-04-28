@@ -1,0 +1,19 @@
+{
+  "key": "俊杰哥哥-人像-公路旅行-豪车_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/俊杰哥哥-人像-公路旅行-豪车_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现时尚、酷炫与狂野的氛围，强调人物与车辆的硬朗结合。",
+  "scene": "带有混凝土柱和横梁的半开放式地下停车场或工业建筑结构下方。",
+  "subject_position": "人物位于画面正中央，背靠一辆深色越野车的前方。",
+  "subject_posture": "双腿交叉站立，一只手似乎在整理头发或帽子，姿态慵懒且自信。",
+  "subject_expression": null,
+  "camera_position": "正面拍摄，高度大约在人物腰部至胸部之间。",
+  "perspective": "平视视角，带有轻微的仰视感，增强主体气场。",
+  "focal_length_and_shot_size": "标准至广角焦距，全身中景。",
+  "composition": "中心对称构图，利用车辆和背后的建筑线条引导视觉集中在人物身上。",
+  "aperture_and_dof": "中等景深，背景框架轻微虚化，主体和车辆均保持清晰。",
+  "camera_effects_and_texture": null,
+  "lighting": "环境光较暗，车辆大灯亮起提供部分光源，主体有轻微的人造补光。",
+  "tone_and_color_palette": "低调反差较大，偏冷的赛博朋克风青蓝色调与人物皮草的暖棕色形成对比。"
+}

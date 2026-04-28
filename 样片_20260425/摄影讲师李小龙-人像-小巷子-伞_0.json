@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-小巷子-伞_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-小巷子-伞_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现清新温婉的古典文艺韵味与宁静氛围。",
+  "scene": "幽静的中式传统狭窄巷弄，青石板路与青砖高墙。",
+  "subject_position": "位于画面中下方，处于小巷中央视觉焦点处。",
+  "subject_posture": "侧身回眸，单手撑纸伞，另一手自然向后微抬。",
+  "subject_expression": "神态平静温婉，眼神直视镜头。",
+  "camera_position": "中等距离，大致位于主体腰部高度。",
+  "perspective": "平视视角，带来客观且略带亲近的视觉体验。",
+  "focal_length_and_shot_size": "标准焦距（50mm），全身至膝盖以上的全景/中景。",
+  "composition": "中心构图，利用巷子两侧高墙形成强烈的透视引导线。",
+  "aperture_and_dof": "大光圈浅景深（f/2.8），背景适度虚化以突出主体。",
+  "camera_effects_and_texture": null,
+  "lighting": "柔和均匀的自然漫反射光，无强烈阴影。",
+  "tone_and_color_palette": "低反差，清新淡雅的青绿色调与灰青色墙面相呼应。"
+}

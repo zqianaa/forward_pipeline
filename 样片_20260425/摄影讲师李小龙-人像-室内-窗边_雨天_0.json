@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-室内-窗边_雨天_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-室内-窗边_雨天_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达静谧、思念或淡淡的忧郁氛围。",
+  "scene": "带有水珠的透明玻璃窗前，窗外可见虚化的绿色植物。",
+  "subject_position": "位于画面中右侧，身处窗户后方，与前景玻璃形成互动关系。",
+  "subject_posture": "身体微侧前倾，右手轻触玻璃表面，头部转向画面左侧。",
+  "subject_expression": "眼神深邃且略带迷茫，神态宁静、专注且略显忧郁。",
+  "camera_position": "与主体眼部大致在同一水平高度，呈侧前方视角。",
+  "perspective": "平视视角，营造亲近且客观的观察者感受。",
+  "focal_length_and_shot_size": "中长焦镜头，中近景（半身特写）。",
+  "composition": "利用窗框进行框架构图，前景遮挡增加空间层次感。",
+  "aperture_and_dof": "大光圈浅景深，背景植物重度虚化并呈现焦外光斑。",
+  "camera_effects_and_texture": "玻璃反光与水珠带来的朦胧质感，画面整体柔和。",
+  "lighting": "柔和的自然漫反射光，光源主要来自画面左侧窗外。",
+  "tone_and_color_palette": "低反差冷色调，主导色为通透的灰绿色，衬托柔和肤色。"
+}

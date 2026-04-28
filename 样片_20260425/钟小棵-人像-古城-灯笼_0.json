@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-古城-灯笼_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-古城-灯笼_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达古典与现代交织的静谧美感，突出人物的优雅与环境的历史沉淀。",
+  "scene": "古建筑的一角，有青砖墙面、拱门及悬挂的红灯笼，阳光投射出清晰的光影。",
+  "subject_position": "主体位于画面中下部偏右，站在深色拱门前，处于阳光照射区域。",
+  "subject_posture": "侧身站立，头部微微上仰，双臂置于身后自然下垂。",
+  "subject_expression": "双眼微闭，面部神情宁静、放松，享受阳光。",
+  "camera_position": "中距离拍摄，相对人物大致齐平略低的机位。",
+  "perspective": "平视偏微仰，展现人物舒展的姿态及建筑的高大。",
+  "focal_length_and_shot_size": "标准至中长焦，全身至大半身景别。",
+  "composition": "利用明暗对比和框架构图（拱门），红灯笼与红裙形成色彩上的上下呼应。",
+  "aperture_and_dof": "中等光圈，景深较深，人物与砖墙纹理均清晰可见。",
+  "camera_effects_and_texture": "无明显镜头特效，画面呈现自然的砖石粗糙质感与强烈的明暗反差。",
+  "lighting": "强烈的直射自然光（侧逆光/斜侧光），光廓清晰，形成深刻的几何阴影。",
+  "tone_and_color_palette": "暖调，高反差。以土黄色砖墙与暗色背景为主，红色（裙子与灯笼）作为高饱和点缀。"
+}

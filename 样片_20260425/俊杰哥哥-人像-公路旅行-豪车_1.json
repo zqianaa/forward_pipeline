@@ -1,0 +1,19 @@
+{
+  "key": "俊杰哥哥-人像-公路旅行-豪车_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/俊杰哥哥-人像-公路旅行-豪车_1.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现时尚、前卫且带有街头感的酷飒女性形象。",
+  "scene": "昏暗的地下车库，画面主要由汽车和周围的混凝土地面/天花板构成。",
+  "subject_position": "主体位于画面中央偏左下，坐在打开车门的汽车门槛上。",
+  "subject_posture": "双腿交叠，身体微侧，左手搭在车门上，头部向右侧张望。",
+  "subject_expression": "嘴唇微启，眼神向右侧看去，略带惊讶或专注的神态。",
+  "camera_position": "中等距离，略低于主体人眼高度的平视/微仰拍。",
+  "perspective": "平视/微仰拍突显腿部线条与主体的气场。",
+  "focal_length_and_shot_size": "标准焦距或中长焦，全身/七分身景别。",
+  "composition": "居中构图，利用车门形成框架式构图，突出主体。",
+  "aperture_and_dof": "中等光圈，背景有一定程度的虚化但仍能辨认环境。",
+  "camera_effects_and_texture": "画面中央有一个明显的白色半透明播放键UI叠加。",
+  "lighting": "混合光源，环境较暗，主体受顶部或侧前方人造光局部照亮。",
+  "tone_and_color_palette": "低调底色，高反差，强烈的青橙/冷暖对比色彩倾向。"
+}

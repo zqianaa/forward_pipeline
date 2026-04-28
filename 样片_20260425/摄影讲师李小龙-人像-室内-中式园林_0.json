@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-室内-中式园林_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-室内-中式园林_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现东方古典女性的温婉气质与优雅庭院韵味。",
+  "scene": "传统中式庭院建筑，包含暗色木门与背景圆形漏窗。",
+  "subject_position": "画面视觉中心，站立于前后景交界的门槛处。",
+  "subject_posture": "优雅迈步，单手微提裙摆，另一手持团扇，侧首眺望。",
+  "subject_expression": "眉眼低垂，面带恬静浅笑，呈现柔和的情绪状态。",
+  "camera_position": "正前方适中距离，约平齐于主体腰胸部的高度。",
+  "perspective": "平视视角，带来端庄、客观且平稳的视觉暗示。",
+  "focal_length_and_shot_size": "标准或中长焦镜头，全身中全景。",
+  "composition": "利用两侧暗木门形成前景框架构图，辅以背景漏窗增加纵深。",
+  "aperture_and_dof": "大光圈浅景深，背景绿植及漏窗呈现柔和虚化效果。",
+  "camera_effects_and_texture": null,
+  "lighting": "柔和自然漫反射光，前景暗背景亮形成明暗层次。",
+  "tone_and_color_palette": "柔和低反差，深色木质与青白色旗袍形成素雅古典色调。"
+}

@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-公园-陶瓷窗_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-公园-陶瓷窗_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现人物在古建环境中的悠闲旅行状态，突出时空交错的打卡感。",
+  "scene": "户外草坪，背景有一座多层中式传统楼阁，前景有蓝白色碎裂状材质的洞口。",
+  "subject_position": "位于画面偏中下部，站在草坪上，被前景框架环抱，背景为古建筑。",
+  "subject_posture": "身体微侧，回头看向镜头，单手提编织包，呈行走停顿状。",
+  "subject_expression": "面带微笑，表情轻松愉悦。",
+  "camera_position": "视平线略低，透过一个洞口状结构向内拍摄。",
+  "perspective": "基本平视，带有少许仰视成分，前景框架带来窥视感。",
+  "focal_length_and_shot_size": "中段焦距，人物处于全身像的远景景别。",
+  "composition": "典型的框架构图，利用前景洞口聚焦视线，人物与古建形成前中后景的纵深。",
+  "aperture_and_dof": "光圈较大，前景框架呈现虚化，主体人物和背景古建相对清晰。",
+  "camera_effects_and_texture": null,
+  "lighting": "强烈的自然日光，顶侧光，投射出清晰的阴影。",
+  "tone_and_color_palette": "明亮的高反差调，色彩明艳，蓝天绿草与古建黄瓦形成鲜明对比。"
+}

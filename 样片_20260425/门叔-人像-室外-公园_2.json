@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室外-公园_2",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室外-公园_2.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达纯真无邪的童年时光与温馨自然的田园氛围。",
+  "scene": "阳光明媚的户外草地，近处盛开花朵，远处有欧式风格建筑与树林。",
+  "subject_position": "两名儿童位于画面中下部，背向镜头，身处花丛中，背景为远处的建筑与天空。",
+  "subject_posture": "两人手牵手并排站立，女孩微侧身看向花朵，男孩背对镜头直立。",
+  "subject_expression": "女孩神情专注宁静；男孩面部不可见。",
+  "camera_position": "中近距离，略低的机位。",
+  "perspective": "平视微仰角，营造一种自然亲近的客观观察视角。",
+  "focal_length_and_shot_size": "标准焦距或中长焦，中全景。",
+  "composition": "采用三分法，前景花朵提供层次感，主体位于中景，背景建筑平衡画面。",
+  "aperture_and_dof": "中等光圈，景深较深，前后景均相对清晰。",
+  "camera_effects_and_texture": "null",
+  "lighting": "明亮的自然光，典型的顺光或侧顺光，光线柔和但能突出色彩。",
+  "tone_and_color_palette": "高调，色彩鲜艳且饱和度高，以蓝色（天空、裙子）、绿色和紫色为主调。"
+}

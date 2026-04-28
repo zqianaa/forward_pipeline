@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-草原-草帽_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-草原-草帽_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达自由、惬意与亲近自然的美好时光。",
+  "scene": "晴朗天气下的户外草地，背景为蓝天白云。",
+  "subject_position": "主体位于画面中央偏下，站在草地上，背景大面积留白供蓝天占据。",
+  "subject_posture": "身体侧立，微微仰头迎风，单手自然下垂提着草帽。",
+  "subject_expression": "双眼微闭，表情平和享受。",
+  "camera_position": "中距离，略带低角度仰拍。",
+  "perspective": "轻微仰视视角，突出人物修长身姿并引入大面积天空背景。",
+  "focal_length_and_shot_size": "中长焦镜头，全身景别。",
+  "composition": "三分法构图，人物处于视觉中心，下半部草地与上半部蓝天形成对比与层次。",
+  "aperture_and_dof": "中等光圈，前景草地有轻微虚化，背景有一定的景深压缩感。",
+  "camera_effects_and_texture": "画面干净清晰，色彩通透，无明显特效。",
+  "lighting": "明亮的自然光，侧顺光照射在人物面部与裙摆，形成柔和阴影。",
+  "tone_and_color_palette": "高调明快的高饱和色彩，以蓝绿互补色为主，点缀温暖的肤色与裙子。"
+}

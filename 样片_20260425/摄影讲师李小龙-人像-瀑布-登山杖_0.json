@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-瀑布-登山杖_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-瀑布-登山杖_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现人与自然互动中的武术张力或动感姿态。",
+  "scene": "户外自然环境，有一道瀑布顺着深色岩壁流下，前方是深色水潭与岩石。",
+  "subject_position": "主体位于画面前景中央偏下，站立在一块大岩石上，背景为瀑布。",
+  "subject_posture": "双腿大幅度拉开呈马步/弓步变体，双手各持一根登山杖，一高一低拉开架势。",
+  "subject_expression": null,
+  "camera_position": "中距离，略带微仰角拍摄前景人物。",
+  "perspective": "平视略仰，突显主体的舒展动作与背景瀑布的高度。",
+  "focal_length_and_shot_size": "标准偏广角，全身景（包含部分环境）。",
+  "composition": "居中构图，人物肢体与登山杖形成X型对角线张力，背景瀑布形成垂直引导线。",
+  "aperture_and_dof": "中小光圈，全景深，使得人物与背景瀑布均处于较清晰焦点内。",
+  "camera_effects_and_texture": "瀑布流水有轻微的运动模糊，画面带有些许锐化或手机摄影的质感。",
+  "lighting": "柔和的自然漫反射光，可能是阴天或处于山林背阴处，光比适中。",
+  "tone_and_color_palette": "暗调为主，偏冷色调。深灰黑的岩石人物服装与白色瀑布产生明暗对比。"
+}

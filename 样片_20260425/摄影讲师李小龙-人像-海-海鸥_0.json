@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-海-海鸥_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-海-海鸥_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达人与自然互动、轻松自由的假日氛围与广阔心境。",
+  "scene": "阳光明媚的水畔，背景有开阔的蓝天白云及连绵远山。",
+  "subject_position": "人物居中偏下，巨大飞鸟占据左上角前景，形成对角互动。",
+  "subject_posture": "头部微仰，单手插兜，另一只手向上举起并伸出食指。",
+  "subject_expression": "面带微笑，神态轻松惬意，流露出享受自然的神情。",
+  "camera_position": "低角度仰视机位，距离人物约中等距离。",
+  "perspective": "仰拍视角，增加天空的广阔感并夸大前景飞鸟的视觉张力。",
+  "focal_length_and_shot_size": "推测为广角镜头，人物中景，前景飞鸟呈特写状。",
+  "composition": "对角线构图，利用前景极度夸张的比例引导视线至人物主体。",
+  "aperture_and_dof": "较深景深，人物细节清晰，背景海面与远山亦具备较高辨识度。",
+  "camera_effects_and_texture": "飞鸟翅膀边缘存在可见的轻微运动模糊，存在透视错觉特效感。",
+  "lighting": "强烈的自然日光，侧顺光（硬光）形成清晰的阴影与高立体感。",
+  "tone_and_color_palette": "高饱和度、高反差明快色调，以蔚蓝冷色调与卡其暖色对冲为主。"
+}

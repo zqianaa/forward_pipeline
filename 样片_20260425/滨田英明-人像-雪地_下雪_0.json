@@ -1,0 +1,19 @@
+{
+  "key": "滨田英明-人像-雪地_下雪_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/滨田英明-人像-雪地_下雪_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达在静谧雪景中沉思与感受自然的宁静氛围。",
+  "scene": "大雪纷飞的户外自然环境，背景有积雪的针叶林。",
+  "subject_position": "主体位于画面中下方，背景为广阔的雪地和树林，留有大量上方空白。",
+  "subject_posture": "侧身站立，头部微微仰起，面向画面左上方。",
+  "subject_expression": "表情平静平和，带有微微的憧憬或沉浸感。",
+  "camera_position": "中等距离，略低于主体视平线的平拍角度。",
+  "perspective": "平视带有一点点仰视，营造客观且带有敬畏或沉浸的心理暗示。",
+  "focal_length_and_shot_size": "中长焦镜头，半身中景。",
+  "composition": "三分法构图，主体偏下，大面积留白突显空灵感；背景树林形成斜向引导线。",
+  "aperture_and_dof": "大光圈浅景深，背景树林发生柔和虚化，分离出主体。",
+  "camera_effects_and_texture": "画面前景有雪花飘落的虚化光斑斑点，具有轻微柔光效果。",
+  "lighting": "柔和的漫反射自然光（阴天/雪天光线），无明显强光源。",
+  "tone_and_color_palette": "冷色调，低反差，整体呈现低饱和度的青蓝色与白色系。"
+}

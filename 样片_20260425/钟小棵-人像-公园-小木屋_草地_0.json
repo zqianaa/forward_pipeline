@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-公园-小木屋_草地_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-公园-小木屋_草地_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现浪漫、童话般的氛围，突出人物与环境的互动感。",
+  "scene": "户外草地，有木质微缩建筑及栅栏，呈现童话风格的场景。",
+  "subject_position": "主体位于画面中央偏右，坐在栅栏旁，左侧有较大的木质建筑作为前景遮挡。",
+  "subject_posture": "身体微侧，坐在低处，腿部交叠伸向画面右下角，姿态放松。",
+  "subject_expression": "面带微笑，表情愉悦自然，注视镜头。",
+  "camera_position": "中近距离，略低于视平线的平拍角度。",
+  "perspective": "平视带轻微仰视，拉近观众距离，同时凸显主体的修长感。",
+  "focal_length_and_shot_size": "标准或微广角镜头，全身近景/中景交界。",
+  "composition": "前景框架构图，左侧木质结构形成引导和遮挡，增强纵深感与故事性。",
+  "aperture_and_dof": "中等光圈，背景轻度虚化但保留了草地和天空的清晰度，景深较宽。",
+  "camera_effects_and_texture": "画面清晰锐利，无明显颗粒感或特殊镜头特效。",
+  "lighting": "户外自然光，阳光从右上方照射，光质相对柔和，主体面部受光均匀。",
+  "tone_and_color_palette": "高调高饱和色彩，以蓝紫（裙子）与蓝绿（天空、草地）形成明快对比。"
+}

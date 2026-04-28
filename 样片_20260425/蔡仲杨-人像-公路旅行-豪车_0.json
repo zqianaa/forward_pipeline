@@ -1,0 +1,19 @@
+{
+  "key": "蔡仲杨-人像-公路旅行-豪车_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/蔡仲杨-人像-公路旅行-豪车_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "传达轻松自驾游、秋日户外出行的活力与惬意氛围。",
+  "scene": "开阔的户外草地与平坦道路，背景为蓝天白云与一棵绿树。",
+  "subject_position": "人物位于画面左侧中景，向左奔跑；汽车停在右侧中景。",
+  "subject_posture": "双臂展开，呈跨步腾空的奔跑姿态，展现活力。",
+  "subject_expression": null,
+  "camera_position": "较远距离，与路面基本持平的低机位拍摄。",
+  "perspective": "平视视角，展现宽广的视野与客观的记录感。",
+  "focal_length_and_shot_size": "标准至中长焦段，全景景别，涵盖人、车与环境。",
+  "composition": "横向展开的二维平面构图，地平线位于下三分之一处。",
+  "aperture_and_dof": "较小光圈，大景深，前景草地到背景天空均保持清晰。",
+  "camera_effects_and_texture": null,
+  "lighting": "柔和的自然顺光，照明均匀，色彩还原自然。",
+  "tone_and_color_palette": "明朗的高调画面，蓝天与青草形成舒适的冷暖对比，色彩清透。"
+}

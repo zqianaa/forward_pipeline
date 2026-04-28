@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-年货店-灯笼_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-年货店-灯笼_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现新春佳节的喜庆氛围与温馨愉悦的情感。",
+  "scene": "充满节日元素的年货摊位或商店，挂满红灯笼与中国结。",
+  "subject_position": "主体位于画面中央偏下，占据视觉中心，前景无明显遮挡，背景为密集的红灯笼。",
+  "subject_posture": "身体微向前倾，双手举着红包展示，姿态活泼互动感强。",
+  "subject_expression": "面带灿烂微笑，眼神直视镜头，情绪愉悦开朗。",
+  "camera_position": "正面拍摄，中等距离，略带微弱的俯角或平视。",
+  "perspective": "平视视角，营造亲切、平等的互动感和客观记录感。",
+  "focal_length_and_shot_size": "中长焦段，大半身中景拍摄，压缩背景空间。",
+  "composition": "中心构图，利用背景密集的红包灯笼形成色彩包围，突出主体。",
+  "aperture_and_dof": "大光圈浅景深，背景灯笼呈现明显光斑虚化，剥离主体。",
+  "camera_effects_and_texture": "背景高光处带有明显的圆形光斑虚化效果。",
+  "lighting": "柔和的自然光，侧逆光源在头发边缘形成轮廓光，面部补光均匀。",
+  "tone_and_color_palette": "高光亮调，以强烈的暖红色为主，搭配白色的围巾裙子形成高对比色彩美学。"
+}

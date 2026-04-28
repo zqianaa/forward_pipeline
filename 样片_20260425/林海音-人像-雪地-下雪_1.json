@@ -1,0 +1,19 @@
+{
+  "key": "林海音-人像-雪地-下雪_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/林海音-人像-雪地-下雪_1.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现冬季户外的喜悦与生机，传递温馨、纯净的日常氛围。",
+  "scene": "阳光明媚的雪地松林，背景有树木和垂挂的植物",
+  "subject_position": "主体位于画面中央偏右，面向左侧，处于前景与重度虚化的背景之间。",
+  "subject_posture": "侧身站立，双手戴手套向前伸出，呈现接雪或捧雪的姿态。",
+  "subject_expression": "笑容灿烂，目光注视着双手方向，流露出开心与期待的情绪。",
+  "camera_position": "中近距离，与人物视线基础平齐。",
+  "perspective": "平视视角，带来自然、亲切、客观的视觉感受。",
+  "focal_length_and_shot_size": "中长焦段，半身中景。",
+  "composition": "中心偏右构图，双手引导视线向左，背景虚化凸显主体。",
+  "aperture_and_dof": "大光圈浅景深，背景树林被明显虚化，人物清晰。",
+  "camera_effects_and_texture": null,
+  "lighting": "强烈的自然侧逆光，人物脸部受光均匀，发丝边缘有轮廓光。",
+  "tone_and_color_palette": "高光明亮，整体呈冷暖对比调（雪地/蓝围巾冷调，阳光/肤色暖调），高反差。"
+}

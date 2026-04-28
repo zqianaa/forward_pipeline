@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-公园-风铃花_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-公园-风铃花_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现春日生机与少女的宁静、自由、享受自然之感。",
+  "scene": "户外，晴朗无云的蓝天背景，周围环绕着盛开黄色花朵的树木。",
+  "subject_position": "主体位于画面中央偏下，被周围的树枝和黄花环绕。",
+  "subject_posture": "侧身站立，头部微仰，双手背在身后，姿态放松。",
+  "subject_expression": "闭着眼睛，表情宁静、放松，沉浸于享受中。",
+  "camera_position": "稍低角度仰拍，突出主体并以蓝天为纯净背景。",
+  "perspective": "略仰视，强化主体的青春气息与超然感。",
+  "focal_length_and_shot_size": "标准至中长焦，半身/中景，使主体与背景花朵比例协调。",
+  "composition": "中心构图结合框架构图，四周的黄花树枝形成天然相框。",
+  "aperture_and_dof": "中等光圈，主体清晰，背景花枝有轻微虚化以突出层次。",
+  "camera_effects_and_texture": null,
+  "lighting": "明亮的自然阳光，侧顺光，在面部和毛衣上形成温暖高光。",
+  "tone_and_color_palette": "高明度、高饱和。亮黄、纯蓝与主体的奶白色形成鲜明对比调。"
+}

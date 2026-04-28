@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室外-车_9",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室外-车_9.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达一种神秘、略带忧郁与不羁的情感氛围。",
+  "scene": "雨中的汽车旁，主体在车厢内向外张望。",
+  "subject_position": "位于画面中央稍偏下，左脸部分被前景的手臂和车窗框遮挡。",
+  "subject_posture": "倾身向外，左手握住车窗上方，姿态随意且具张力。",
+  "subject_expression": "眼神深邃直视镜头，表情略显冷峻与专注。",
+  "camera_position": "稍高于主体视平线，近距离拍摄。",
+  "perspective": "微俯视，增加主体的神秘感与压迫感，同时拉近心理距离。",
+  "focal_length_and_shot_size": "标准至中长焦，特写景别，聚焦于面部细节。",
+  "composition": "前景手臂形成框架构图，引导视觉焦点至主体面部；对角线元素增加动感。",
+  "aperture_and_dof": "大光圈浅景深，前景手部与背景轻微虚化，突出面部清晰度。",
+  "camera_effects_and_texture": "画面清晰，带有雨滴水流的湿润质感，无明显滤镜特效。",
+  "lighting": "柔和的散漫光，可能为阴雨天的自然散射光，面部受光均匀受车身漫反射影响。",
+  "tone_and_color_palette": "冷色调为主，低对比度，深蓝与黑色交织，皮肤暖色形成对比。"
+}

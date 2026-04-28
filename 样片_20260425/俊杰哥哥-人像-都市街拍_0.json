@@ -1,0 +1,19 @@
+{
+  "key": "俊杰哥哥-人像-都市街拍_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/俊杰哥哥-人像-都市街拍_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现都市夜色中女性的性感、冷艳与时尚气场。",
+  "scene": "夜晚的城市街道，背靠具有质感的石质建筑外墙，背景有路灯和远处建筑灯光。",
+  "subject_position": "主体位于画面中央偏右，背靠墙壁，前方有一定的街道透视空间。",
+  "subject_posture": "身体微侧倚靠墙面，单腿弯曲抬起，一手抚弄头发，姿态舒展且具有曲线美。",
+  "subject_expression": "眼神直视镜头，表情高冷、自信，略带魅惑感。",
+  "camera_position": "中近距离，略微低角度倾斜拍摄（荷兰角）。",
+  "perspective": "带有倾斜视角的平视略仰拍，增加画面的动感和不平衡的张力。",
+  "focal_length_and_shot_size": "标准至偏广角焦距，七分身中景。",
+  "composition": "对角线构图（倾斜的建筑线条）与三分法结合，左侧留出街道的透视引导线。",
+  "aperture_and_dof": "大光圈，中等景深，背景街道呈现一定程度的虚化。",
+  "camera_effects_and_texture": "画面有轻微的倾斜感，中央有明显的视频播放图标遮挡（非拍摄特效）。质感清晰锐利。",
+  "lighting": "混合光源，主体可能受到正面的补光（闪光灯或持续光），背景为环境路灯的暖光。",
+  "tone_and_color_palette": "低调反差较大，色彩上以主体服饰的深色/黑色与环境的暖黄色/金橙色形成冷暖对比。"
+}

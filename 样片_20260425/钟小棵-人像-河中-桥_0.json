@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-河中-桥_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-河中-桥_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现人物与环境的和谐美，带有轻松、随性的日常感。",
+  "scene": "户外，桥上，有红色栏杆，背景为平静的水面，阳光充足。",
+  "subject_position": "主体位于画面中央偏左，背靠桥梁红色栏杆。",
+  "subject_posture": "身体微侧，背靠栏杆，双手自然交叠于胸前，向画面右侧凝视。",
+  "subject_expression": "表情平静，眼神自然，略带沉思。",
+  "camera_position": "中等距离，略高于主体视线的平拍角度。",
+  "perspective": "自然平视视角，带有亲近感和客观记录感。",
+  "focal_length_and_shot_size": "标准至中长焦段，中景（半身像）。",
+  "composition": "三分法构图，栏杆形成强烈的对角线引导线，突出主体。",
+  "aperture_and_dof": "大光圈，浅景深，背景水面有明显的虚化效果。",
+  "camera_effects_and_texture": "画面清晰，质感细腻，无明显特殊滤镜或特效。",
+  "lighting": "柔和的自然光，侧逆光或侧光，为主体轮廓勾勒出温馨的高光边缘。",
+  "tone_and_color_palette": "暖色调为主，高饱和度的红色裙子和栏杆与冷色水面形成对比。"
+}

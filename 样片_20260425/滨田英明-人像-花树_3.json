@@ -1,0 +1,19 @@
+{
+  "key": "滨田英明-人像-花树_3",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/滨田英明-人像-花树_3.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达儿童天真好奇、充满活力的温馨日常与自然清新的生命力。",
+  "scene": "绿树成荫的户外公园游乐区，带有黄色的金属攀爬架。",
+  "subject_position": "位于画面中下部，站立于黄色攀爬架上，背景为大面积虚化的树冠。",
+  "subject_posture": "双手握住栏杆，身体微倾，右侧男孩单腿抬起呈攀爬状，齐齐抬头仰望。",
+  "subject_expression": "目光专注且充满好奇，自然放松，流露着孩童的纯真。",
+  "camera_position": "中近距离，低于人物视平线的低角度轻微仰拍。",
+  "perspective": "轻微仰视视角配合人物视线向上延伸，暗示探索欲与朝气。",
+  "focal_length_and_shot_size": "标准至中长焦镜头，中景景别。",
+  "composition": "上方大面积留白构图，黄色金属架形成几何框架与线条引导，人物高低错落。",
+  "aperture_and_dof": "大光圈浅景深，背景树叶被显著虚化为柔和圆润的散景光斑。",
+  "camera_effects_and_texture": "画面呈现通透的空气感与轻微的柔光质感。",
+  "lighting": "柔和的户外自然漫射光，光线均匀，无明显的生硬阴影。",
+  "tone_and_color_palette": "高明度、低反差的高调影像；冷暖对比的清新配色，以大面积绿、黄为主。"
+}

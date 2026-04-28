@@ -1,0 +1,19 @@
+{
+  "key": "林海音-人像-水边-海边_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/林海音-人像-水边-海边_1.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达宁静、优雅的个人气质与自然环境的和谐共鸣。",
+  "scene": "户外海边，背景有波光粼粼的水面、远处的沿海小镇建筑及连绵的山脉。",
+  "subject_position": "主体位于画面正中央，占据大部分前景空间，与背景形成层次分离。",
+  "subject_posture": "身体自然直立，面向镜头，双手自然垂放，姿态端庄从容。",
+  "subject_expression": "目光直视镜头，面带温和从容的微笑，情绪平静愉悦。",
+  "camera_position": "中等距离，与人物面部平齐的视角。",
+  "perspective": "平视视角，带来客观、平等的交流感与亲切感。",
+  "focal_length_and_shot_size": "中长焦镜头，中景（半身像）景别，压缩背景空间。",
+  "composition": "中心对称构图，人物居中，背景水平线将画面横向分割。",
+  "aperture_and_dof": "大光圈，浅景深，背景（水面、建筑、山脉）明显虚化，突出主体。",
+  "camera_effects_and_texture": "画面中央有播放半透明图标（UI元素），无明显摄影特效。",
+  "lighting": "柔和的自然光，偏向侧逆光或漫反射光，人物面部补光均匀亮堂。",
+  "tone_and_color_palette": "明调为主，低反差。暖白色服装与柔和的蓝灰色背景形成温和对比。"
+}

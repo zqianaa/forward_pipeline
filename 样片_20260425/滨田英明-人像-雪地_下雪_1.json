@@ -1,0 +1,19 @@
+{
+  "key": "滨田英明-人像-雪地_下雪_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/滨田英明-人像-雪地_下雪_1.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达孩童在雪地中玩耍的纯真、活泼与冬日温馨日常。",
+  "scene": "积雪覆盖的户外林地，背景有松树和厚厚的雪层。",
+  "subject_position": "主体位于画面偏右侧，处于中景位置，周围环绕着飞溅的雪花。",
+  "subject_posture": "身体微侧，一手持松枝，另一手挥舞产生飞雪，呈动态玩耍姿势。",
+  "subject_expression": "面部略被积雪和阴影遮挡，隐约可见专注或开心的神情。",
+  "camera_position": "在此小孩身高左右的平视角度拍摄。",
+  "perspective": "平视视角，带来亲切、平等的观察体验，增强代入感。",
+  "focal_length_and_shot_size": "中长焦镜头，全身景别。",
+  "composition": "主体偏右的三分法构图，背景林冠线形成天然的水平分隔。",
+  "aperture_and_dof": "大光圈浅景深，背景树林被适度虚化，突出主体与飞雪。",
+  "camera_effects_and_texture": "抓拍定格了飞溅的雪花，形成动态模糊点，画面带有一点胶片质感的颗粒。",
+  "lighting": "柔和的自然漫反射光（可能是雪地反光），光线充足，偏向斜侧光。",
+  "tone_and_color_palette": "高调画面，色彩以冷白色的雪和暗绿色的针叶林为主，对比清新。"
+}

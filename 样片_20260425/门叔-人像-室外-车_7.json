@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室外-车_7",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室外-车_7.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "商业广告风格，展现时尚女性自信魅力与汽车产品的关联。",
+  "scene": "户外环境，背景可见树林与红墙，前景为一辆深色汽车。",
+  "subject_position": "居于画面中央偏前景，两位女性紧依汽车前脸。",
+  "subject_posture": "左侧女性微倾倚靠车头，右侧女性侧背身回眸，头发飘动。",
+  "subject_expression": "表情冷峻干练，目光直视镜头，展现强烈的自信与气场。",
+  "camera_position": "正面中距离，相机高度大约与人物胸腰部齐平。",
+  "perspective": "平视略带微仰，有效提升人物的视觉气场与压迫感。",
+  "focal_length_and_shot_size": "标准至中长焦镜头，中景（大半身像）。",
+  "composition": "双人中心构图，人物与车头构建稳定视觉重心，服饰冷暖对比。",
+  "aperture_and_dof": "大光圈浅景深，背景树干与墙体呈中度虚化，突出前景主体。",
+  "camera_effects_and_texture": "画面十分纯净锐利，右侧人物头发呈现抓拍的瞬间动态感。",
+  "lighting": "面部光影平滑，为自然光结合柔和的人造补光（侧顺光）。",
+  "tone_and_color_palette": "鲜明的高饱和对比，高调红裙与冷色调车身、灰裙形成强烈对撞。"
+}

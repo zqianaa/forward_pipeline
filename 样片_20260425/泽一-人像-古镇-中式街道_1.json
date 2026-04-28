@@ -1,0 +1,19 @@
+{
+  "key": "泽一-人像-古镇-中式街道_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/泽一-人像-古镇-中式街道_1.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达在喧嚣古镇中的静谧感与时空交错的氛围。",
+  "scene": "挂着红灯笼的传统木质建筑古镇街道，天气晴朗，有树木点缀。",
+  "subject_position": "主体位于画面中央偏下，立于街道正中，前后有模糊的人流。",
+  "subject_posture": "侧身站立，面朝画面左侧，姿态挺直，双手自然下垂。",
+  "subject_expression": "表情平静，目光看向远方，略显淡然沉思。",
+  "camera_position": "中等距离，大概与主体腰部同高，略微仰拍。",
+  "perspective": "轻微的仰视视角，突出主体在流动人群中的沉稳与独立感。",
+  "focal_length_and_shot_size": "标准焦距，全身全景，展示主体与环境的完整关系。",
+  "composition": "中心对称构图，两侧古建筑形成引导线指向画面远方深处。",
+  "aperture_and_dof": "较小光圈，主体与背景建筑均相对清晰，具有大景深。",
+  "camera_effects_and_texture": "中景人群使用了强烈的横向动态模糊特效，形成流动拖影。",
+  "lighting": "明亮的自然光，光源偏向顶光/侧光，在地面形成带有方向的阴影。",
+  "tone_and_color_palette": "高光调，色彩饱和度较高，蓝天与红灯笼形成鲜明冷暖对比。"
+}

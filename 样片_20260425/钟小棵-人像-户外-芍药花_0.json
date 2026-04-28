@@ -1,0 +1,19 @@
+{
+  "key": "钟小棵-人像-户外-芍药花_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/钟小棵-人像-户外-芍药花_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达青春、浪漫与自然的融合，营造清新唯美的氛围。",
+  "scene": "户外花海，以盛开的粉色花朵和绿色植物为前景，背景为淡蓝色天空。",
+  "subject_position": "主体位于画面视觉中心偏下，被前景的花朵和叶片包围。",
+  "subject_posture": "背对镜头并回头凝视，身体微微扭转，姿态轻盈。",
+  "subject_expression": "表情轻松自然，眼神温柔，略带微笑。",
+  "camera_position": "较低角度仰拍，透过前景植物拍摄主体。",
+  "perspective": "仰视视角突出主体的轻盈感，同时展现天空背景的广阔。",
+  "focal_length_and_shot_size": "中长焦镜头，全身/中远景，压缩了前景与主体的空间感。",
+  "composition": "前景框架构图，利用模糊的花叶形成包围感，引导视线集中在主体。",
+  "aperture_and_dof": "大光圈，极浅景深，前景花叶严重虚化，主体清晰。",
+  "camera_effects_and_texture": "null",
+  "lighting": "柔和的自然光，光线均匀分布，无强烈阴影，疑似阴天或漫反射光。",
+  "tone_and_color_palette": "明亮的高调画面，色彩以清新的绿色、粉色和素雅的白色为主，饱和度适中。"
+}

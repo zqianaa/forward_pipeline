@@ -1,0 +1,19 @@
+{
+  "key": "滨田英明-人像-花树_2",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/滨田英明-人像-花树_2.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达温馨、纯真的童年时光与兄弟/朋友间的亲密陪伴。",
+  "scene": "户外环境，背景为盛开的樱花树，主体坐在石头上。",
+  "subject_position": "两名儿童位于画面中下部，相互依偎坐在石头上，背景为虚化的树枝与花朵。",
+  "subject_posture": "两人并肩而坐，身体微倾靠近彼此，低头共同注视下方。",
+  "subject_expression": "面部表情平静专注，流露出孩童的纯真与好奇。",
+  "camera_position": "稍低角度，以略微仰视的姿态拍摄主体。",
+  "perspective": "自然平视略带仰拍，突出孩童的纯真感并使背景充满天空与花朵。",
+  "focal_length_and_shot_size": "中长焦，全身/中景，使主体突出且背景压缩虚化。",
+  "composition": "中心偏下的构图，上方由樱花树枝形成自然的框架",
+  "aperture_and_dof": "大光圈，浅景深，背景樱花与树枝呈现柔和的虚化效果。",
+  "camera_effects_and_texture": "画面有一定的胶片质感及轻微的颗粒感，带柔和光晕感。",
+  "lighting": "柔和的自然漫射光，天空作为大面积高光背景，光线均匀照亮主体。",
+  "tone_and_color_palette": "明亮的高调画面，暖色调为主，低对比度，色彩柔和带有日系清新感。"
+}

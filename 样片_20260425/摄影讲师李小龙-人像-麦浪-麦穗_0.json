@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-麦浪-麦穗_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-麦浪-麦穗_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达自由、放松与自然融合的惬意情绪。",
+  "scene": "广阔的绿色麦田/草地，背景有层峦的山脉与大面积多云的天空。",
+  "subject_position": "主体位于画面偏右中景，下半身被前景植物遮挡。",
+  "subject_posture": "双臂向侧上方舒展，头部微仰身姿呈开放状态，佩戴耳机。",
+  "subject_expression": "双眼微闭，神态陶醉、放松且愉悦。",
+  "camera_position": "中远距离，略带低角度或平齐于植物顶层拍摄。",
+  "perspective": "略带仰视的视角，强化主体的舒展感与天空的广阔。",
+  "focal_length_and_shot_size": "标准至小广角镜头，中远景。",
+  "composition": "三分法构图，前景占据下半幅，主体位于右侧三分线上。",
+  "aperture_and_dof": "中等光圈，前景植物略有虚化，主体清晰，背景山脉轻度虚化。",
+  "camera_effects_and_texture": "画面因微风带有轻微的植物动态感，服装有飘逸感。",
+  "lighting": "柔和的自然漫反射光，光线均匀照亮主体与环境。",
+  "tone_and_color_palette": "明亮的高调，色彩以天空蓝与植物绿为主，辅以主体纯净的白色与浅蓝。"
+}

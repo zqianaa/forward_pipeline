@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-河_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-河_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "传达宁静、沉浸感与自我放空的静谧氛围。",
+  "scene": "开阔平缓的自然水面，远景有模糊的低矮山峦。",
+  "subject_position": "主体水平悬浮于画面中上方，位于水面与空气的交界处。",
+  "subject_posture": "侧身漂浮，头部半浸水中，身体舒展。",
+  "subject_expression": "双眼紧闭，面庞松弛，呈现安宁与冥想状态。",
+  "camera_position": "贴近水面的极低机位，近距离拍摄。",
+  "perspective": "平视视角，赋予画面客观、沉稳与强烈的代入感。",
+  "focal_length_and_shot_size": "中长焦段，近景景别，有效压缩背景空间。",
+  "composition": "极简构图，主体横向分割画面，下半部分大面积水面留白。",
+  "aperture_and_dof": "大光圈浅景深，主体清晰，背景山体柔和虚化。",
+  "camera_effects_and_texture": "倒影带来对称质感，无明显滤镜或特效痕迹。",
+  "lighting": "柔和漫反射自然光，极弱方向性，无硬阴影。",
+  "tone_and_color_palette": "低反差冷色调，以蓝绿色及紫色为主，肤色柔和。"
+}

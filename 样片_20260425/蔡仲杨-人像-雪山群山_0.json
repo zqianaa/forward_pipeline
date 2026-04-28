@@ -1,0 +1,19 @@
+{
+  "key": "蔡仲杨-人像-雪山群山_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/蔡仲杨-人像-雪山群山_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达冬季的静谧、怀旧与些许治愈感或忧郁情绪。",
+  "scene": "户外自然环境，背景为秋/冬季节泛黄的树林，前景为干枯的草地。",
+  "subject_position": "主体位于画面中下方，居中位置，处于前景草地与背景树林之间。",
+  "subject_posture": "侧身站立，双手插兜，头部微仰，面向右侧。",
+  "subject_expression": "双眼微闭，神态宁静，享受阳光，带有一丝思索或沉醉。",
+  "camera_position": "人眼高度，中等距离拍摄。",
+  "perspective": "平视视角，带有客观记录与静观的心理暗示。",
+  "focal_length_and_shot_size": "中长焦镜头，中景景别。",
+  "composition": "居中构图，上方留白较多放置文字，背景树林形成天然的纹理背景。",
+  "aperture_and_dof": "中大光圈，景深较浅，背景树林呈现柔和的虚化效果。",
+  "camera_effects_and_texture": null,
+  "lighting": "自然光，侧逆光/顶侧光，阳光打在主体面部和右肩，产生明显明暗对比。",
+  "tone_and_color_palette": "暖色调，高反差。以干草和树林的橙黄色、天空的淡蓝色为主，主体黑色服装压住画面重心。"
+}

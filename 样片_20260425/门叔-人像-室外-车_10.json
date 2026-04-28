@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室外-车_10",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室外-车_10.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "呈现随性、冷峻的时尚街头/户外氛围，带有一定的忧郁感。",
+  "scene": "阴雨天气的户外环境中，一辆灰色汽车的车窗旁。",
+  "subject_position": "主体位于画面中上部，倚靠在汽车车窗边缘。",
+  "subject_posture": "身体倾斜依靠车门，双臂自然下垂搭在车窗外，姿态放松。",
+  "subject_expression": "眼神直视镜头，表情冷峻、平静且略带慵懒。",
+  "camera_position": "中近距离，略低于主体眼睛高度的轻微仰拍。",
+  "perspective": "轻微仰视视角，增强了人物的挺拔感与高冷气质。",
+  "focal_length_and_shot_size": "中焦段，半身中景。",
+  "composition": "对角线构图（倾斜的车窗与人物身体线条），主体居中偏上。",
+  "aperture_and_dof": "中等光圈，人物与车身清晰，背景天空有轻微脱焦，景深适中。",
+  "camera_effects_and_texture": "车身表面与衣服上有可见的水滴，增加了阴雨天气的真实质感。",
+  "lighting": "阴雨天散射光，光线柔和均匀，无强烈阴影。",
+  "tone_and_color_palette": "冷色调为主，高反差。服装的蓝色、车身的青灰色与阴郁天空相呼应。"
+}

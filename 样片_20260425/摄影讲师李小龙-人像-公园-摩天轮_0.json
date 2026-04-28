@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-公园-摩天轮_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-公园-摩天轮_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现青春阳光的日常瞬间，带有轻松闲适的游乐园氛围。",
+  "scene": "晴朗白天的户外游乐园，背景有巨大的摩天轮和绿树，蓝天白云。",
+  "subject_position": "主体人物位于画面左侧前景，占据左下半部分，背景为右侧的摩天轮。",
+  "subject_posture": "侧身站立，头部向右侧转动，视线望向画面右前方。",
+  "subject_expression": "面部表情平静专注，略带思索或凝视的状态。",
+  "camera_position": "机位较低，靠近主体。",
+  "perspective": "微微仰拍，略微提升主体的存在感，同时交代高大的背景建筑。",
+  "focal_length_and_shot_size": "中长焦镜头，近景/半身特写。",
+  "composition": "三分法构图，人物在左侧线条引导视线至右侧摩天轮，形成空间对比。",
+  "aperture_and_dof": "大光圈浅景深，远处的树木和摩天轮有明显的虚化效果，突出前景人物。",
+  "camera_effects_and_texture": null,
+  "lighting": "柔和明亮的自然前侧光（偏向夕阳或清晨），在面部形成立体光影。",
+  "tone_and_color_palette": "高照明度，色彩明快。冷暖对比显著：黑色衣服与蓝色天空、肤色与红色缆车相映衬。"
+}

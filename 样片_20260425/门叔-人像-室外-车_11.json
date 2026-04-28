@@ -1,0 +1,19 @@
+{
+  "key": "门叔-人像-室外-车_11",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/门叔-人像-室外-车_11.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达青春、慵懒不羁的随性气息与户外车旅的休闲氛围。",
+  "scene": "户外自然环境，包含蓝天、绿色山坡及一辆浅蓝色汽车尾部。",
+  "subject_position": "主体位于画面偏右侧，与左侧的车辆形成紧密的空间交互。",
+  "subject_posture": "上半身大幅前倾，双臂支撑于车辆后备箱上，姿态放松。",
+  "subject_expression": "眉宇微蹙，眼神直视镜头，流露出平静且略带慵懒的情绪。",
+  "camera_position": "机位较低，靠近车尾，大致位于被摄者腰部高度附近。",
+  "perspective": "轻微仰拍的视角，增强了人物与车辆的视觉张力及存在感。",
+  "focal_length_and_shot_size": "中长焦段，近景/中景交界，压缩了前后景的空间距离。",
+  "composition": "左右均衡的对比构图，人物前倾形成的斜线引导视线至面部。",
+  "aperture_and_dof": "大光圈浅景深，远处的绿色山坡背景呈现明显的虚化效果。",
+  "camera_effects_and_texture": null,
+  "lighting": "柔和明亮的自然光，面部受光均匀有质感，推测有人造反光板补光。",
+  "tone_and_color_palette": "整体清爽的冷色调，以蓝、青、白为主，辅以绿色，影调明快。"
+}

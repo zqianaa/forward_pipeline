@@ -1,0 +1,19 @@
+{
+  "key": "蔡仲杨-人像-雪山群山_1",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/蔡仲杨-人像-雪山群山_1.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现人与壮丽自然的结合，传达户外探险与自由感。",
+  "scene": "雪山、金黄秋林与清澈湖泊交织的秋季高原风光。",
+  "subject_position": "位于画面中下方靠前位置，以雪山和秋林为背景。",
+  "subject_posture": "站立姿态，一手插兜，一手持物，头部转向一侧眺望远方。",
+  "subject_expression": null,
+  "camera_position": "稍低角度拍摄，突出人物与雪山的高大。",
+  "perspective": "微仰视，增强画面宏大感与人物挺拔感。",
+  "focal_length_and_shot_size": "中焦段，全身/全景景别，兼顾人物与磅礴环境。",
+  "composition": "居中构图，背景呈V形山谷引导线，层次分明（湖泊-树林-雪山）。",
+  "aperture_and_dof": "小光圈深景深，前后景（人物、湖泊、树林、雪山）均清晰。",
+  "camera_effects_and_texture": null,
+  "lighting": "明亮的自然顺侧光，光线硬朗，凸显色彩与立体感。",
+  "tone_and_color_palette": "高饱和度对比色调，橙色外套与金黄树叶呼应，与蓝天白雪形成冷暖对比。"
+}

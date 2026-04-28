@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-公园-楼_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-公园-楼_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现轻松愉快的旅游打卡日常，利用错位摄影增加照片趣味性。",
+  "scene": "白天户外的景区，背景为一座传统中式多层楼阁（黄鹤楼），周围环绕着茂密的绿色树木。",
+  "subject_position": "女性主体位于画面右前景，占据右下部分，背景为左侧的高大古建筑，形成视觉对比。",
+  "subject_posture": "身体微侧向镜头，双手上下张开作托举状，试图与背景建筑形成错位互动。",
+  "subject_expression": "面带灿烂微笑，眼神直视镜头，情绪欢快且充满活力。",
+  "camera_position": "中近距离拍摄，水平高度大致与主体面部平齐。",
+  "perspective": "平视视角，带来真实、亲切的日常客观感。",
+  "focal_length_and_shot_size": "标准焦距，大半身中景，兼顾人物动作与背景环境。",
+  "composition": "利用前后景错位构图产生错觉，主体在右前，建筑在左后，画面达到某种对角线平衡。",
+  "aperture_and_dof": "大光圈浅景深，背景建筑与树木呈现明显虚化，突出前景人物。",
+  "camera_effects_and_texture": "null",
+  "lighting": "柔和的自然白天漫反射光，光线均匀照亮人物面部，无强烈阴影。",
+  "tone_and_color_palette": "整体明朗高调，色彩鲜艳。冷暖对比明显：背景建筑偏暖色的红黄与人物清新的蓝色服饰形成对比。"
+}

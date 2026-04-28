@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-冰雪公园-冰雕_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-冰雪公园-冰雕_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "展现冰雪世界的欢乐游玩体验与明快的冬日氛围。",
+  "scene": "户外冰雕建筑内部，透过环形冰洞可见远处的冰雪城堡。",
+  "subject_position": "位于画面中央，置于前景冰洞框架内，背景城堡前方。",
+  "subject_posture": "坐在冰面上，双臂向两侧张开，一手伸向镜头，一手指向后方。",
+  "subject_expression": null,
+  "camera_position": "稍低角度平视拍摄，位于冰洞内部前方近处。",
+  "perspective": "第一视角平视，结合张开的双臂带来了强烈的互动感与邀请意味。",
+  "focal_length_and_shot_size": "广角镜头，中全景，产生了近大远小的透视夸张表现。",
+  "composition": "典型的框架构图（冰洞），配合下方的引导线指向视觉中心。",
+  "aperture_and_dof": "中小光圈，较深景深，人物主体与背景冰雕均保持相对清晰。",
+  "camera_effects_and_texture": null,
+  "lighting": "明朗的白天自然漫反射光，环境反射提供了充足且柔和的补光。",
+  "tone_and_color_palette": "高明度色调；冰雪的青蓝色与人物粉色衣物形成鲜明的冷暖对比。"
+}

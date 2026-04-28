@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-室外-涂鸦墙_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-室外-涂鸦墙_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达青春活力、街头时尚与愉悦轻松的氛围。",
+  "scene": "带有大面积彩色涂鸦墙的户外场地，可能为街头或艺术园区。",
+  "subject_position": "主体位于画面中下部，占据主要视野，紧贴涂鸦墙背景。",
+  "subject_posture": "身体略向后侧倾，单手扶耳机，另一只手在脸旁比划，姿态灵动。",
+  "subject_expression": "面带灿烂微笑，单眼微闭（wink），神态俏皮可爱。",
+  "camera_position": "相对主体视角略高，近距离拍摄。",
+  "perspective": "微微带有俯拍的平视视角，带有亲近感与日常记录感。",
+  "focal_length_and_shot_size": "标准至中长焦距，呈现半身中近景特写。",
+  "composition": "中心与对角线结合构图，主体动势与涂鸦线条形成视觉呼应。",
+  "aperture_and_dof": "大光圈浅景深，主体清晰，背景涂鸦有一定虚化但保留图案特征。",
+  "camera_effects_and_texture": "画面平滑细腻，无明显胶片颗粒或特效，具有现代数码摄影质感。",
+  "lighting": "柔和的自然漫反射光，光线均匀打在主体面部，无强烈阴影。",
+  "tone_and_color_palette": "明亮的高调画面，色彩丰富明快，糖果色系（粉红、粉紫、青蓝）为主。"
+}

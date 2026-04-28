@@ -1,0 +1,19 @@
+{
+  "key": "滨田英明-人像-草地_草甸_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/滨田英明-人像-草地_草甸_0.jpg",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达温馨自由的童年时光与探索自然的美好氛围。",
+  "scene": "长满金色枯草的开阔山坡或原野。",
+  "subject_position": "两名儿童位于画面中下部偏右的草丛小径中，背对镜头背向远方走去。",
+  "subject_posture": "背对镜头，正在顺着小径向前行走。",
+  "subject_expression": null,
+  "camera_position": "后方中远距离跟拍，略高于儿童身高。",
+  "perspective": "平视/微俯视，营造客观且略带守护感的旁观视角。",
+  "focal_length_and_shot_size": "标准至中长焦，全景/远景。",
+  "composition": "三分法构图，天空与山坡形成对角线/弧线分割，小径形成引导线。",
+  "aperture_and_dof": "中小光圈，景深较深，涵盖近处草丛至远方山坡线条。",
+  "camera_effects_and_texture": "画面有轻微的胶片感与柔光效果。",
+  "lighting": "柔和的全景漫射光，可能为多云或阴天的自然光，光线均匀无强烈阴影。",
+  "tone_and_color_palette": "高调低反差，整体呈现温暖的浅黄、米色与柔和的白色天空，色彩淡雅。"
+}

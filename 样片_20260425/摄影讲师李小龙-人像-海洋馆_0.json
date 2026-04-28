@@ -1,0 +1,19 @@
+{
+  "key": "摄影讲师李小龙-人像-海洋馆_0",
+  "img_path": "/home/dyvm6xra/dyvm6xrauser04/zian/样片_20260425/摄影讲师李小龙-人像-海洋馆_0.png",
+  "instruction_model": "gemini-3.1-pro-preview",
+  "status": "success",
+  "subject_intent": "表达梦幻、宁静的氛围，展现人与海洋生物和谐共处的意境。",
+  "scene": "室内水族馆，背景为巨大的蓝色水族箱及游动的鱼群。",
+  "subject_position": "位于画面右下方，置于水族箱前的地面上作前景。",
+  "subject_posture": "优雅地屈膝坐在地上，身体微侧，头部仰望左上方。",
+  "subject_expression": "神情专注、宁静，流露出淡淡的向往与沉醉感。",
+  "camera_position": "中等距离，略高于主体坐姿的平视角度。",
+  "perspective": "平视视角，营造客观记录的同时带有环境沉浸感。",
+  "focal_length_and_shot_size": "标准焦距，全景/中远景，兼顾人物全身与大片环境。",
+  "composition": "视线引导与对角线构图，人物视线将视觉引向左上方的鱼群。",
+  "aperture_and_dof": "中等或小光圈，大景深，人物与背景鱼群均保持较清晰状态。",
+  "camera_effects_and_texture": "地面有明显的水波纹光影（焦散），画面具有柔和通透感。",
+  "lighting": "主要由水族箱透出的蓝色环境漫射光照明，带有动感的水波纹光斑。",
+  "tone_and_color_palette": "冷色调为主，以清透的水蓝色统领全局，色彩和谐梦幻。"
+}
